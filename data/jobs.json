@@ -80693,6 +80693,974 @@
    "checkedOn": "2026-12-30",
    "notice": "https://rites.com/Upload/Career/RG_16-R1_26__RG_17-R1_26_adv_pdf-2026-Dec-23-23-23-8.pdf",
    "vacancies": 2
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "id": "deendayal-port-aee-atm-2026",
+   "title": "Assistant Executive Engineer and Assistant Traffic Manager",
+   "org": "Deendayal Port Authority, Kandla",
+   "level": "Central",
+   "state": "GJ",
+   "kind": "Regular job",
+   "vacancies": 5,
+   "opens": "2026-12-05",
+   "closes": "2027-01-04",
+   "apply": "https://www.deendayalport.gov.in",
+   "notice": "https://www.deendayalport.gov.in/uploads/Detailed_Advertisement_6ff95483cb.pdf",
+   "age": {
+    "max": 30,
+    "on": "2026-12-01"
+   },
+   "relax": {
+    "OBC": 3,
+    "PwBD": 10,
+    "reservedOnly": true
+   },
+   "notes": [
+    "People already working for a major port authority can apply up to age 55.",
+    "The fee is ₹485 plus GST. Disabled people and major port staff pay ₹100 plus GST.",
+    "The basic pay is ₹50,000 a month, with allowances."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "04/01/2027"
+    },
+    "age": {
+     "p": 4,
+     "t": "30 Years as on 01/12/2026"
+    },
+    "relax": {
+     "p": 4,
+     "t": "3 years in respect of OBC (NCL) candidates"
+    },
+    "edu": {
+     "p": 2,
+     "t": "Degree or equivalent in"
+    },
+    "seats": {
+     "p": 2,
+     "t": "OBC(NCL)"
+    }
+   },
+   "posts": [
+    {
+     "id": "mech",
+     "name": "Assistant Executive Engineer (Mechanical)",
+     "vacancies": 2,
+     "seats": {
+      "UR": 2
+     },
+     "edu": {
+      "text": "Degree in Mechanical Engineering",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-mech"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "civil",
+     "name": "Assistant Executive Engineer (Civil)",
+     "vacancies": 2,
+     "seats": {
+      "UR": 1,
+      "OBC": 1
+     },
+     "edu": {
+      "text": "Degree in Civil Engineering",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "traffic",
+     "name": "Assistant Traffic Manager Grade-I",
+     "vacancies": 1,
+     "seats": {
+      "OBC": 1
+     },
+     "edu": {
+      "text": "Any degree",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "A Degree from a recognized"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "id": "sikkim-psc-ae-agriculture-2026",
+   "title": "Assistant Engineer (Agriculture)",
+   "org": "Sikkim Public Service Commission",
+   "level": "State",
+   "state": "SK",
+   "kind": "Regular job",
+   "vacancies": 7,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-05",
+   "closes": "2027-01-31",
+   "apply": "https://spsc.sikkim.gov.in/",
+   "notice": "https://spsc.sikkim.gov.in/Advertisements/Assistant_Engineer_Agriculture_Add_05_12_2026.pdf",
+   "age": {
+    "min": 21,
+    "max": 40,
+    "on": "2027-01-31"
+   },
+   "relax": {
+    "none": true
+   },
+   "domicile": {
+    "states": [
+     "SK"
+    ],
+    "mode": "required",
+    "text": "Only local people of Sikkim can apply, with a Sikkim Subject Certificate or Certificate of Identification."
+   },
+   "checks": [
+    "You have a valid Local Employment Card of Sikkim.",
+    "You know one of the State languages and the customs of Sikkim."
+   ],
+   "notes": [
+    "1 seat each: General, Bhutia-Lepcha, OBC Central list, OBC State list, ST (Limboo and Tamang), SC, Primitive Tribe.",
+    "No age relaxation is mentioned for any category.",
+    "The fee is ₹500."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Last date for Submission of Applications"
+    },
+    "posted": {
+     "p": 1,
+     "t": "Dated: 05/12/2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "exceeded 40 years as on 31/01/2027"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Technology (Agricultural Engineering) from a recognized University"
+    },
+    "domicile": {
+     "p": 1,
+     "t": "Applications are invited from eligible local candidates"
+    }
+   },
+   "edu": {
+    "text": "B.E./B.Tech in Agricultural Engineering",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "eng-agri"
+      ]
+     }
+    ]
+   },
+   "posts": [
+    {
+     "id": "ae",
+     "name": "Assistant Engineer (Agriculture)",
+     "vacancies": 7
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "id": "iit-indore-sbif-leap-2026",
+   "title": "Project Associate and Project Assistant (hyperspectral imaging)",
+   "org": "IIT Indore",
+   "level": "Central",
+   "state": "MP",
+   "kind": "Temporary (project work)",
+   "vacancies": 2,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-18",
+   "closes": "2027-01-03",
+   "apply": "https://www.iiti.ac.in",
+   "notice": "https://www.iiti.ac.in/uploads/career/2026/Dec/3fc69f6357b825194f013ccfa8acd54a.pdf",
+   "relax": {
+    "unclear": true
+   },
+   "checks": [
+    "You have a first class, or 60% marks (CGPA 6.5 out of 10)."
+   ],
+   "notes": [
+    "The pay is ₹50,000 a month for the Associate and ₹25,000 for the Assistant.",
+    "The project lasts 2 years."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "03/01/2027"
+    },
+    "posted": {
+     "p": 1,
+     "t": "Date: 18-12-2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "Age and eligibility will be reckoned as on the last date of applications."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age relaxation will be as per Government of India norms."
+    },
+    "edu": {
+     "p": 1,
+     "t": "M.Tech/M.E. in Remote Sensing, Geoinformatics, Electronics, Computer Science"
+    }
+   },
+   "posts": [
+    {
+     "id": "associate",
+     "name": "Project Associate",
+     "vacancies": 1,
+     "age": {
+      "max": 35,
+      "on": "2027-01-03"
+     },
+     "edu": {
+      "text": "M.E./M.Tech in Remote Sensing, Geoinformatics, Electronics or Computer Science, or M.Sc. in Physics, Agriculture, Environmental Science or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "msc-agri",
+         "msc-geology",
+         "msc-marine",
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "assistant",
+     "name": "Project Assistant",
+     "vacancies": 1,
+     "age": {
+      "max": 30,
+      "on": "2027-01-03"
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "B.Tech/B.E. or B.Sc./M.Sc. in Physics, Electronics, Computer Science, Agriculture"
+      }
+     },
+     "edu": {
+      "text": "B.E./B.Tech, B.Sc. or M.Sc. in Physics, Electronics, Computer Science, Agriculture, Geoinformatics, Environmental Science or a related subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-ece",
+         "eng-cs",
+         "eng-agri",
+         "bsc-physics",
+         "bsc-agri",
+         "bsc-env"
+        ],
+        "maybe": [
+         "eng-eee",
+         "eng-elec",
+         "eng-instr",
+         "eng-civil",
+         "bca",
+         "bsc-pcm",
+         "bsc-geology"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-geology",
+         "msc-marine",
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "id": "jipmer-metformin-trial-2026",
+   "title": "Project Technical Support and Project Nurse (stroke study)",
+   "org": "JIPMER, Puducherry",
+   "level": "Central",
+   "state": "PY",
+   "kind": "Contract (1 year, can be extended)",
+   "vacancies": 2,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-03",
+   "closesTime": "5:00 pm",
+   "closesNote": "Email the filled form with your CV and papers in one PDF.",
+   "apply": "https://jipmer.edu.in",
+   "notice": "https://jipmer.edu.in/sites/default/files/REC-02%20Recruitment%20for%20the%20post%20of%20Project%20Technical%20Support-III%20%26%20Project%20Nurse-II%20under%20ICMR%20funded%20Metformin%20Trial_0.pdf",
+   "relax": {
+    "unclear": true
+   },
+   "language": {
+    "states": [
+     "TN",
+     "PY"
+    ],
+    "text": "You can read, speak and write Tamil."
+   },
+   "notes": [
+    "The written test and interview are on 12 January 2027 at JIPMER.",
+    "The pay is ₹33,600 a month for Technical Support and ₹24,000 for the Nurse.",
+    "For Technical Support, the notice does not say on which day age is counted. We used the last date."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "The last date for sending complete applications by email is up to 5 pm of 03/01/2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "Not exceeding 35 years, with relaxation as per applicable ICMR rules."
+    },
+    "relax": {
+     "p": 1,
+     "t": "with relaxation as per applicable ICMR rules."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Three-year graduate degree in Life Sciences /Nursing / Allied Health"
+    }
+   },
+   "posts": [
+    {
+     "id": "pts3",
+     "name": "Project Technical Support III",
+     "vacancies": 1,
+     "age": {
+      "max": 35,
+      "on": "2027-01-03"
+     },
+     "needs": [
+      "You can use data software such as REDCap."
+     ],
+     "edu": {
+      "text": "PG degree in Life Sciences, Nursing or Clinical Research, or a degree in Life Sciences, Nursing or Allied Health with 3 years of experience",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio",
+         "bsc-biotech",
+         "nursing"
+        ],
+        "maybe": [
+         "physio",
+         "radiography",
+         "pharmacy",
+         "mbbs"
+        ],
+        "needs": [
+         "You have 3 years of experience in this field after your degree."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "nurse2",
+     "name": "Project Nurse II",
+     "vacancies": 1,
+     "age": {
+      "max": 30,
+      "on": "2027-01-03"
+     },
+     "needs": [
+      "You are registered with a State Nursing Council."
+     ],
+     "checks": [
+      "You passed with at least second class."
+     ],
+     "src": {
+      "age": {
+       "p": 5,
+       "t": "30 years (as on last date of receipt of applications)"
+      },
+      "relax": {
+       "p": 5,
+       "t": "Age concessions applicable as per ICMR norms"
+      },
+      "edu": {
+       "p": 4,
+       "t": "BSc Nursing/Post Basic BSc Nursing/Three-year General Nursing and Midwifery (GNM)"
+      }
+     },
+     "edu": {
+      "text": "B.Sc. Nursing, Post Basic B.Sc. Nursing or GNM",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "nursing"
+        ]
+       },
+       {
+        "need": "diploma",
+        "fields": [
+         "nursing"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "id": "ircon-company-secretary-13-2026",
+   "title": "Company Secretary",
+   "org": "IRCON International Limited, New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (1 year, can be extended)",
+   "vacancies": 3,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-11",
+   "closes": "2027-01-04",
+   "closesNote": "Send the form by post to IRCON, C-4, District Centre, Saket, New Delhi 110017. It must arrive by this date.",
+   "apply": "https://www.ircon.org",
+   "notice": "https://ircon.org/sites/default/files/2026-12/CS_Advt_13_2026.pdf",
+   "age": {
+    "max": 35,
+    "on": "2026-12-01"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "notes": [
+    "The pay is ₹50,000 a month with less than 2 years of experience, and ₹55,000 with 2 years or more."
+   ],
+   "src": {
+    "dates": {
+     "p": 3,
+     "t": "04.01.2027 as per address given in the table below"
+    },
+    "posted": {
+     "p": 1,
+     "t": "Date: 11.12.2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "30 Years (0 to less than 2 years)…35 Years (02 years and above)"
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age Relaxations as per Government of India’s guidelines"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Associate Member of the Institute of Company Secretaries of India (ICSI)"
+    },
+    "seats": {
+     "p": 1,
+     "t": "UR-03"
+    }
+   },
+   "posts": [
+    {
+     "id": "cs",
+     "name": "Company Secretary",
+     "vacancies": 3,
+     "seats": {
+      "UR": 3
+     },
+     "needs": [
+      "You are a qualified Company Secretary (ACS).",
+      "If you are over 30, you have at least 2 years of experience after qualifying."
+     ],
+     "edu": {
+      "text": "Company Secretary (Associate Member of ICSI)",
+      "anyOf": [
+       {
+        "need": "12",
+        "fields": "any"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "id": "edc-goa-junior-assistant-2026",
+   "title": "Junior Assistant (Trainee)",
+   "org": "EDC Limited, Goa",
+   "level": "State",
+   "state": "GA",
+   "kind": "Trainee job",
+   "vacancies": 4,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-19",
+   "closes": "2027-01-04",
+   "closesTime": "5:00 pm",
+   "closesNote": "Give the paper form at the EDC office, Panaji.",
+   "apply": "https://edc-goa.com",
+   "notice": "https://edc-goa.com/wp-content/uploads/2026/12/Advertisement-Junior-Assistant-Trainee.pdf",
+   "relax": {
+    "none": true
+   },
+   "domicile": {
+    "states": [
+     "GA"
+    ],
+    "mode": "required",
+    "text": "You need a 15-year residence certificate of Goa."
+   },
+   "needs": [
+    "You have a certificate course in MS Windows and MS Office.",
+    "You can type at least 30 words a minute on a computer."
+   ],
+   "checks": [
+    "You have lived in Goa for 15 years and have the certificate.",
+    "You know Konkani.",
+    "You have a valid Employment Exchange card."
+   ],
+   "notes": [
+    "Age is counted in completed years: up to 45, or 48 for the OBC seats.",
+    "1 of the 4 seats is for a person with a locomotor disability.",
+    "The pay is ₹30,000 a month."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "The applications should be received by the EDC Limited latest by, 04/01/2027 by 05:00 pm."
+    },
+    "posted": {
+     "p": 1,
+     "t": "Date: 19/12/2026"
+    },
+    "age": {
+     "p": 2,
+     "t": "The age of the candidate will be counted as completed years, as on 30/11/2026."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Degree in Engineering"
+    },
+    "domicile": {
+     "p": 3,
+     "t": "Valid 15 years Residence Certificate"
+    },
+    "seats": {
+     "p": 1,
+     "t": "(UR - 1 no.; OBC - 2 nos.; EWS - 1 no.)"
+    }
+   },
+   "posts": [
+    {
+     "id": "ur",
+     "name": "Junior Assistant (Trainee)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "age": {
+      "max": 46,
+      "notCompleted": true,
+      "on": "2026-11-30"
+     },
+     "edu": {
+      "text": "Degree in IT, Computer Science or Civil Engineering, or Company Secretary",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs",
+         "eng-civil"
+        ],
+        "checks": [
+         "At least 65% marks in your engineering degree."
+        ]
+       },
+       {
+        "need": "12",
+        "fields": "any",
+        "needs": [
+         "You are a qualified Company Secretary (ACS)."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "obc-law",
+     "name": "Junior Assistant (Trainee)",
+     "vacancies": 1,
+     "seats": {
+      "OBC": 1
+     },
+     "age": {
+      "max": 49,
+      "notCompleted": true,
+      "on": "2026-11-30"
+     },
+     "edu": {
+      "text": "Law degree",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "law"
+        ],
+        "checks": [
+         "Your law degree is first class."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "law with 1st class (3 years or 5 years"
+      }
+     }
+    },
+    {
+     "id": "obc-hr",
+     "name": "Junior Assistant (Trainee)",
+     "vacancies": 1,
+     "seats": {
+      "OBC": 1
+     },
+     "age": {
+      "max": 49,
+      "notCompleted": true,
+      "on": "2026-11-30"
+     },
+     "edu": {
+      "text": "B.Com, BBA or BCA with a full-time MBA in HR, or Company Secretary",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-hr"
+        ],
+        "degreeFields": [
+         "bcom",
+         "bba",
+         "bca"
+        ],
+        "checks": [
+         "Your degree is first class."
+        ]
+       },
+       {
+        "need": "12",
+        "fields": "any",
+        "needs": [
+         "You are a qualified Company Secretary (ACS)."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "MBA in HR (full time)"
+      }
+     }
+    },
+    {
+     "id": "ews",
+     "name": "Junior Assistant (Trainee)",
+     "vacancies": 1,
+     "seats": {
+      "EWS": 1
+     },
+     "age": {
+      "max": 46,
+      "notCompleted": true,
+      "on": "2026-11-30"
+     },
+     "edu": {
+      "text": "Degree in IT, Computer Science or Civil Engineering, or a law degree",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs",
+         "eng-civil"
+        ],
+        "checks": [
+         "At least 65% marks in your engineering degree."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "law"
+        ],
+        "checks": [
+         "Your law degree is first class."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Degree in Engineering"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "id": "iit-kanpur-tribeeyeai-2026",
+   "title": "Project Associate-I (eye care AI project)",
+   "org": "IIT Kanpur",
+   "level": "Central",
+   "state": "UP",
+   "kind": "Contract (1 year, can be extended)",
+   "vacancies": 2,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-04",
+   "apply": "https://www.iitk.ac.in",
+   "notice": "https://www.iitk.ac.in/dord/project/doms-pa-Ib-24-12-26.html",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "The pay is ₹30,000 a month.",
+    "The work includes field visits and travel."
+   ],
+   "src": {
+    "dates": {
+     "p": 5,
+     "t": "04 January 2027"
+    },
+    "age": {
+     "p": 3,
+     "t": "Bachelor's Degree in Engineering or Technology"
+    },
+    "edu": {
+     "p": 3,
+     "t": "Bachelor's Degree in Engineering or Technology"
+    }
+   },
+   "edu": {
+    "text": "B.E./B.Tech (4 years), any branch",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "eng-civil",
+       "eng-mech",
+       "eng-elec",
+       "eng-eee",
+       "eng-ece",
+       "eng-instr",
+       "eng-cs",
+       "eng-chem",
+       "eng-agri",
+       "eng-food",
+       "eng-ship",
+       "eng-textile",
+       "eng-other"
+      ]
+     }
+    ]
+   },
+   "posts": [
+    {
+     "id": "pa",
+     "name": "Project Associate-I(b)",
+     "vacancies": 2
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "id": "rabindra-bharati-research-assistant-2026",
+   "title": "Research Assistant (university projects)",
+   "org": "Rabindra Bharati University, Kolkata",
+   "level": "State",
+   "state": "WB",
+   "kind": "Temporary (9 months)",
+   "vacancies": 4,
+   "opens": "2026-12-17",
+   "closes": "2027-01-05",
+   "closesTime": "5:00 pm",
+   "closesNote": "Give 5 copies of the form for each post at the Development Office, 56A, B.T. Road, Kolkata 700050.",
+   "apply": "https://www.rbu.ac.in",
+   "notice": "https://www.rbu.ac.in/upload/4e48ef566b1c9e05b80ed4c40a0e186b.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "At least 55% marks, or 50% for SC, ST, OBC and disabled people."
+   ],
+   "notes": [
+    "The pay is ₹10,000 a month.",
+    "The fee is ₹200 for each post, by demand draft."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "is 5:00 p.m. of 5th January,2027."
+    },
+    "age": {
+     "p": 2,
+     "t": "Eligibility Criteria:"
+    },
+    "edu": {
+     "p": 2,
+     "t": "M.A. in Rabindra Sangeet with minimum 55% marks"
+    }
+   },
+   "posts": [
+    {
+     "id": "history",
+     "name": "Research Assistant (History)",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.A. in History",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "M.A. in History"
+      }
+     }
+    },
+    {
+     "id": "journalism",
+     "name": "Research Assistant (Mass Communication)",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.A. in Mass Communication and Journalism, or Journalism",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "M.A. in Mass Communica"
+      }
+     }
+    },
+    {
+     "id": "music",
+     "name": "Research Assistant (Rabindra Sangeet)",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.A. in Rabindra Sangeet",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "M.A. in Rabindra Sangeet with minimum 55% marks"
+      }
+     }
+    },
+    {
+     "id": "print",
+     "name": "Research Assistant (Graphics-Printmaking)",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.V.A. or M.F.A. in Graphics-Printmaking",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "M.V.A./M.F.A in Graphics-Printmaking"
+      }
+     }
+    }
+   ]
   }
  ]
 }
