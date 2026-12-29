@@ -43,6 +43,12 @@ Then open http://localhost:4173.
 2. The job rules have no mistakes (`npm run check`).
 3. The site builds and every test passes.
 
+Some big official websites do not answer servers outside India. In a trial on 30 December 2026, GitHub could read 1,230 of the 1,279 websites. A computer in India can read most of the others in about a minute, and should do so at least once every 14 days, because older notices of a silent website are dropped:
+
+```bash
+git pull && npm run collect -- --failed && npm test && git commit -am "Read the websites that did not answer" && git push
+```
+
 If a check fails, nothing changes and the live site stays as it was. The program updates links to notices only. It never adds or changes an eligibility rule: a rule is added only after the official notice has been read.
 
 ## Hosting

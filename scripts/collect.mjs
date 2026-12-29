@@ -1,5 +1,6 @@
 // Reads every official site in data/sources.json and writes data/notices.json.
 // Run: npm run collect. A site that fails keeps its last known notices for 14 days.
+// npm run collect -- ssc bsf   reads only these. npm run collect -- --failed   reads only the sites that failed last time.
 import { readFile, writeFile } from "node:fs/promises";
 import https from "node:https";
 import http from "node:http";
@@ -11,9 +12,11 @@ import { parsePage, parseSsc, parseTable } from "../src/notices.js";
 const at = (p) => new URL(`../${p}`, import.meta.url);
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
 const all = JSON.parse(await readFile(at("data/sources.json"), "utf8"));
-const only = process.argv.slice(2);
-const sources = only.length ? all.filter((s) => only.includes(s.id)) : all;
+const args = process.argv.slice(2);
 const old = await readFile(at("data/notices.json"), "utf8").then(JSON.parse, () => ({ notices: [], status: {} }));
+const only = args.includes("--failed") ? Object.keys(old.status).filter((k) => old.status[k].error) : args;
+if (args.includes("--failed") && !only.length) { console.log("Every site answered last time."); process.exit(); }
+const sources = only.length ? all.filter((s) => only.includes(s.id)) : all;
 
 // Some government servers are old and need this flag to connect. Certificates are still fully checked.
 const agent = new https.Agent({ secureOptions: constants.SSL_OP_LEGACY_SERVER_CONNECT });
