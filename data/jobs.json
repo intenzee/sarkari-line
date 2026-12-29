@@ -80541,6 +80541,158 @@
     }
    ],
    "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "rites-gm-jgm-metro-2027",
+   "opens": "2026-12-23",
+   "title": "General Manager and Joint General Manager (Metro works)",
+   "org": "RITES",
+   "level": "PSU",
+   "kind": "Regular job",
+   "posted": "2026-12-23",
+   "closes": "2027-01-27",
+   "apply": "https://www.rites.com/Career",
+   "age": {
+    "max": 49,
+    "on": "2027-01-27"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "PwBD": 10,
+    "pwbd": "add",
+    "state": {
+     "JK": 5
+    },
+    "reservedOnly": true
+   },
+   "checks": [
+    "At least 60% marks in the required degree, because the seat is General.",
+    "The seat is General. The notice says category relaxation is for reserved posts, so ask RITES if you need the extra years."
+   ],
+   "notes": [
+    "RITES regular and contract employees get 5 more years.",
+    "The fee is ₹600 plus tax for General and OBC, and ₹300 plus tax for EWS, SC, ST and people with disabilities."
+   ],
+   "edu": {
+    "text": "Full-time degree in Civil Engineering",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "eng-civil"
+      ]
+     }
+    ]
+   },
+   "posts": [
+    {
+     "id": "gm",
+     "name": "GM (Team Leader, Metro works)",
+     "vacancies": 1,
+     "age": {
+      "max": 49,
+      "on": "2027-01-27"
+     },
+     "edu": {
+      "text": "Full-time degree in Civil Engineering",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 19 years of experience after your degree, 15 of them managing metro or high speed rail projects, and 5 years as team leader, project director or their deputy.",
+      "You have worked 2 years at pay level 13 (₹90,000–2,40,000 in a public company), or your private pay is at least ₹41.61 lakh a year."
+     ],
+     "src": {
+      "extra": {
+       "p": 1,
+       "t": "Minimum 15 years of experience in Project Management"
+      }
+     },
+     "seats": {
+      "UR": 1
+     }
+    },
+    {
+     "id": "jgm",
+     "name": "JGM (Geotechnical Expert, Metro works)",
+     "vacancies": 1,
+     "age": {
+      "max": 43,
+      "on": "2027-01-27"
+     },
+     "edu": {
+      "text": "Full-time degree in Civil Engineering and a master's degree in Geotechnical Engineering",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mtech"
+        ],
+        "degreeFields": [
+         "eng-civil"
+        ],
+        "needs": [
+         "Your master's degree is in Geotechnical Engineering."
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 13 years of experience after your degree, 9 of them in ground investigation and foundation work for metro or high speed rail, and 3 years as a geotechnical expert.",
+      "You have worked 2 years at pay level 12 (₹70,000–2,00,000 in a public company), or your private pay is at least ₹31.06 lakh a year."
+     ],
+     "src": {
+      "age": {
+       "p": 1,
+       "t": "43 Years"
+      },
+      "edu": {
+       "p": 2,
+       "t": "Full Time Bachelor's Degree in Civil Engineering, AND, Master's Degree in Geotechnical Engineering."
+      },
+      "extra": {
+       "p": 2,
+       "t": "Minimum 09 years of experience"
+      }
+     },
+     "seats": {
+      "UR": 1
+     }
+    }
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "27.01.2027"
+    },
+    "posted": {
+     "p": 1,
+     "t": "Commencement of submission of online application and online payment of fees 23.12.2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "49 Years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Full-time Bachelor’s Degree in Civil Engineering"
+    },
+    "relax": {
+     "p": 4,
+     "t": "OBC-NCL Category: 3 years"
+    }
+   },
+   "checkedOn": "2026-12-30",
+   "notice": "https://rites.com/Upload/Career/RG_16-R1_26__RG_17-R1_26_adv_pdf-2026-Dec-23-23-23-8.pdf",
+   "vacancies": 2
   }
  ]
 }
