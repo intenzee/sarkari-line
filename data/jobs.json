@@ -84367,6 +84367,361 @@
     }
    ],
    "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "thsti-12-i-walkin-jan-13-2027",
+   "title": "Project Associate-I and II, diabetes and breast cancer projects (walk-in)",
+   "org": "BRIC – Translational Health Science and Technology Institute (THSTI), Faridabad",
+   "level": "Central",
+   "state": "HR",
+   "kind": "Temporary (project work)",
+   "vacancies": 2,
+   "opens": null,
+   "opensNote": "There is no form to send before the walk-in interview.",
+   "closes": "2027-01-13",
+   "closesNote": "This is the walk-in day, 13 January 2027. Reach THSTI, Faridabad by 9:00 am. Late comers are not allowed in.",
+   "apply": "https://thsti.res.in/en/Jobs",
+   "notice": "https://thsti.res.in/public/upload/news/1798546095img.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-13"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "PwBD": 10,
+    "pwbd": "add",
+    "esm": {
+     "type": "service",
+     "plus": 3
+    }
+   },
+   "checks": [
+    "Central government employees get up to 5 more years of age. THSTI staff get the years they have served."
+   ],
+   "notes": [
+    "Level I pays ₹31,000 plus HRA with NET, GATE or a similar national exam, and ₹25,000 plus HRA without it. Level II pays ₹35,000 or ₹28,000 plus HRA.",
+    "Bring your latest CV, original papers, one set of photocopies and a photo ID.",
+    "There may be a written or skill test on the same day."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "13th January 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "35 years"
+    },
+    "relax": {
+     "p": 6,
+     "t": "1. By five years for candidates belonging to SC/ST communities. 2. By three years for candidates belonging to OBC communities. 3. For Persons with Benchmark Disabilities (PwBD)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "branch of Life Sciences or Chemical Sciences from a recognized university."
+    }
+   },
+   "posts": [
+    {
+     "id": "diabetes",
+     "name": "Project Associate-I or II (type 2 diabetes study)",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E., B.Tech, M.Sc. or M.Tech in Life Sciences or Chemical Sciences. Level II also needs 2 years of research experience",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine",
+         "mtech"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "eng-chem",
+         "eng-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "branch of Life Sciences or Chemical Sciences from a recognized university."
+      }
+     },
+     "needs": [
+      "You have a strong background in metabolomics and hands-on work with LC-MS instruments."
+     ]
+    },
+    {
+     "id": "cancer",
+     "name": "Project Associate-I (breast cancer drug design)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master's degree in Bioinformatics, Computational Biology, Chemistry, Biophysics, Life Sciences, Molecular Biology, Biotechnology or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine",
+         "mtech"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Master’s in bioinformatics/ computational biology/ Chemistry/ Biophysics/ Life Sciences/ Molecular Biology/ Biotechnology"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "thsti-12-i-walkin-jan-14-2027",
+   "title": "Project Associate-II, eye disease project (walk-in)",
+   "org": "BRIC – Translational Health Science and Technology Institute (THSTI), Faridabad",
+   "level": "Central",
+   "state": "HR",
+   "kind": "Temporary (project work)",
+   "vacancies": 1,
+   "opens": null,
+   "opensNote": "There is no form to send before the walk-in interview.",
+   "closes": "2027-01-14",
+   "closesNote": "This is the walk-in day, 14 January 2027. Reach THSTI, Faridabad by 9:00 am. Late comers are not allowed in.",
+   "apply": "https://thsti.res.in/en/Jobs",
+   "notice": "https://thsti.res.in/public/upload/news/1798546095img.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-14"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "PwBD": 10,
+    "pwbd": "add",
+    "esm": {
+     "type": "service",
+     "plus": 3
+    }
+   },
+   "checks": [
+    "Central government employees get up to 5 more years of age. THSTI staff get the years they have served.",
+    "To be interviewed online, email the project head with your papers by 10.01.2027."
+   ],
+   "notes": [
+    "The pay is ₹42,000 plus HRA with NET, GATE or a similar national exam, and ₹33,000 plus HRA without it.",
+    "Bring your latest CV, original papers, one set of photocopies and a photo ID.",
+    "There may be a written or skill test on the same day."
+   ],
+   "src": {
+    "dates": {
+     "p": 5,
+     "t": "14th January 2027"
+    },
+    "age": {
+     "p": 5,
+     "t": "35 years"
+    },
+    "relax": {
+     "p": 6,
+     "t": "1. By five years for candidates belonging to SC/ST communities. 2. By three years for candidates belonging to OBC communities. 3. For Persons with Benchmark Disabilities (PwBD)"
+    },
+    "edu": {
+     "p": 4,
+     "t": "branch of Life Sciences from a recognized university with at least two"
+    }
+   },
+   "posts": [
+    {
+     "id": "p",
+     "name": "Project Associate-II",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master's degree in any branch of Life Sciences",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 4,
+       "t": "branch of Life Sciences from a recognized university with at least two"
+      }
+     },
+     "needs": [
+      "You have at least 2 years of experience in life sciences, biomaterials and cell biology after your degree."
+     ]
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "thsti-12-i-walkin-jan-15-2027",
+   "title": "Research Associate-I and II and Project Associate-I, neonatal sepsis project (walk-in)",
+   "org": "BRIC – Translational Health Science and Technology Institute (THSTI), Faridabad",
+   "level": "Central",
+   "state": "HR",
+   "kind": "Temporary (project work)",
+   "vacancies": 4,
+   "opens": null,
+   "opensNote": "There is no form to send before the walk-in interview.",
+   "closes": "2027-01-15",
+   "closesNote": "This is the walk-in day, 15 January 2027. Reach THSTI, Faridabad by 9:00 am. Late comers are not allowed in.",
+   "apply": "https://thsti.res.in/en/Jobs",
+   "notice": "https://thsti.res.in/public/upload/news/1798546095img.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-15"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "PwBD": 10,
+    "pwbd": "add",
+    "esm": {
+     "type": "service",
+     "plus": 3
+    }
+   },
+   "checks": [
+    "Central government employees get up to 5 more years of age. THSTI staff get the years they have served."
+   ],
+   "notes": [
+    "The pay plus HRA is ₹58,000 for Research Associate-I, ₹61,000 for Research Associate-II, and ₹37,000 or ₹30,000 for Project Associate-I.",
+    "Bring your latest CV, original papers, one set of photocopies and a photo ID.",
+    "There may be a written or skill test on the same day."
+   ],
+   "src": {
+    "dates": {
+     "p": 3,
+     "t": "15th January 2027"
+    },
+    "age": {
+     "p": 3,
+     "t": "35 years"
+    },
+    "relax": {
+     "p": 6,
+     "t": "1. By five years for candidates belonging to SC/ST communities. 2. By three years for candidates belonging to OBC communities. 3. For Persons with Benchmark Disabilities (PwBD)"
+    },
+    "edu": {
+     "p": 2,
+     "t": "Master's degree in any branch of Life Sciences"
+    }
+   },
+   "posts": [
+    {
+     "id": "pa",
+     "name": "Project Associate-I",
+     "vacancies": 2,
+     "edu": {
+      "text": "Master's degree in any branch of Life Sciences",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Master's degree in any branch of Life Sciences"
+      }
+     }
+    },
+    {
+     "id": "ra1",
+     "name": "Research Associate-I",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D., M.E. or M.Tech in Biotechnology, or M.Pharm., M.D., M.S. or M.V.Sc.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "msc-other",
+         "other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 3,
+       "t": "M.Pharma/ M.D./ M.S./ MVSc. from a recognized university with at least one (1) research paper"
+      }
+     },
+     "needs": [
+      "You have at least one paper in an SCI journal on microbial genetics or genomics."
+     ]
+    },
+    {
+     "id": "ra2",
+     "name": "Research Associate-II",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D., M.E. or M.Tech in Biotechnology, or M.Pharm., M.D., M.S. or M.V.Sc.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "msc-other",
+         "other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 4,
+       "t": "at least one (1) year of post-qualification experience in genomics/ microbial genetics."
+      },
+      "age": {
+       "p": 4,
+       "t": "40 years"
+      }
+     },
+     "needs": [
+      "You have at least one paper in an SCI journal on microbial genetics or genomics.",
+      "You have at least 1 year of experience in genomics or microbial genetics after your degree."
+     ],
+     "age": {
+      "max": 40,
+      "on": "2027-01-15"
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
   }
  ]
 }
