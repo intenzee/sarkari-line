@@ -81661,6 +81661,2712 @@
      }
     }
    ]
+  },
+  {
+   "id": "chadoora-anganwadi-2027",
+   "title": "Anganwadi Worker and Helper, Chadoora (Budgam)",
+   "org": "Child Development Project Office, Chadoora, Jammu and Kashmir",
+   "level": "State",
+   "state": "JK",
+   "kind": "Honorary work (paid an honorarium)",
+   "vacancies": 5,
+   "opens": "2026-12-14",
+   "closes": "2027-01-03",
+   "posted": "2026-12-11",
+   "apply": "https://budgam.nic.in",
+   "notice": "https://cdn.s3waas.gov.in/s31141938ba2c2b13f5505d7c424ebae5f/uploads/2026/12/17969777664228.pdf",
+   "age": {
+    "min": 18,
+    "max": 37,
+    "on": "2027-01-03"
+   },
+   "checks": [
+    "The notice does not say on which date your age is counted. We used the last date to apply.",
+    "3 January is a Sunday. Give the paper form at the office before that if you can."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Last date for submission of applications is 03-01-2027"
+    },
+    "posted": {
+     "p": 1,
+     "t": "Dated: 11 -12 -2026"
+    },
+    "age": {
+     "p": 2,
+     "t": "Women candidates in the age group of 18-37 years shall be eligible."
+    },
+    "edu": {
+     "p": 2,
+     "t": "Minimum qualification for Anganwadi Worker shall be 10+ 2 and maximum graduation."
+    },
+    "gender": {
+     "p": 2,
+     "t": "Women candidates in the age group of 18-37 years shall be eligible."
+    },
+    "domicile": {
+     "p": 2,
+     "t": "The candidate must be domicile of the UT of J&K."
+    }
+   },
+   "domicile": {
+    "states": [
+     "JK"
+    ],
+    "mode": "required",
+    "text": "Only women with a domicile of Jammu and Kashmir can apply."
+   },
+   "gender": [
+    "F"
+   ],
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "Selection is on merit, not by a written exam. For the Worker post, marks in 12th decide.",
+    "For the Helper post, the neediest married woman of the ward is chosen first.",
+    "A family member of a retiring Anganwadi worker or helper gets 2 extra percent points."
+   ],
+   "posts": [
+    {
+     "id": "worker",
+     "name": "Anganwadi Worker",
+     "vacancies": 3,
+     "needs": [
+      "Your name is in the voter list of the ward where the centre is. A woman from a nearby ward is considered only if that ward has no 12th pass candidate.",
+      "The centre is Kaisermulla A (Ward 5), Gund Maqsood A (Ward 2) or Nundbani (Ward 7)."
+     ],
+     "edu": {
+      "text": "12th pass. Anyone who has studied beyond graduation cannot apply",
+      "anyOf": [
+       {
+        "need": "12",
+        "fields": "any"
+       }
+      ],
+      "excludes": {
+       "pg": "any",
+       "text": "The notice says anyone with a qualification higher than graduation will not be considered for this post."
+      }
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Minimum qualification for Anganwadi Worker shall be 10+ 2 and maximum graduation."
+      }
+     }
+    },
+    {
+     "id": "helper",
+     "name": "Anganwadi Helper",
+     "vacancies": 2,
+     "needs": [
+      "You live in the ward where the centre is.",
+      "The centre is Alipora (Ward 6, Chadoora town) or Gopalpora C (Ward 6)."
+     ],
+     "edu": {
+      "text": "10th pass. 8th pass is considered only if the ward has no 10th pass candidate",
+      "anyOf": [
+       {
+        "need": "10"
+       },
+       {
+        "need": "8",
+        "needs": [
+         "You passed 8th, and no 10th pass candidate is available in your ward."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Minimum qualification for Anganwadi Helper shall be matriculation"
+      },
+      "age": {
+       "p": 2,
+       "t": "Women candidates…the age group of 18-37 years shall be eligible."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "beerwah-anganwadi-2027",
+   "title": "Anganwadi Worker and Helper, Beerwah (Budgam)",
+   "org": "Child Development Project Office, Beerwah, Jammu and Kashmir",
+   "level": "State",
+   "state": "JK",
+   "kind": "Honorary work (paid an honorarium)",
+   "vacancies": 5,
+   "opens": "2026-12-15",
+   "closes": "2027-01-05",
+   "posted": "2026-12-15",
+   "apply": "https://www.jkicds.com",
+   "notice": "https://www.jkicds.com/pdf/beerwahwh1512.pdf",
+   "age": {
+    "min": 18,
+    "max": 37,
+    "on": "2026-01-01",
+    "altOn": [
+     "2027-01-05"
+    ],
+    "doubt": "The form asks for your age on 01.01.2026, but the rules do not say which date counts. Please ask the office."
+   },
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated:- 15-12-2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last date for submission of applications is 05-01-2027"
+    },
+    "age": {
+     "p": 3,
+     "t": "Women candidates in the age group of 18-37 years shall be eligible."
+    },
+    "edu": {
+     "p": 3,
+     "t": "Minimum qualification for Anganwadi Worker shall be 10+ 2 and maximum graduation."
+    },
+    "gender": {
+     "p": 3,
+     "t": "Women candidates in the age group of 18-37 years shall be eligible."
+    },
+    "domicile": {
+     "p": 3,
+     "t": "The candidate must be domicile of the UT of J&K."
+    }
+   },
+   "domicile": {
+    "states": [
+     "JK"
+    ],
+    "mode": "required",
+    "text": "Only women with a domicile of Jammu and Kashmir can apply."
+   },
+   "gender": [
+    "F"
+   ],
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "Selection is on merit, not by a written exam. For the Worker post, marks in 12th decide.",
+    "For the Helper post, the neediest married woman of the ward is chosen first.",
+    "A family member of a retiring Anganwadi worker or helper gets 2 extra percent points."
+   ],
+   "posts": [
+    {
+     "id": "worker",
+     "name": "Anganwadi Worker",
+     "vacancies": 2,
+     "needs": [
+      "Your name is in the voter list of the ward where the centre is. A woman from a nearby ward is considered only if that ward has no 12th pass candidate.",
+      "The centre is Dhobi Mohalla Beerwah (Ward 5) or Hazzerpora A (Ward 3)."
+     ],
+     "edu": {
+      "text": "12th pass. Anyone who has studied beyond graduation cannot apply",
+      "anyOf": [
+       {
+        "need": "12",
+        "fields": "any"
+       }
+      ],
+      "excludes": {
+       "pg": "any",
+       "text": "The notice says anyone with a qualification higher than graduation will not be considered for this post."
+      }
+     },
+     "src": {
+      "edu": {
+       "p": 3,
+       "t": "Minimum qualification for Anganwadi Worker shall be 10+ 2 and maximum graduation."
+      }
+     }
+    },
+    {
+     "id": "helper",
+     "name": "Anganwadi Helper",
+     "vacancies": 3,
+     "needs": [
+      "You live in the ward where the centre is.",
+      "The centre is Hayatpora (Ward 9), Lalpora B (Ward 5) or Kandhama C (Ward 1)."
+     ],
+     "edu": {
+      "text": "10th pass. 8th pass is considered only if the ward has no 10th pass candidate",
+      "anyOf": [
+       {
+        "need": "10"
+       },
+       {
+        "need": "8",
+        "needs": [
+         "You passed 8th, and no 10th pass candidate is available in your ward."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 4,
+       "t": "Minimum qualification for Anganwadi Helper shall be matriculation."
+      },
+      "age": {
+       "p": 4,
+       "t": "Women Candidate in the age group of 18-37 years shall be eligible."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "barabanki-nhm-medical-officer-2027",
+   "title": "Medical Officer (walk-in)",
+   "org": "Chief Medical Officer, Barabanki (National Health Mission)",
+   "level": "State",
+   "state": "UP",
+   "kind": "Contract (one financial year, can be extended)",
+   "vacancies": 7,
+   "opens": null,
+   "opensNote": "There is no form to send before the walk-in interview.",
+   "closes": "2027-01-05",
+   "closesNote": "This is the walk-in day. The interview runs from 11:00 am to 3:00 pm at the Chief Medical Officer's office, Barabanki.",
+   "apply": "https://barabanki.nic.in/",
+   "notice": "https://cdn.s3waas.gov.in/s3705f2172834666788607efbfca35afb3/uploads/2026/12/17978535748000.pdf",
+   "age": {
+    "max": 65,
+    "on": "2027-01-05"
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "MBBS degree and medical council registration",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "mbbs"
+      ]
+     }
+    ]
+   },
+   "needs": [
+    "You have an MBBS degree (not BDS or AYUSH) and are registered with the UP or Indian medical council."
+   ],
+   "checks": [
+    "The notice counts your age on the day it was published but does not print that day. We used the interview date."
+   ],
+   "notes": [
+    "The pay is ₹1,00,000 a month.",
+    "Bring your bio-data, original papers, registration, two photos and one set of self-attested copies.",
+    "The number of posts can change."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "वॉक–इन–इन्टरव्यु दिनांक–05/01/2027",
+     "en": "Walk-in interview on 05/01/2027, from 11:00 am to 3:00 pm."
+    },
+    "age": {
+     "p": 1,
+     "t": "इच्छुक अभ्यर्थी की आयु विज्ञापन प्रकाशित होने की तिथि पर 65 वर्ष से अधिक न हो।",
+     "en": "The candidate must not be more than 65 years old on the date the advertisement is published."
+    },
+    "edu": {
+     "p": 1,
+     "t": "MBBS डिग्री तथा उ0प्र0/भा0चि0प0 से पंजीकृत",
+     "en": "MBBS degree, and registered with the Uttar Pradesh or Indian medical council."
+    },
+    "seats": {
+     "p": 1,
+     "t": "रिक्त पदों का विवरण (आरक्षण सहित",
+     "en": "Details of vacant posts, with reservation."
+    }
+   },
+   "posts": [
+    {
+     "id": "child",
+     "name": "Medical Officer, newborn care unit (Sirauli Gauspur)",
+     "vacancies": 2,
+     "seats": {
+      "UR": 0,
+      "OBC": 1,
+      "SC": 1,
+      "ST": 0,
+      "EWS": 0
+     }
+    },
+    {
+     "id": "ncd",
+     "name": "General Physician (Dewa and Dariyabad health centres)",
+     "vacancies": 2,
+     "seats": {
+      "UR": 1,
+      "OBC": 1,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     }
+    },
+    {
+     "id": "emo",
+     "name": "Emergency Medical Officer (district hospitals)",
+     "vacancies": 2,
+     "seats": {
+      "UR": 1,
+      "OBC": 1,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     }
+    },
+    {
+     "id": "lady",
+     "name": "Lady Medical Officer (Haidergarh health centre)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "gender": [
+      "F"
+     ],
+     "src": {
+      "gender": {
+       "p": 1,
+       "t": "महिला चिकित्साधिकारी",
+       "en": "Lady Medical Officer"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "ecil-general-manager-14-2026",
+   "title": "General Manager (HR, Finance and Technical), backlog posts for OBC, SC and ST",
+   "org": "Electronics Corporation of India",
+   "level": "Central",
+   "state": "TG",
+   "kind": "Regular job",
+   "vacancies": 7,
+   "opens": "2026-12-19",
+   "posted": "2026-12-19",
+   "closes": "2027-01-08",
+   "closesTime": "2:00 pm",
+   "closesNote": "The signed form and papers must also reach ECIL, Hyderabad by 15.01.2027, 2:00 pm.",
+   "apply": "https://www.ecil.co.in",
+   "notice": "https://www.ecil.co.in/jobs/Advt_14_2026.pdf",
+   "age": {
+    "max": 55,
+    "on": "2026-11-30"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "PwBD": 10,
+    "pwbd": "add",
+    "cap": 58
+   },
+   "needs": [
+    "You are working now in a central or state public company, the central government or a private company, and you meet the pay or post level in section 2.2 of the notice."
+   ],
+   "checks": [
+    "People who lived in Jammu and Kashmir from 1980 to 1989 get 5 more years of age, but nobody can be over 58.",
+    "You need a first class with 60% marks. SC and ST candidates need 50%."
+   ],
+   "notes": [
+    "Selection is by interview only.",
+    "The pay scale is ₹1,20,000 to ₹2,80,000.",
+    "The fee is ₹1,000. SC, ST, disabled people and ex-servicemen pay nothing.",
+    "Distance and part-time courses are not accepted."
+   ],
+   "src": {
+    "dates": {
+     "p": 5,
+     "t": "application process will be operational from 19.12.2026 (14.00 hrs.) to 08.01.2027 (14.00 hrs.)."
+    },
+    "posted": {
+     "p": 1,
+     "t": "Dt: 19/12/2026"
+    },
+    "age": {
+     "p": 3,
+     "t": "The crucial date for determining the age limit and Post qualification experience will be as on 30.11.2026"
+    },
+    "relax": {
+     "p": 3,
+     "t": "Upper age limit is relaxable by 5 years for SC/ST and 3 years for OBC candidates."
+    },
+    "edu": {
+     "p": 1,
+     "t": "First Class & not less than 60%"
+    },
+    "seats": {
+     "p": 3,
+     "t": "OBC-02, SC-02,"
+    },
+    "extra": {
+     "p": 2,
+     "t": "The applicant must, on the last date of submission of application, as well as during the selection process should"
+    }
+   },
+   "posts": [
+    {
+     "id": "hr",
+     "name": "General Manager (HR)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 0,
+      "OBC": 1,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "needs": [
+      "You have at least 24 years of experience in this field after your qualification, counted on 30.11.2026, including a senior management post."
+     ],
+     "edu": {
+      "text": "Two-year full-time PG degree, diploma or MBA in HR, personnel management, industrial relations or social work, first class with 60% marks",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-hr"
+        ],
+        "maybe": [
+         "msw",
+         "mba-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "MBA in HR/ Personnel"
+      }
+     }
+    },
+    {
+     "id": "finance",
+     "name": "General Manager (Finance)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 0,
+      "OBC": 1,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "needs": [
+      "You have at least 24 years of experience in this field after your qualification, counted on 30.11.2026, including a senior management post."
+     ],
+     "edu": {
+      "text": "Qualified Chartered Accountant or Cost Accountant",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ca-cma"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Qualified Chartered Accountant or Cost Accountant"
+      }
+     }
+    },
+    {
+     "id": "technical",
+     "name": "General Manager (Technical)",
+     "vacancies": 5,
+     "seats": {
+      "UR": 0,
+      "OBC": 2,
+      "SC": 2,
+      "ST": 1,
+      "EWS": 0
+     },
+     "needs": [
+      "You have at least 24 years of experience in this field after your qualification, counted on 30.11.2026, including a senior management post."
+     ],
+     "edu": {
+      "text": "Four-year engineering degree in electronics, communication, electrical and electronics, instrumentation, mechanical or computer science, first class with 60% marks",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-ece",
+         "eng-eee",
+         "eng-mech",
+         "eng-cs"
+        ],
+        "maybe": [
+         "eng-instr"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Four Years full time degree"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "cuj-ba-bed-assistant-professor-63-2026",
+   "title": "Assistant Professor, B.A. B.Ed. course (walk-in)",
+   "org": "Central University of Jharkhand, Ranchi",
+   "level": "Central",
+   "state": "JH",
+   "kind": "Contract (one semester, can be extended by one more)",
+   "vacancies": 6,
+   "opens": null,
+   "opensNote": "There is no form to send before the walk-in interview.",
+   "closesNote": "This is the walk-in day, and the notice calls it tentative. Report from 9:30 to 9:45 am at the Administrative Building, Cheri-Manatu, Ranchi. Register online before you go.",
+   "apply": "https://www.cuj.ac.in",
+   "age": {
+    "unstated": "The notice gives no age limit. Please ask before you go."
+   },
+   "relax": {
+    "unclear": true
+   },
+   "needs": [
+    "You have a B.Ed. with at least 55% marks, at least 55% in your postgraduate degree, and NET or a Ph.D. in Education or the subject."
+   ],
+   "checks": [
+    "Look at the university website before you travel. A change of date or time will be posted there.",
+    "SC, ST, OBC and disabled candidates get a relaxation as per government and UGC rules, but the notice gives no figures."
+   ],
+   "notes": [
+    "The pay is ₹57,700 a month.",
+    "Bring original papers with photocopies, one photo and your bio-data.",
+    "The interview may continue the next day."
+   ],
+   "edu": {
+    "text": "Postgraduate degree in the subject with 55% marks, B.Ed., and NET or Ph.D.",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": "any"
+     }
+    ]
+   },
+   "t": "Assistant Professor, B.A. B.Ed. course (walk-in)",
+   "closes": "2027-01-07",
+   "notice": "https://cuj.ac.in/file/Advt.Int.B.A.B.Ed.dec2026.pdf",
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "Tentative Date of Walk-in Interview: 07.01.2027 at 10:30 a.m."
+    },
+    "age": {
+     "p": 1,
+     "t": "Post-Graduate degree"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Post-Graduate degree"
+    },
+    "relax": {
+     "p": 2,
+     "t": "Relaxation in respect of candidates belonging to SC/ST/Differently-abled (Physically and visually) / OBC (Non-creamy layer) categories is provided in accordance with the GOI/UGC rules."
+    }
+   },
+   "posts": [
+    {
+     "id": "english",
+     "name": "Assistant Professor, English",
+     "vacancies": 1,
+     "seats": {
+      "UR": 0,
+      "OBC": 0,
+      "SC": 1,
+      "ST": 0,
+      "EWS": 0
+     },
+     "edu": {
+      "text": "Postgraduate degree in English with 55% marks, B.Ed., and NET or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-english"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Post-Graduate degree English with minimum 55% marks"
+      }
+     }
+    },
+    {
+     "id": "geography",
+     "name": "Assistant Professor, Geography",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "edu": {
+      "text": "Postgraduate degree in Geography with 55% marks, B.Ed., and NET or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other",
+         "msc-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Post-Graduate degree in Geography with minimum 55% marks"
+      }
+     }
+    },
+    {
+     "id": "hindi",
+     "name": "Assistant Professor, Hindi",
+     "vacancies": 1,
+     "seats": {
+      "UR": 0,
+      "OBC": 1,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "edu": {
+      "text": "Postgraduate degree in Hindi with 55% marks, B.Ed., and NET or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-hindi"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Post-Graduate degree in Hindi with minimum 55% marks"
+      }
+     }
+    },
+    {
+     "id": "history",
+     "name": "Assistant Professor, History",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "edu": {
+      "text": "Postgraduate degree in History with 55% marks, B.Ed., and NET or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Post-Graduate degree in History with minimum 55% marks"
+      }
+     }
+    },
+    {
+     "id": "polsci",
+     "name": "Assistant Professor, Political Science",
+     "vacancies": 1,
+     "seats": {
+      "UR": 0,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 1
+     },
+     "edu": {
+      "text": "Postgraduate degree in Political Science with 55% marks, B.Ed., and NET or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Post-Graduate degree in Political Science with minimum 55% marks"
+      }
+     }
+    },
+    {
+     "id": "economics",
+     "name": "Assistant Professor, Economics",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "edu": {
+      "text": "Postgraduate degree in Economics with 55% marks, B.Ed., and NET or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "econ"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Post-Graduate degree in Economics with minimum 55% marks"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "cuj-bsc-bed-assistant-professor-62-2026",
+   "title": "Assistant Professor, B.Sc. B.Ed. course (walk-in)",
+   "org": "Central University of Jharkhand, Ranchi",
+   "level": "Central",
+   "state": "JH",
+   "kind": "Contract (one semester, can be extended by one more)",
+   "vacancies": 5,
+   "opens": null,
+   "opensNote": "There is no form to send before the walk-in interview.",
+   "posted": "2026-12-24",
+   "closesNote": "This is the walk-in day, and the notice calls it tentative. Report from 9:30 to 9:45 am at the Administrative Building, Cheri-Manatu, Ranchi. Register online before you go.",
+   "apply": "https://www.cuj.ac.in",
+   "age": {
+    "unstated": "The notice gives no age limit. Please ask before you go."
+   },
+   "relax": {
+    "unclear": true
+   },
+   "needs": [
+    "You have a B.Ed. with at least 55% marks, at least 55% in your postgraduate degree, and NET or a Ph.D. in Education or the subject."
+   ],
+   "checks": [
+    "Look at the university website before you travel. A change of date or time will be posted there.",
+    "SC, ST, OBC and disabled candidates get a relaxation as per government and UGC rules, but the notice gives no figures."
+   ],
+   "notes": [
+    "The pay is ₹57,700 a month.",
+    "Bring original papers with photocopies, one photo and your bio-data.",
+    "The interview may continue the next day."
+   ],
+   "edu": {
+    "text": "Postgraduate degree in the subject with 55% marks, B.Ed., and NET or Ph.D.",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": "any"
+     }
+    ]
+   },
+   "t": "Assistant Professor, B.Sc. B.Ed. course (walk-in)",
+   "closes": "2027-01-08",
+   "notice": "https://cuj.ac.in/file/Advt.Int.B.Sc.B.Ed.dec2026.pdf",
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Tentative Date of Walk-in Interview: 08.01.2027 at 10:30 a.m."
+    },
+    "posted": {
+     "p": 1,
+     "t": "Date:24/12/2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "Post-Graduate degree"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Post-Graduate degree"
+    },
+    "relax": {
+     "p": 2,
+     "t": "Relaxation in respect of candidates belonging to SC/ST/Differently-abled (Physically and visually) / OBC (Non-creamy layer) categories is provided in accordance with the GOI/UGC rules."
+    }
+   },
+   "posts": [
+    {
+     "id": "botany",
+     "name": "Assistant Professor, Botany",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "edu": {
+      "text": "Postgraduate degree in Botany, Life Sciences or Bioscience with 55% marks, B.Ed., and NET or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Post-Graduate degree in Botany or Life Sciences or Bioscience with minimum 55% marks"
+      }
+     }
+    },
+    {
+     "id": "chemistry",
+     "name": "Assistant Professor, Chemistry",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "edu": {
+      "text": "Postgraduate degree in Chemistry with 55% marks, B.Ed., and NET or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Post-Graduate degree Chemistry with minimum 55% marks"
+      }
+     }
+    },
+    {
+     "id": "maths",
+     "name": "Assistant Professor, Mathematics",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "edu": {
+      "text": "Postgraduate degree in Mathematics with 55% marks, B.Ed., and NET or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "maths"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Post-Graduate degree in Mathematics with minimum 55% marks"
+      }
+     }
+    },
+    {
+     "id": "physics",
+     "name": "Assistant Professor, Physics",
+     "vacancies": 1,
+     "seats": {
+      "UR": 0,
+      "OBC": 1,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "edu": {
+      "text": "Postgraduate degree in Physics with 55% marks, B.Ed., and NET or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Post-Graduate degree in Physics with minimum 55% marks"
+      }
+     }
+    },
+    {
+     "id": "zoology",
+     "name": "Assistant Professor, Zoology",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "edu": {
+      "text": "Postgraduate degree in Zoology, Life Sciences or Bioscience with 55% marks, B.Ed., and NET or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-marine",
+         "msc-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Post-Graduate degree in Zoology or Life Sciences or Bioscience with minimum 55% marks"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "smp-kolkata-commander-2027",
+   "title": "Commander (Dredger and Despatch Services), walk-in",
+   "org": "Syama Prasad Mookerjee Port, Kolkata",
+   "level": "Central",
+   "state": "WB",
+   "kind": "Direct recruitment",
+   "vacancies": 6,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-21",
+   "closes": "2027-01-08",
+   "closesNote": "Register by email by this date. The walk-in interview is on 13.01.2027 from 11:00 am at the Port Head Office, 15 Strand Road, Kolkata.",
+   "apply": "https://smportkolkata.shipping.gov.in",
+   "notice": "https://smportkolkata.shipping.gov.in/smpk/wp-content/uploads/2026/12/Commander-DD-Walk-in-notice.pdf",
+   "age": {
+    "max": 43,
+    "on": "2027-01-01"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3
+   },
+   "edu": {
+    "text": "Certificate of Competency as Master (Foreign Going), a Master (Foreign Going) service certificate from the Indian Navy, or a Dredge Master Grade I certificate",
+    "anyOf": [
+     {
+      "need": "none"
+     }
+    ]
+   },
+   "needs": [
+    "You hold one of these certificates: Master (Foreign Going), the same from the Indian Navy, or Dredge Master Grade I.",
+    "You have 2 years of experience as Chief Officer on a sea-going vessel or dredger."
+   ],
+   "checks": [
+    "Employees of a major port can apply up to age 55."
+   ],
+   "notes": [
+    "The pay scale is ₹90,000 to ₹2,40,000.",
+    "Bring the filled form (Annexure I), two photos, and original papers with one self-attested copy."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "latest by 8th January (Friday), 2027."
+    },
+    "posted": {
+     "p": 2,
+     "t": "21/12/2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "Upper age limit should not exceed 43 years."
+    },
+    "relax": {
+     "p": 1,
+     "t": "The upper age limit is relaxable by 05 (five) years for SC & ST candidates and by 03 (three) years for OBC candidates."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Must hold Certificate of Competency as Master (Foreign Going)"
+    },
+    "pwbd": {
+     "p": 1,
+     "t": "The post is not suitable for PWD category."
+    },
+    "seats": {
+     "p": 1,
+     "t": "UR-04, SC-01, OBC-01"
+    }
+   },
+   "posts": [
+    {
+     "id": "p",
+     "name": "Commander (Dredger and Despatch Services)",
+     "vacancies": 6,
+     "seats": {
+      "UR": 4,
+      "OBC": 1,
+      "SC": 1,
+      "ST": 0,
+      "EWS": 0
+     },
+     "noPwBD": true
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "iiest-shibpur-superintendent-35-2026",
+   "title": "Superintendent and Personal Assistant",
+   "org": "Indian Institute of Engineering Science and Technology (IIEST), Shibpur",
+   "level": "Central",
+   "state": "WB",
+   "kind": "Regular job",
+   "vacancies": 5,
+   "opens": "2026-11-09",
+   "posted": "2026-11-09",
+   "closes": "2027-01-08",
+   "closesTime": "11:55 pm",
+   "closesNote": "The date was extended from 09.12.2026. After the online form, send all papers as one PDF through the Google form by 14.01.2027, 11:55 pm.",
+   "apply": "https://iiestsnt.samarth.edu.in",
+   "notice": "https://data.iiests.ac.in/uploads/announcements/files/1794247989_Advt.%20for%20Superintendent%20and%20Personal%20Assistant_IIESTS%202026.pdf",
+   "extraNotice": "https://data.iiests.ac.in/uploads/announcements/files/1796709586_Wbe0Bf_corrigendum-for-advt-recruitment-superintendent-personal-assistant.pdf",
+   "age": {
+    "max": 30,
+    "on": "2027-01-08",
+    "altOn": [
+     "2026-12-09"
+    ],
+    "doubt": "Age is counted on the last date to apply. That date moved from 09.12.2026 to 08.01.2027, and the notice does not say which one counts. Please ask."
+   },
+   "relax": {
+    "unclear": true
+   },
+   "checks": [
+    "Age relaxation is as per central government rules. The notice gives no figures, except up to 5 years for the institute's own staff.",
+    "If you work in a government body, send the form through your office too."
+   ],
+   "notes": [
+    "There is a written test and then a skill test. The merit list uses only the written test marks.",
+    "The fee is ₹1,500. SC, ST and disabled candidates pay ₹1,000.",
+    "The pay is Level 6."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "has been extended…till January 08, 2027 (08-01-2027) up to",
+     "u": "https://data.iiests.ac.in/uploads/announcements/files/1796709586_Wbe0Bf_corrigendum-for-advt-recruitment-superintendent-personal-assistant.pdf"
+    },
+    "posted": {
+     "p": 4,
+     "t": "Advt. No.: RO/NO/26/35, Date: 09.11.2026"
+    },
+    "age": {
+     "p": 4,
+     "t": "Age, qualifications, and experience will be counted as of the last date for submission of the application form."
+    },
+    "relax": {
+     "p": 4,
+     "t": "Relaxation, if any, is admissible as per Central Government Rules."
+    },
+    "edu": {
+     "p": 8,
+     "t": "30 years"
+    },
+    "seats": {
+     "p": 3,
+     "t": "OBC(NCL): 01 and UR: 02"
+    }
+   },
+   "posts": [
+    {
+     "id": "superintendent",
+     "name": "Superintendent",
+     "vacancies": 3,
+     "seats": {
+      "UR": 2,
+      "OBC": 1,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "edu": {
+      "text": "First class bachelor's degree, or a master's degree with 50% marks, in any subject, and knowledge of word processing and spreadsheets",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any",
+        "checks": [
+         "You need a first class in your bachelor's degree, or at least 50% in your master's degree."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "Your bachelor's degree is first class."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 8,
+       "t": "Or Master's Degree in any discipline from a recognized University or Institute with at least 50% marks or equivalent grade"
+      }
+     }
+    },
+    {
+     "id": "pa",
+     "name": "Personal Assistant",
+     "vacancies": 2,
+     "seats": {
+      "UR": 2,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "needs": [
+      "You can write shorthand at 100 words per minute."
+     ],
+     "edu": {
+      "text": "Bachelor's degree in any subject, and stenography at 100 words a minute",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 10,
+       "t": "Bachelor's degree in any discipline or its equivalent from a recognized University/Institute. Minimum speed of 100 w.p.m. In stenography."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "iari-genetics-pulses-walkin-2027",
+   "title": "Research Associate, Senior Research Fellow and Young Professional-II, lentil and mungbean projects (walk-in)",
+   "org": "ICAR – Indian Agricultural Research Institute (IARI), Division of Genetics, New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (up to 31 March 2027, can be extended with the project)",
+   "vacancies": 6,
+   "opens": null,
+   "opensNote": "There is no form to send before the walk-in interview.",
+   "closes": "2027-01-11",
+   "closesNote": "This is the walk-in day. The interview starts at 10:00 am at the Division of Genetics, ICAR-IARI, New Delhi.",
+   "apply": "https://www.iari.res.in",
+   "notice": "https://iari.res.in/files/jobs/Advertiesement_SRF_Div_of_Genetics_21122026.pdf",
+   "age": {
+    "max": 40,
+    "on": "2027-01-11"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "women": 5,
+    "womenMax": true
+   },
+   "checks": [
+    "The notice does not say on which date your age is counted. We used the interview date.",
+    "If a relative works at ICAR or IARI, read point vii of the notice before you go."
+   ],
+   "notes": [
+    "All 6 seats are unreserved.",
+    "Bring the filled form, original papers and one set of self-attested copies. If you have a job, bring a no objection certificate.",
+    "The pay is ₹67,000 plus 30% HRA for Research Associate, ₹37,000 plus HRA for Senior Research Fellow and ₹42,000 for Young Professional-II."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "The walk-in interview will be held on 11.01.2027 at 10:00 AM"
+    },
+    "age": {
+     "p": 2,
+     "t": "RA and YP II: Maximum age is 40 years"
+    },
+    "relax": {
+     "p": 2,
+     "t": "(age relaxation of five years for SC/ST & women and three years for OBC)"
+    },
+    "edu": {
+     "p": 2,
+     "t": "Master’s degree in Genetics /Plant Breeding/"
+    },
+    "seats": {
+     "p": 1,
+     "t": "The position is unreserved"
+    }
+   },
+   "posts": [
+    {
+     "id": "ra",
+     "name": "Research Associate (lentil)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "needs": [
+      "You have a Ph.D. in one of these subjects."
+     ],
+     "edu": {
+      "text": "Ph.D. in Genetics, Plant Breeding, Biotechnology, Botany or a related life science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other",
+         "mtech"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "PhD degree in Genetics /Plant Breeding/"
+      }
+     }
+    },
+    {
+     "id": "srf",
+     "name": "Senior Research Fellow (lentil, 3 projects)",
+     "vacancies": 3,
+     "seats": {
+      "UR": 3,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "age": {
+      "max": 35,
+      "on": "2027-01-11"
+     },
+     "needs": [
+      "Your bachelor's degree took 4 or 5 years. If it took 3 years, you have NET or a Ph.D."
+     ],
+     "edu": {
+      "text": "Master's degree in Genetics, Plant Breeding, Biotechnology, Botany or a related life science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other",
+         "mtech"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "age": {
+       "p": 2,
+       "t": "SRF: Maximum age is 35 years"
+      },
+      "edu": {
+       "p": 1,
+       "t": "with 4/5 years bachelor’s degree. Those with 3 years bachelor’s degree must have UGC/CSIR/ICAR NET qualification or equivalent or a Ph.D."
+      }
+     }
+    },
+    {
+     "id": "yp",
+     "name": "Young Professional-II (mungbean, 2 projects)",
+     "vacancies": 2,
+     "seats": {
+      "UR": 2,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "edu": {
+      "text": "Master's degree in Genetics, Plant Breeding, Biotechnology, Botany or a related life science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other",
+         "mtech"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "thsti-12-i-walkin-jan-12-2027",
+   "title": "Project Associate-I, coronavirus vaccine project (walk-in)",
+   "org": "BRIC – Translational Health Science and Technology Institute (THSTI), Faridabad",
+   "level": "Central",
+   "state": "HR",
+   "kind": "Temporary (project work)",
+   "vacancies": 1,
+   "opens": null,
+   "opensNote": "There is no form to send before the walk-in interview.",
+   "closes": "2027-01-12",
+   "closesNote": "This is the walk-in day, 12 January 2027. Reach THSTI, Faridabad by 9:00 am. Late comers are not allowed in.",
+   "apply": "https://thsti.res.in/en/Jobs",
+   "notice": "https://thsti.res.in/public/upload/news/1798546095img.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-12"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "PwBD": 10,
+    "pwbd": "add",
+    "esm": {
+     "type": "service",
+     "plus": 3
+    }
+   },
+   "checks": [
+    "Central government employees get up to 5 more years of age. THSTI staff get the years they have served."
+   ],
+   "notes": [
+    "The pay is ₹44,000 a month.",
+    "Bring your latest CV, original papers, one set of photocopies and a photo ID.",
+    "There may be a written or skill test on the same day."
+   ],
+   "src": {
+    "dates": {
+     "p": 4,
+     "t": "12th January 2027"
+    },
+    "age": {
+     "p": 4,
+     "t": "35 years"
+    },
+    "relax": {
+     "p": 6,
+     "t": "1. By five years for candidates belonging to SC/ST communities. 2. By three years for candidates belonging to OBC communities. 3. For Persons with Benchmark Disabilities (PwBD)"
+    },
+    "edu": {
+     "p": 4,
+     "t": "Master's degree in any branch of Life Sciences from a recognized university."
+    }
+   },
+   "posts": [
+    {
+     "id": "p",
+     "name": "Project Associate-I",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master's degree in any branch of Life Sciences",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 4,
+       "t": "Master's degree in any branch of Life Sciences from a recognized university."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "cmaml-chennai-contract-02-2026",
+   "title": "Deputy General Manager, Manager and Accounts Assistant",
+   "org": "Chennai Metro Asset Management Limited (CMAML)",
+   "level": "State",
+   "state": "TN",
+   "kind": "Contract (2 years, can be extended)",
+   "vacancies": 7,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-23",
+   "closes": "2027-01-20",
+   "apply": "https://careers.chennaimetrorail.org/",
+   "notice": "https://chennaimetrorail.org/wp-content/uploads/2026/12/CMAML-Detailed-Employment-Notification-No.-CMAML-HR-CON-02-2026-dated-23-12-2026-for-the-post-of-DGM-BD-DGM-Fin-other-posts-on-Contract-Deputation-basis-Final.pdf",
+   "age": {
+    "max": 38,
+    "on": "2026-12-23",
+    "altExtra": 5,
+    "doubt": "The notice says age will be relaxed for deserving and experienced candidates, but gives no figure. Please ask."
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 2,
+    "PwBD": 10,
+    "pwbd": "add",
+    "esm": {
+     "type": "service",
+     "plus": 3
+    },
+    "cap": 58
+   },
+   "checks": [
+    "The 2 extra years for OBC are for the Backward Classes, Most Backward Classes and Denotified Communities. Check that your community counts."
+   ],
+   "notes": [
+    "Selection is by interview and a medical check.",
+    "The monthly pay is ₹1,25,000 for Deputy General Manager, ₹85,000 for Manager and ₹35,000 for Assistant.",
+    "The fee is ₹300. SC and ST candidates pay ₹50, and disabled candidates pay nothing.",
+    "Government staff can also apply on deputation."
+   ],
+   "src": {
+    "dates": {
+     "p": 10,
+     "t": "before 20-01-2027."
+    },
+    "posted": {
+     "p": 1,
+     "t": "dated 23-12-2026"
+    },
+    "age": {
+     "p": 7,
+     "t": "Age, qualification & experience stipulated for the above posts should be as on 23-12-2026."
+    },
+    "relax": {
+     "p": 7,
+     "t": "The age limit prescribed shall be increased by five years in respect of candidates belonging to Scheduled Castes or Scheduled Caste (Arunthathiyars) or Scheduled Tribes and two years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Required Qualification"
+    }
+   },
+   "posts": [
+    {
+     "id": "dgm-bd",
+     "name": "Deputy General Manager (Business Development and Marketing)",
+     "vacancies": 1,
+     "age": {
+      "max": 40,
+      "on": "2026-12-23",
+      "altExtra": 5,
+      "doubt": "The notice says age will be relaxed for deserving and experienced candidates, but gives no figure. Please ask."
+     },
+     "needs": [
+      "You have at least 13 years of officer-level experience in this field, with the pay level or 4 years in a manager post that section 1 of the notice asks for."
+     ],
+     "edu": {
+      "text": "Graduate with an MBA in Marketing",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-mktg"
+        ],
+        "maybe": [
+         "mba-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Must be a Graduate with MBA in Marketing"
+      }
+     }
+    },
+    {
+     "id": "dgm-finance",
+     "name": "Deputy General Manager (Finance)",
+     "vacancies": 1,
+     "age": {
+      "max": 40,
+      "on": "2026-12-23",
+      "altExtra": 5,
+      "doubt": "The notice says age will be relaxed for deserving and experienced candidates, but gives no figure. Please ask."
+     },
+     "needs": [
+      "You have at least 13 years of officer-level experience in this field, with the pay level or 4 years in a manager post that section 1 of the notice asks for."
+     ],
+     "edu": {
+      "text": "Graduate or postgraduate with CA or CMA",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ca-cma"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "with CA / CMA"
+      }
+     }
+    },
+    {
+     "id": "manager-hr",
+     "name": "Manager (Human Resources)",
+     "vacancies": 1,
+     "age": {
+      "max": 38,
+      "on": "2026-12-23",
+      "altExtra": 5,
+      "doubt": "The notice says age will be relaxed for deserving and experienced candidates, but gives no figure. Please ask."
+     },
+     "needs": [
+      "You have at least 7 years of officer-level experience in this field, with the pay level or 4 years in a middle management post that section 1 of the notice asks for."
+     ],
+     "edu": {
+      "text": "Graduate with an MBA in HR or equivalent",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-hr"
+        ],
+        "maybe": [
+         "mba-other",
+         "msw"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 3,
+       "t": "Must be a Graduate with MBA in HR or equivalent"
+      }
+     }
+    },
+    {
+     "id": "manager-bd",
+     "name": "Manager (Business Development)",
+     "vacancies": 1,
+     "age": {
+      "max": 38,
+      "on": "2026-12-23",
+      "altExtra": 5,
+      "doubt": "The notice says age will be relaxed for deserving and experienced candidates, but gives no figure. Please ask."
+     },
+     "needs": [
+      "You have at least 7 years of officer-level experience in this field, with the pay level or 4 years in a middle management post that section 1 of the notice asks for."
+     ],
+     "edu": {
+      "text": "Graduate with an MBA in Marketing",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-mktg"
+        ],
+        "maybe": [
+         "mba-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 4,
+       "t": "Must be a Graduate with MBA in Marketing"
+      }
+     }
+    },
+    {
+     "id": "manager-marketing",
+     "name": "Manager (Marketing)",
+     "vacancies": 1,
+     "age": {
+      "max": 38,
+      "on": "2026-12-23",
+      "altExtra": 5,
+      "doubt": "The notice says age will be relaxed for deserving and experienced candidates, but gives no figure. Please ask."
+     },
+     "needs": [
+      "You have at least 7 years of officer-level experience in this field, with the pay level or 4 years in a middle management post that section 1 of the notice asks for."
+     ],
+     "edu": {
+      "text": "Graduate with an MBA in Marketing",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-mktg"
+        ],
+        "maybe": [
+         "mba-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 5,
+       "t": "Must be a Graduate with MBA in Marketing"
+      }
+     }
+    },
+    {
+     "id": "manager-land",
+     "name": "Manager (Land)",
+     "vacancies": 1,
+     "age": {
+      "max": 38,
+      "on": "2026-12-23",
+      "altExtra": 5,
+      "doubt": "The notice says age will be relaxed for deserving and experienced candidates, but gives no figure. Please ask."
+     },
+     "needs": [
+      "You have at least 7 years of officer-level experience in this field, with the pay level or 4 years in a middle management post that section 1 of the notice asks for."
+     ],
+     "edu": {
+      "text": "B.E. or B.Tech in Civil Engineering",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 5,
+       "t": "Must be a B.E/B.Tech (Civil) graduate"
+      }
+     }
+    },
+    {
+     "id": "assistant",
+     "name": "Assistant (Accounts)",
+     "vacancies": 1,
+     "age": {
+      "max": 28,
+      "on": "2026-12-23",
+      "altExtra": 5,
+      "doubt": "The notice says age will be relaxed for deserving and experienced candidates, but gives no figure. Please ask."
+     },
+     "needs": [
+      "You have at least 2 years of finance and accounts experience in a public or private company."
+     ],
+     "edu": {
+      "text": "Degree or postgraduate degree in Commerce",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bcom"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "mcom"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 6,
+       "t": "Must be a Graduate / Post Graduate in Commerce"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "bihar-state-coop-bank-senior-officers-2027",
+   "title": "Technology, Risk, Banking Operations, Audit and Compliance Officers (senior posts)",
+   "org": "Bihar State Co-operative Bank, Patna",
+   "level": "State",
+   "state": "BR",
+   "kind": "Contract",
+   "vacancies": 5,
+   "opens": "2026-12-18",
+   "posted": "2026-12-17",
+   "closes": "2027-01-18",
+   "closesNote": "Send the paper form by Speed Post to the Managing Director, Bihar State Co-operative Bank, Ashok Rajpath, Patna 800004. It should reach by this date.",
+   "apply": "https://biharscb.bank.in",
+   "notice": "https://biharscb.bank.in/public/uploads/careers/1797673614_2.pdf",
+   "age": {
+    "min": 50,
+    "max": 65,
+    "on": "2026-12-01"
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "You can apply for only one of these posts.",
+    "The bank says it can relax the rules for exceptionally suitable candidates."
+   ],
+   "notes": [
+    "Only people aged 50 to 65 can apply.",
+    "The fee is ₹2,000 by demand draft and is not returned.",
+    "The pay is negotiable. Selection is by shortlisting and an interview."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "Last Date for Submission of Applications: 18-01-2027"
+    },
+    "posted": {
+     "p": 1,
+     "t": "Date- 17.12.2026"
+    },
+    "age": {
+     "p": 2,
+     "t": "Age: (As on 01.12.2026)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "BE / BTech / MTech (IT / CS / Electronics)"
+    }
+   },
+   "posts": [
+    {
+     "id": "cto",
+     "name": "Chief Technology Officer / IT Officer",
+     "vacancies": 1,
+     "needs": [
+      "You have 8 to 12 years of experience in banking IT, FinTech or co-operative bank IT systems."
+     ],
+     "edu": {
+      "text": "B.E., B.Tech or M.Tech in IT, Computer Science or Electronics",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs",
+         "eng-ece"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "BE / BTech / MTech (IT / CS / Electronics)"
+      }
+     }
+    },
+    {
+     "id": "risk",
+     "name": "Risk Management Officer",
+     "vacancies": 1,
+     "needs": [
+      "You have 7 to 12 years of experience in banking risk, treasury or ALM work."
+     ],
+     "edu": {
+      "text": "CA, CFA, FRM, or MBA in Finance or Risk Management",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-fin"
+        ],
+        "maybe": [
+         "ca-cma",
+         "mba-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "CA / CFA / FRM / MBA (Finance / Risk Management)"
+      }
+     }
+    },
+    {
+     "id": "operations",
+     "name": "Banking Operations Officer",
+     "vacancies": 1,
+     "needs": [
+      "You have 8 to 15 years of experience in banking operations."
+     ],
+     "edu": {
+      "text": "Degree or postgraduate degree in Commerce, Banking or Finance",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bcom"
+        ],
+        "maybe": [
+         "bba"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "mcom",
+         "mba-fin"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Graduate / Postgraduate in Commerce, Banking, Finance"
+      }
+     }
+    },
+    {
+     "id": "audit",
+     "name": "Audit and Inspection Officer",
+     "vacancies": 1,
+     "needs": [
+      "You have 8 to 14 years of experience in bank audit, inspection or vigilance."
+     ],
+     "edu": {
+      "text": "CA, CISA, ICWA, or MBA in Finance",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ca-cma",
+         "mba-fin"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "CA / CISA / MBA (Finance) / ICWA"
+      }
+     }
+    },
+    {
+     "id": "compliance",
+     "name": "Compliance Officer",
+     "vacancies": 1,
+     "needs": [
+      "You have 7 to 12 years of experience in banking compliance or regulatory work."
+     ],
+     "edu": {
+      "text": "CA, CS, LLB, or MBA in Finance",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "law"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "mba-fin"
+        ],
+        "maybe": [
+         "ca-cma",
+         "llm"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "CA / CS / LLB / MBA (Finance)"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "ndfdc-executives-2027",
+   "title": "Chief Manager, Assistant Manager and Executive posts",
+   "org": "National Divyangjan Finance and Development Corporation (NDFDC), New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Regular job",
+   "vacancies": 5,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-02-01",
+   "closesNote": "The date was extended from 31.12.2026. The typed form must reach NDFDC, Okhla Phase-I, New Delhi 110020 by post only.",
+   "apply": "https://ndfdc.nic.in/",
+   "notice": "https://ndfdc.nic.in/writereaddata/NHFDC/Advertisement%20of%20various%20posts%20of%20NDFDC.pdf",
+   "extraNotice": "https://ndfdc.nic.in/writereaddata/Job%20Corrigendum-241226.pdf",
+   "age": {
+    "max": 42,
+    "on": "2026-11-30",
+    "altExtra": 5,
+    "doubt": "The notice says management may relax the age for exceptional candidates, but gives no figure. Please ask."
+   },
+   "relax": {
+    "unclear": true
+   },
+   "checks": [
+    "Age relaxation for SC, ST, OBC, ex-servicemen and disabled people follows central government rules. The notice gives no figures.",
+    "If you work for the government or a public company, apply through your office."
+   ],
+   "notes": [
+    "Send attested copies of your papers and one recent photo. Without them the form is rejected.",
+    "The fee is ₹500 by demand draft. SC, ST, disabled people and ex-servicemen pay nothing.",
+    "Shortlisted people are called for a written exam, skill test or interview."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "the revised closing date i.e. 1st February, 2027.",
+     "u": "https://ndfdc.nic.in/writereaddata/Job%20Corrigendum-241226.pdf"
+    },
+    "age": {
+     "p": 2,
+     "t": "Age limit and post qualification experience for the post is as on 30.11.2026"
+    },
+    "relax": {
+     "p": 2,
+     "t": "Age relaxation to SC/ST/OBC/Ex-Serviceman/Persons with Disabilities (PwDs) (Divyangjan) and other categories will be given as per Central Government rules."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Degree in Commerce/CA/ICWA/ MBA (Finance)"
+    },
+    "seats": {
+     "p": 1,
+     "t": "Unreserved (UR)",
+     "u": "https://ndfdc.nic.in/writereaddata/Job%20Corrigendum-241226.pdf"
+    }
+   },
+   "posts": [
+    {
+     "id": "chief-manager",
+     "name": "Chief Manager (Finance)",
+     "vacancies": 1,
+     "age": {
+      "max": 42,
+      "on": "2026-11-30",
+      "altExtra": 5,
+      "doubt": "The notice says management may relax the age for exceptional candidates, but gives no figure. Please ask."
+     },
+     "seats": {
+      "UR": 0,
+      "OBC": 0,
+      "SC": 1,
+      "ST": 0,
+      "EWS": 0
+     },
+     "needs": [
+      "You have at least 5 years of executive-level experience in this field."
+     ],
+     "edu": {
+      "text": "Degree in Commerce, CA, ICWA or MBA in Finance",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bcom"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "ca-cma",
+         "mba-fin"
+        ],
+        "maybe": [
+         "mcom"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Degree in Commerce/CA/ICWA/ MBA (Finance) from recognised institute"
+      },
+      "age": {
+       "p": 1,
+       "t": "Age limit - 42 Years"
+      }
+     }
+    },
+    {
+     "id": "assistant-manager",
+     "name": "Assistant Manager (Finance)",
+     "vacancies": 1,
+     "age": {
+      "max": 37,
+      "on": "2026-11-30",
+      "altExtra": 5,
+      "doubt": "The notice says management may relax the age for exceptional candidates, but gives no figure. Please ask."
+     },
+     "seats": {
+      "UR": 0,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 1
+     },
+     "needs": [
+      "You have at least 1 year of experience in government, banking, a financial institution or a company in this field."
+     ],
+     "edu": {
+      "text": "Qualified CA, Company Secretary or Cost Accountant, or a two-year MBA in Finance",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ca-cma",
+         "mba-fin"
+        ],
+        "maybe": [
+         "other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Qualified Chartered Accountant from ICAI/Qualified Company Secretary"
+      },
+      "age": {
+       "p": 1,
+       "t": "Age: 37 Years"
+      }
+     }
+    },
+    {
+     "id": "senior-executive",
+     "name": "Senior Executive",
+     "vacancies": 1,
+     "age": {
+      "max": 32,
+      "on": "2026-11-30",
+      "altExtra": 5,
+      "doubt": "The notice says management may relax the age for exceptional candidates, but gives no figure. Please ask."
+     },
+     "seats": {
+      "UR": 1,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "needs": [
+      "You have at least 3 years of experience in establishment and general administration, and can use a computer."
+     ],
+     "edu": {
+      "text": "Degree in Arts, Science or Commerce",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "ba",
+         "ba-econ",
+         "ba-social",
+         "bcom",
+         "bsc-pcm",
+         "bsc-physics",
+         "bsc-chemistry",
+         "bsc-maths",
+         "bsc-stats",
+         "bsc-bio",
+         "bsc-biotech",
+         "bsc-env",
+         "bsc-geology"
+        ],
+        "maybe": [
+         "bba",
+         "bca",
+         "bsc-agri",
+         "bsc-home"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Degree in Arts/Science/Commerce from a recognised University."
+      },
+      "age": {
+       "p": 1,
+       "t": "Age Limit- 32 Years"
+      }
+     }
+    },
+    {
+     "id": "senior-executive-accounts",
+     "name": "Senior Executive (Accounts)",
+     "vacancies": 1,
+     "age": {
+      "max": 32,
+      "on": "2026-11-30",
+      "altExtra": 5,
+      "doubt": "The notice says management may relax the age for exceptional candidates, but gives no figure. Please ask."
+     },
+     "seats": {
+      "UR": 0,
+      "OBC": 0,
+      "SC": 1,
+      "ST": 0,
+      "EWS": 0
+     },
+     "needs": [
+      "You have at least 2 years of experience in accounts work."
+     ],
+     "edu": {
+      "text": "B.Com., CA (Inter) or ICWA (Inter)",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bcom"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "ca-cma"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "CA (Inter)/ICWA (Inter)/B. Com"
+      },
+      "age": {
+       "p": 1,
+       "t": "Age Limit: 32 Years"
+      }
+     }
+    },
+    {
+     "id": "junior-executive",
+     "name": "Junior Executive (for ex-servicemen)",
+     "vacancies": 1,
+     "age": {
+      "max": 30,
+      "on": "2026-11-30",
+      "altExtra": 5,
+      "doubt": "The notice says management may relax the age for exceptional candidates, but gives no figure. Please ask."
+     },
+     "seats": {
+      "UR": 1,
+      "OBC": 0,
+      "SC": 0,
+      "ST": 0,
+      "EWS": 0
+     },
+     "needs": [
+      "You have a computer course of at least 6 months, know MS Office, and can type 6,000 key depressions an hour."
+     ],
+     "edu": {
+      "text": "Degree in Arts, Science or Commerce",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "ba",
+         "ba-econ",
+         "ba-social",
+         "bcom",
+         "bsc-pcm",
+         "bsc-physics",
+         "bsc-chemistry",
+         "bsc-maths",
+         "bsc-stats",
+         "bsc-bio",
+         "bsc-biotech",
+         "bsc-env",
+         "bsc-geology"
+        ],
+        "maybe": [
+         "bba",
+         "bca",
+         "bsc-agri",
+         "bsc-home"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Degree in Arts/Science/Commerce."
+      },
+      "age": {
+       "p": 2,
+       "t": "Age Limit: 30 Years"
+      }
+     },
+     "reservedFor": "esm"
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "ipgmer-safe-feed-nurse-7240-2026",
+   "title": "Project Nurse-III and Project Technical Support-III (walk-in)",
+   "org": "IPGME&R and SSKM Hospital, Kolkata",
+   "level": "State",
+   "state": "WB",
+   "kind": "Contract (6 months, can be extended)",
+   "vacancies": 5,
+   "opens": null,
+   "opensNote": "There is no form to send before the walk-in interview.",
+   "posted": "2026-12-10",
+   "closes": "2027-01-13",
+   "closesNote": "This is the walk-in day. Report between 10:00 and 11:00 am at the 8th floor seminar room, Department of Neonatology, SSKM Hospital, Kolkata.",
+   "apply": "https://ipgmer.gov.in/",
+   "notice": "https://ipgmer.gov.in/pdf/notice/notice-10122026-7240.pdf",
+   "age": {
+    "max": 30,
+    "on": "2027-01-13"
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "The notice does not say on which date your age is counted. We used the interview date.",
+    "The notice gives no extra years of age for any category."
+   ],
+   "notes": [
+    "The pay is ₹36,400 a month, including HRA.",
+    "Bring the filled form in the notice's format, original papers, one set of self-attested copies and a photo. A CV alone is not accepted.",
+    "People in government jobs need a no objection certificate."
+   ],
+   "src": {
+    "dates": {
+     "p": 5,
+     "t": "13th January, 2027, from 11:30 AM onwards."
+    },
+    "posted": {
+     "p": 1,
+     "t": "Dated: 10/12/2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "30 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "B.Sc. Nursing from a recognized institution, Valid registration with WBNC"
+    }
+   },
+   "posts": [
+    {
+     "id": "nurse",
+     "name": "Project Nurse-III",
+     "vacancies": 4,
+     "needs": [
+      "You are registered with the West Bengal Nursing Council and can work in shifts, including nights."
+     ],
+     "edu": {
+      "text": "B.Sc. Nursing",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "nursing"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "support",
+     "name": "Project Technical Support-III",
+     "vacancies": 1,
+     "age": {
+      "max": 35,
+      "on": "2027-01-13"
+     },
+     "needs": [
+      "You can use Microsoft Word, Excel and the internet well."
+     ],
+     "edu": {
+      "text": "Three-year degree in Life Sciences, Nursing, Biomedical Sciences, Biotechnology or a related health science with 3 years of experience, or a postgraduate degree in one of these",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio",
+         "bsc-biotech",
+         "nursing"
+        ],
+        "maybe": [
+         "bsc-env",
+         "radiography",
+         "physio",
+         "pharmacy"
+        ],
+        "needs": [
+         "You have 3 years of experience after your degree."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "age": {
+       "p": 2,
+       "t": "35 years"
+      },
+      "edu": {
+       "p": 2,
+       "t": "Three-year graduate degree in Life Sciences, Nursing, Biomedical Sciences, Biotechnology or a related health science discipline with three years of post-qualification experience"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "bmc-vikhroli-icu-3664-2026",
+   "title": "ICU Head, Registrar and House Officer, Phule Hospital, Vikhroli",
+   "org": "Brihanmumbai Municipal Corporation (BMC)",
+   "level": "State",
+   "state": "MH",
+   "kind": "Contract",
+   "vacancies": 9,
+   "opens": "2026-12-24",
+   "posted": "2026-12-21",
+   "closes": "2027-01-07",
+   "closesTime": "4:00 pm",
+   "closesNote": "Give the paper form at the Chief Medical Officer's office, Krantiveer Mahatma Jyotiba Phule Hospital, Vikhroli (East), Mumbai, in office hours. Forms sent by post are not accepted.",
+   "apply": "https://portal.mcgm.gov.in",
+   "notice": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/ICU%20Adver%2024.12.2026.pdf",
+   "age": {
+    "unstated": "The notice gives no age limit. Please ask the hospital before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You are registered with the Maharashtra Medical Council (MMC)."
+   ],
+   "notes": [
+    "There is a walk-in interview. The hospital sends the date by phone or email.",
+    "Selected people pay a deposit of ₹50,000 (ICU Head), ₹30,000 (Registrar) or ₹20,000 (House Officer). It is returned after 1 year.",
+    "The monthly pay is ₹1,35,000 to ₹2,00,000 for ICU Head, ₹1,10,000 to ₹1,25,000 for Registrar and ₹90,000 for House Officer."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "सदर अर्जाची स्विकृती दि. 24.12.2026 ते दि. 07.01.2027 पर्यंत (कार्यालयीन वेळेत) संध्या. 16.00 वाजेपर्यंत",
+     "en": "Applications are accepted from 24.12.2026 to 07.01.2027, in office hours, until 4:00 pm."
+    },
+    "posted": {
+     "p": 1,
+     "t": "दिनांक 21.12.2026",
+     "en": "Date: 21.12.2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "आवश्यक अर्हता व अनुभव",
+     "en": "Required qualification and experience. The notice has no age rule."
+    },
+    "edu": {
+     "p": 2,
+     "t": "(MBBS/MD/MS/DNB/Diploma) व MMC नोंदणी आवश्यक.",
+     "en": "A recognised degree or postgraduate degree in the subject (MBBS, MD, MS, DNB or Diploma) and MMC registration are required."
+    }
+   },
+   "posts": [
+    {
+     "id": "head",
+     "name": "ICU Head",
+     "vacancies": 1,
+     "needs": [
+      "You have experience after your postgraduate degree. The notice says 8 years, 5 years, or 1 to 5 years, depending on the level."
+     ],
+     "edu": {
+      "text": "MD or DNB in General Medicine",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "other"
+        ],
+        "degreeFields": [
+         "mbbs"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "जनरल मेडिसिन विषयातील पदव्युत्तर पदवी (MD / DNB)",
+       "en": "Postgraduate degree in General Medicine (MD or DNB)."
+      }
+     }
+    },
+    {
+     "id": "registrar",
+     "name": "Registrar",
+     "vacancies": 4,
+     "edu": {
+      "text": "MD or DNB in Medicine, or MBBS with a 1-year house post or ICU experience in a government or municipal hospital",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "mbbs"
+        ],
+        "needs": [
+         "You have an MBBS degree (not BDS or AYUSH).",
+         "You have an MD or DNB in Medicine, or a 1-year house post or ICU experience in a government or municipal hospital."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "एमडी / डीएनबी मेडिसिन किंवा शासकीय / महापालिका रुग्णालयातील १ वर्षाचा हाऊसपोस्ट / ICU अनुभव.",
+       "en": "MD or DNB Medicine, or a 1-year house post or ICU experience in a government or municipal hospital."
+      }
+     }
+    },
+    {
+     "id": "house-officer",
+     "name": "House Officer",
+     "vacancies": 4,
+     "edu": {
+      "text": "MBBS or a foreign medical graduate degree",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "mbbs"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have an MBBS degree (not BDS or AYUSH)."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "एमबीबीएस / एफएमजी पदवी आणि महाराष्ट्र वैद्यकीय परिषदेकडे (MMC) नोंदणीकृत.",
+       "en": "MBBS or FMG degree, and registered with the Maharashtra Medical Council (MMC)."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "bmc-sewri-tb-hospital-9143-2026",
+   "title": "Medical Officer and Paediatrician, TB Hospital, Sewri",
+   "org": "Brihanmumbai Municipal Corporation (BMC)",
+   "level": "State",
+   "state": "MH",
+   "kind": "Contract (up to 31 March 2027)",
+   "vacancies": 5,
+   "opens": "2026-12-23",
+   "posted": "2026-12-18",
+   "closes": "2027-01-04",
+   "closesNote": "Give the paper form at the TB Hospital, Jerbai Wadia Road, Sewri, Mumbai 400015, in office hours. Forms sent by post are not accepted.",
+   "apply": "https://portal.mcgm.gov.in",
+   "notice": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/NewwAdd_BIO%20DATA%202_merged.pdf",
+   "age": {
+    "unstated": "The notice gives no age limit. Please ask the hospital before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You are registered with the Maharashtra Medical Council (MMC).",
+    "You can speak Marathi, Hindi and English, and know basic computer work."
+   ],
+   "notes": [
+    "The fee is ₹870 plus 18% GST. Pay it by the last date and attach the receipt. It is not returned.",
+    "The hospital emails the interview place and date two days before.",
+    "The pay is ₹90,000 a month for Medical Officer and ₹1,00,000 for Paediatrician."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "अर्ज करण्याचा कालावधी : दि. 23.12.2026 ते 04.01.2027 (कार्यालयीन वेळ)",
+     "en": "Period to apply: 23.12.2026 to 04.01.2027, in office hours."
+    },
+    "posted": {
+     "p": 1,
+     "t": "दि.18.12.2026.",
+     "en": "Date: 18.12.2026"
+    },
+    "age": {
+     "p": 5,
+     "t": "वय :",
+     "en": "Age (a blank on the form; the notice gives no age limit)."
+    },
+    "edu": {
+     "p": 1,
+     "t": "मान्यताप्राप्त विद्यापिठाची M.B.B.S पदवी",
+     "en": "MBBS degree from a recognised university."
+    }
+   },
+   "posts": [
+    {
+     "id": "mo",
+     "name": "Medical Officer",
+     "vacancies": 4,
+     "needs": [
+      "You have an MBBS degree (not BDS or AYUSH)."
+     ],
+     "edu": {
+      "text": "MBBS degree",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "mbbs"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "paediatrician",
+     "name": "Specialist Medical Consultant (Paediatrician)",
+     "vacancies": 1,
+     "edu": {
+      "text": "MD, DNB or PG Diploma in Paediatrics",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "other"
+        ],
+        "degreeFields": [
+         "mbbs"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "संबंधित विषयामध्ये मान्यताप्राप्त विद्यापिठाची M.D./DNB पदवी (PG Degree) किंवा पदविका(PG Diploma) असावी.",
+       "en": "MD or DNB (PG degree) or a PG Diploma in the subject from a recognised university."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
   }
  ]
 }
