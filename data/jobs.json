@@ -73484,6 +73484,1265 @@
     }
    ],
    "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "rites-patna-consultants-2026",
+   "title": "Individual Consultant: Resident Engineer, Site Engineer, BIM Manager and other posts (Patna)",
+   "org": "RITES",
+   "level": "Central",
+   "state": "BR",
+   "kind": "Contract (1 year, can be extended)",
+   "vacancies": 6,
+   "opens": "2026-12-16",
+   "closes": "2027-01-06",
+   "closesTime": "11:00 pm",
+   "apply": "https://www.rites.com",
+   "notice": "https://www.rites.com/Upload/Career/Final_Advertiesment_(3)_pdf-2026-Dec-16-15-35-59.pdf",
+   "age": {
+    "max": 63,
+    "on": "2027-01-06"
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "No age relaxation is mentioned for any category.",
+    "There is no fee. Papers are checked on 7 and 8 January 2027, and interviews are on 12 and 13 January (tentative).",
+    "You work as a consultant for a RITES client, not as RITES staff. The client must approve your CV."
+   ],
+   "src": {
+    "dates": {
+     "p": 12,
+     "t": "06/01/2027 (Till 23:00)"
+    },
+    "age": {
+     "p": 10,
+     "t": "Age, experience, and all other eligibility criteria shall be reckoned as on the last date of submission of"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Graduate in any branch of Engineering."
+    }
+   },
+   "posts": [
+    {
+     "id": "env-expert",
+     "name": "Environmental Expert",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E./B.Tech in any branch",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 15 years of experience in infrastructure projects, with 5 years in metro or rail and 3 years there as Environmental Expert or Manager."
+     ],
+     "checks": [
+      "The pay is ₹1,70,000 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Graduate in any branch of Engineering."
+      },
+      "age": {
+       "p": 1,
+       "t": "63 years"
+      }
+     }
+    },
+    {
+     "id": "re-rolling-stock",
+     "name": "Resident Engineer – Rolling Stock (Electrical)",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E./B.Tech in Electronics, Electrical or Mechanical Engineering, or an equal course",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece"
+        ],
+        "maybe": [
+         "eng-instr"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 10 years of experience in infrastructure projects, with 7 years in electrical rolling stock for metro or rail."
+     ],
+     "checks": [
+      "The pay is ₹1,50,000 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Graduate in Electronics/Electrical/Mechanical Engineering or equivalent."
+      },
+      "age": {
+       "p": 2,
+       "t": "63 years"
+      }
+     }
+    },
+    {
+     "id": "bim-manager",
+     "name": "BIM Manager",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E./B.Tech in Electronics, Electrical or Mechanical Engineering, or an equal course",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece"
+        ],
+        "maybe": [
+         "eng-instr"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 10 years of experience in infrastructure projects, with 5 years as an architect in metro or rail projects."
+     ],
+     "checks": [
+      "The pay is ₹1,50,000 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Graduate in Electronics/Electrical/Mechanical Engineering or equivalent."
+      },
+      "age": {
+       "p": 2,
+       "t": "63 years"
+      }
+     }
+    },
+    {
+     "id": "se-lift",
+     "name": "Section Engineer – Lift and Escalator",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E./B.Tech in Electronics, Electrical or Mechanical Engineering, or an equal course",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece"
+        ],
+        "maybe": [
+         "eng-instr"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 8 years of experience in infrastructure projects, with 4 years in lifts and escalators."
+     ],
+     "checks": [
+      "The pay is ₹1,00,000 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 3,
+       "t": "Graduate in Electronics/Electrical/Mechanical Engineering or equivalent."
+      },
+      "age": {
+       "p": 3,
+       "t": "63 years"
+      }
+     }
+    },
+    {
+     "id": "site-tvs",
+     "name": "Site Engineer – Tunnel Ventilation and Station Air-conditioning",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E./B.Tech in Electronics, Electrical or Mechanical Engineering, or an equal course",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece"
+        ],
+        "maybe": [
+         "eng-instr"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 6 years of experience in infrastructure projects, with 2 years in tunnel ventilation or air-conditioning for metro or rail."
+     ],
+     "checks": [
+      "The pay is ₹90,000 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 3,
+       "t": "Graduate in Electronics/Electrical/Mechanical Engineering or equivalent."
+      },
+      "age": {
+       "p": 3,
+       "t": "63 years"
+      }
+     }
+    },
+    {
+     "id": "site-env",
+     "name": "Site Engineer – Environment",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E./B.Tech in any branch",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 6 years of experience in infrastructure projects, with 2 years in environment work for metro or rail."
+     ],
+     "checks": [
+      "The pay is ₹80,000 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 4,
+       "t": "Graduate in any branch of Engineering."
+      },
+      "age": {
+       "p": 4,
+       "t": "63 years"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "kolkata-plv-2027",
+   "title": "Para Legal Volunteer",
+   "org": "District Legal Services Authority, Kolkata",
+   "level": "State",
+   "state": "WB",
+   "kind": "Voluntary work (paid per day of work)",
+   "vacancies": 12,
+   "posted": "2026-12-16",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-25",
+   "closesTime": "5:00 pm",
+   "closesNote": "Give the form at the office or send it by speed post: City Civil Court Building, 8th floor, 2 & 3 Kiran Sankar Roy Road, Kolkata 700001.",
+   "apply": "https://cdnbbsr.s3waas.gov.in/s3ec05f92586a25bb3145facd64ab20fd5/uploads/2026/12/2026121882.pdf",
+   "notice": "https://cdnbbsr.s3waas.gov.in/s3ec05f92586a25bb3145facd64ab20fd5/uploads/2026/12/2026121882.pdf",
+   "age": {
+    "min": 18,
+    "on": "2027-01-01"
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "10th pass",
+    "anyOf": [
+     {
+      "need": "10"
+     }
+    ]
+   },
+   "needs": [
+    "The notice also names retired government or private staff in its conditions. Please ask if others can apply."
+   ],
+   "checks": [
+    "You know basic English.",
+    "No criminal case is going on against you."
+   ],
+   "notes": [
+    "This is voluntary legal aid work, not a government job. You get ₹750 for each day you work.",
+    "People from Kolkata and nearby are preferred.",
+    "The form asks for your age on 01.01.2027, so we counted it on that date."
+   ],
+   "src": {
+    "posted": {
+     "p": 3,
+     "t": "Dated: 16.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before 25.01.2027 by 05:00 p.m."
+    },
+    "age": {
+     "p": 2,
+     "t": "The applicant must be a citizen of India and above 18 years of age."
+    },
+    "edu": {
+     "p": 2,
+     "t": "Minimum educational qualification: Matriculation from any recognized Board with basic English knowledge."
+    }
+   },
+   "posts": [
+    {
+     "id": "plv",
+     "name": "Para Legal Volunteer",
+     "vacancies": 12
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "purulia-block-data-manager-2027",
+   "title": "Block Data Manager and Community Health Assistant",
+   "org": "District Health and Family Welfare Samiti, Purulia",
+   "level": "State",
+   "state": "WB",
+   "kind": "Contract",
+   "vacancies": 9,
+   "posted": "2026-12-15",
+   "opens": "2026-12-18",
+   "closes": "2027-01-02",
+   "closesNote": "You must register online by 2 January 2027. After that you can finish the form up to 3 January 2027.",
+   "apply": "https://www.wbhealth.gov.in",
+   "notice": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/12/17974173856917.pdf",
+   "age": {
+    "min": 21,
+    "max": 40,
+    "on": "2026-04-01"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "domicile": {
+    "states": [
+     "WB"
+    ],
+    "mode": "required",
+    "text": "Only permanent residents of West Bengal can apply."
+   },
+   "language": {
+    "name": "Bengali",
+    "states": [
+     "WB"
+    ],
+    "text": "You know Bengali."
+   },
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: - 15.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "to 03.01.2027 (Last Date of online Registration: 02.01.2027)"
+    },
+    "age": {
+     "p": 1,
+     "t": "Minimum 21 years maximum age limit 40 years as on date 01-04-2026."
+    },
+    "relax": {
+     "p": 2,
+     "t": "Age relaxation for reserved categories shall be admissible as per the prevailing rules/orders of the Government of West Bengal."
+    },
+    "domicile": {
+     "p": 1,
+     "t": "Applicants must be permanent residents of West Bengal"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Graduate from any recognized university and have completed at least 1 year diploma course in Computer Application"
+    },
+    "seats": {
+     "p": 1,
+     "t": "8 (SC-2, OBC-1, EWS-1, UR-PwBD-1 & UR-3)"
+    }
+   },
+   "posts": [
+    {
+     "id": "bdm",
+     "name": "Block Data Manager",
+     "vacancies": 8,
+     "seats": {
+      "SC": 2,
+      "OBC": 1,
+      "EWS": 1,
+      "UR": 4
+     },
+     "edu": {
+      "text": "Graduate in any subject, with a 1-year computer diploma",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     },
+     "needs": [
+      "You have a computer application diploma of at least 1 year.",
+      "You have 3 years of government or 5 years of private experience in data recording and analysis."
+     ],
+     "checks": [
+      "One General seat is for a person with a disability.",
+      "The pay is ₹22,000 a month. There is a computer test."
+     ]
+    },
+    {
+     "id": "cha",
+     "name": "Community Health Assistant (Urban)",
+     "vacancies": 1,
+     "seats": {
+      "SC": 1
+     },
+     "edu": {
+      "text": "ANM or GNM nursing course",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "nursing"
+        ],
+        "maybe": [
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You live permanently in Purulia district.",
+      "You have a nursing registration certificate (ANM or GNM)."
+     ],
+     "checks": [
+      "The pay is ₹13,000 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "The candidate have passed ANM course from the Institute recognized by the Indian Nursing Council"
+      },
+      "seats": {
+       "p": 1,
+       "t": "1 (SC-1)"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "bel-panchkula-project-engineer-2027",
+   "title": "Project Engineer (sites in Rajasthan and Gujarat)",
+   "org": "Bharat Electronics Limited",
+   "level": "Central",
+   "kind": "Contract (3 years, can be extended to 4)",
+   "vacancies": 8,
+   "posted": "2026-12-22",
+   "opens": "2027-01-05",
+   "closes": "2027-01-05",
+   "closesTime": "9:00 am",
+   "closesNote": "Register with the QR code in the notice by 9:00 am that day. Then reach Ahmedabad Management Association, Ahmedabad, by 9:15 am. Nobody is let in after 9:45 am.",
+   "apply": "https://bel-india.in",
+   "notice": "https://bel-india.in/wp-content/uploads/2026/12/Advertisement-for-Website.pdf",
+   "age": {
+    "max": 32,
+    "on": "2026-12-01"
+   },
+   "relax": {
+    "ST": 5,
+    "PwBD": 10,
+    "pwbd": "add",
+    "cap": 50
+   },
+   "notes": [
+    "The pay is ₹50,000 a month in the first year. The work can be in 3 shifts.",
+    "The fee is ₹400 plus 18% GST. SC, ST, disabled people and ex-servicemen pay nothing.",
+    "Ex-servicemen get extra years under government rules. With all relaxations, the highest age is 50.",
+    "SC and OBC people can apply for the General seats, with the General age limit."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date of Release of Advertisement: 22.12.2026"
+    },
+    "dates": {
+     "p": 7,
+     "t": "Interested candidates must pre-register for the walk in selection through below QR Code by 09:00 am on 05.01.2027"
+    },
+    "age": {
+     "p": 4,
+     "t": "The age limit should not be more than 32 years for General candidates."
+    },
+    "relax": {
+     "p": 2,
+     "t": "The upper age limit will be relaxable for ST candidates by 5 years."
+    },
+    "edu": {
+     "p": 3,
+     "t": "B.E./ B.Tech./ B.Sc. Engineering"
+    },
+    "seats": {
+     "p": 1,
+     "t": "UR-2 EWS-2 ST-4"
+    }
+   },
+   "posts": [
+    {
+     "id": "pe",
+     "name": "Project Engineer",
+     "vacancies": 8,
+     "seats": {
+      "UR": 2,
+      "EWS": 2,
+      "ST": 4
+     },
+     "edu": {
+      "text": "4-year engineering degree in Electronics, Communication, Electrical, Instrumentation, Computer Science or IT",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-ece",
+         "eng-eee",
+         "eng-elec",
+         "eng-instr",
+         "eng-cs"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have at least 2 years of industrial work experience after your degree. Teaching does not count."
+     ]
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "yadadri-pwd-backlog-2026",
+   "title": "Office Subordinate, Junior Assistant, Cook and Kamati (blind people only)",
+   "org": "District Collector's Office, Yadadri Bhuvanagiri",
+   "level": "State",
+   "state": "TG",
+   "kind": "Regular job",
+   "vacancies": 7,
+   "pwbdOnly": true,
+   "posted": "2026-12-21",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-05",
+   "closesTime": "5:00 pm",
+   "closesNote": "Send the form by registered post, or give it at the District Welfare Officer's office, Room G-1, Collectorate, Yadadri Bhuvanagiri.",
+   "apply": "https://yadadri.telangana.gov.in/",
+   "notice": "https://cdn.s3waas.gov.in/s3795c7a7a5ec6b460ec00c5841019b9e9/uploads/2026/12/17979356699452.pdf",
+   "extraNotice": "https://cdn.s3waas.gov.in/s3795c7a7a5ec6b460ec00c5841019b9e9/uploads/2026/12/17979357636556.pdf",
+   "age": {
+    "min": 18,
+    "max": 54,
+    "on": "2026-07-01"
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "This seat is for a person who is blind or has low vision.",
+    "You studied for 4 years in a row, between class 1 and 10, in Yadadri Bhuvanagiri district."
+   ],
+   "checks": [
+    "You have a SADAREM or Medical Board certificate showing 40% or more disability."
+   ],
+   "notes": [
+    "Send a separate form for each post.",
+    "The upper age of 54 already includes the extra years for disabled people."
+   ],
+   "src": {
+    "posted": {
+     "u": "https://cdn.s3waas.gov.in/s3795c7a7a5ec6b460ec00c5841019b9e9/uploads/2026/12/17979357636556.pdf",
+     "p": 1,
+     "t": "21 -12-2026",
+     "en": "Date: 21-12-2026"
+    },
+    "dates": {
+     "u": "https://cdn.s3waas.gov.in/s3795c7a7a5ec6b460ec00c5841019b9e9/uploads/2026/12/17979357636556.pdf",
+     "p": 1,
+     "t": "05-01-2027, సాయంత్రము 5-00 గంటలకు",
+     "en": "The last date to apply ends on 05-01-2027 at 5:00 in the evening"
+    },
+    "age": {
+     "p": 2,
+     "t": "గరిష్ఠ వయస్సు 54 సంవత్సరాలకు మించరాదు",
+     "en": "On 01-07-2026, at least 18 years completed. The highest age must not be over 54 years."
+    },
+    "pwbd": {
+     "p": 3,
+     "t": "నిర్దిష్ట వైకల్య కేటగిరీకి చెందిన అభ్యర్థులు మాత్రమే",
+     "en": "Only applicants of the disability category fixed for each post can apply for it"
+    },
+    "edu": {
+     "p": 2,
+     "t": "7వ తరగతి",
+     "en": "Must have passed 7th class"
+    }
+   },
+   "posts": [
+    {
+     "id": "os",
+     "name": "Office Subordinate",
+     "vacancies": 4,
+     "edu": {
+      "text": "7th class pass",
+      "anyOf": [
+       {
+        "need": "8"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ja",
+     "name": "Junior Assistant",
+     "vacancies": 1,
+     "edu": {
+      "text": "Graduate in any subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     },
+     "needs": [
+      "You can use office software on a computer."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "డిగ్రీ ఉత్తీర్ణత పొంది ఉండాలి",
+       "en": "Must have passed a degree in any course from a recognised university, with skill in office software"
+      }
+     }
+    },
+    {
+     "id": "cook",
+     "name": "Cook and Kamati",
+     "vacancies": 2,
+     "edu": {
+      "text": "No class needed, but you must be able to read and write",
+      "anyOf": [
+       {
+        "need": "none"
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "చదవడం, వ్రాయడం వచ్చి ఉండాలి",
+       "en": "Must know reading and writing"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "jangaon-court-pocso-2027",
+   "title": "Typist, Senior Assistant and Office Subordinate (special court)",
+   "org": "District Court, Jangaon",
+   "level": "State",
+   "state": "TG",
+   "kind": "Contract (1 year)",
+   "vacancies": 5,
+   "posted": "2026-12-15",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-05",
+   "closesTime": "5:00 pm",
+   "closesNote": "Send the form only by post or courier. It must reach the Principal District and Sessions Judge, Jangaon, by this time.",
+   "apply": "https://cdnbbsr.s3waas.gov.in/s3ec041b318124e37af6d74a03501474f4/uploads/2026/12/2026121760.pdf",
+   "notice": "https://cdnbbsr.s3waas.gov.in/s3ec041b318124e37af6d74a03501474f4/uploads/2026/12/2026121760.pdf",
+   "age": {
+    "min": 18,
+    "max": 34,
+    "on": "2026-07-01",
+    "notCompleted": true
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 5,
+    "EWS": 5
+   },
+   "domicile": {
+    "states": [
+     "TG"
+    ],
+    "mode": "confirm",
+    "text": "The notice asks for people of Jangaon district. Please ask if others can apply."
+   },
+   "checks": [
+    "You belong to Jangaon district.",
+    "You have an employment registration card."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 15.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "upto 5.00 p.m on 05.01.2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "As on 01.07.2026 a candidate must have completed the age of (18) Years and must not have completed the age of (34) years."
+    },
+    "relax": {
+     "p": 1,
+     "t": "The relaxation of maximum age limit in respect of Scs/Sts/Bcs/EWS is 5 years."
+    },
+    "domicile": {
+     "p": 1,
+     "t": "the applications are invited from the eligible candidates of Jangaon District"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Must be a Graduate from any recognized University"
+    }
+   },
+   "posts": [
+    {
+     "id": "typist",
+     "name": "Typist",
+     "vacancies": 2,
+     "edu": {
+      "text": "Graduate in any subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     },
+     "needs": [
+      "You have passed the government typewriting exam, Higher Grade, in English.",
+      "You know how to use a computer."
+     ],
+     "checks": [
+      "The pay is ₹19,500 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "English Typewriting by higher grade"
+      }
+     }
+    },
+    {
+     "id": "sa",
+     "name": "Senior Assistant",
+     "vacancies": 1,
+     "edu": {
+      "text": "Graduate in any subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     },
+     "checks": [
+      "The pay is ₹22,750 a month."
+     ]
+    },
+    {
+     "id": "os",
+     "name": "Office Subordinate (Attender)",
+     "vacancies": 2,
+     "edu": {
+      "text": "Passed any class from 7th to 10th",
+      "anyOf": [
+       {
+        "need": "8"
+       }
+      ]
+     },
+     "checks": [
+      "The pay is ₹15,600 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Must have passed any exam between 7th to 10th class"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "aiims-delhi-mathru-2075-2027",
+   "title": "Project Nurse, Project Research Scientist and Technical Support",
+   "org": "AIIMS New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (2 years)",
+   "vacancies": 6,
+   "posted": "2026-12-28",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-12",
+   "closesTime": "5:00 pm",
+   "closesNote": "Fill the online form with the link or QR code in the notice.",
+   "apply": "https://www.aiims.edu",
+   "notice": "https://www.aiims.edu/images/pdf/recruitment/advertisement/IRCH-29-12-26.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-12"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "notes": [
+    "The notice does not say on which date age is counted. We used the last date.",
+    "The work is in a research project on care for very ill patients."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 28 December 2026"
+    },
+    "dates": {
+     "p": 3,
+     "t": "Last date of application: 12/01/2027, 05:00 PM"
+    },
+    "age": {
+     "p": 2,
+     "t": "35 Years"
+    },
+    "relax": {
+     "p": 3,
+     "t": "Reservation policies, including age relaxation, will be applied in accordance with the prevailing Government of India guidelines."
+    },
+    "edu": {
+     "p": 2,
+     "t": "Four-year Nursing Course."
+    }
+   },
+   "posts": [
+    {
+     "id": "nurse",
+     "name": "Project Nurse-III",
+     "vacancies": 2,
+     "edu": {
+      "text": "4-year nursing degree (B.Sc. Nursing)",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "nursing"
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "The pay is ₹28,000 a month plus house rent."
+     ]
+    },
+    {
+     "id": "pts3",
+     "name": "Project Technical Support-III",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree in a related subject with 3 years of experience, or a postgraduate degree in a related subject, or a 4-year engineering or IT degree",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ],
+        "needs": [
+         "Your engineering or IT degree is a 4-year course."
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": "any",
+        "needs": [
+         "Your subject is related to this project. The notice does not name the subjects, so please ask."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "Your subject is related to this project. The notice does not name the subjects, so please ask.",
+         "You have 3 years of experience after your degree."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "The pay is ₹28,000 a month plus house rent."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Three Years Graduate degree in relevant subject / field"
+      }
+     }
+    },
+    {
+     "id": "prs-nonmed",
+     "name": "Project Research Scientist-III (Non-Medical)",
+     "vacancies": 2,
+     "age": {
+      "max": 45,
+      "on": "2027-01-12"
+     },
+     "edu": {
+      "text": "Postgraduate degree or Ph.D., or a 4-year engineering or IT degree, with experience",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any",
+        "needs": [
+         "You have 5 years of experience after your postgraduate degree, or 2 years after a Ph.D. In engineering, IT or Computer Science, 3 years is enough."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ],
+        "needs": [
+         "You have 5 years of experience after your 4-year engineering degree."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "The pay is ₹78,000 a month plus house rent."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "PG degree or PhD."
+      },
+      "age": {
+       "p": 1,
+       "t": "45 Years"
+      }
+     }
+    },
+    {
+     "id": "prs-med",
+     "name": "Project Research Scientist-III (Medical)",
+     "vacancies": 1,
+     "age": {
+      "max": 45,
+      "on": "2027-01-12"
+     },
+     "edu": {
+      "text": "MBBS, BDS or B.V.Sc. with a postgraduate degree (MD, MDS, M.V.Sc., MPH) or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "other"
+        ],
+        "degreeFields": [
+         "mbbs",
+         "bvsc"
+        ],
+        "needs": [
+         "Your degree is MBBS, BDS or B.V.Sc. AYUSH degrees are not named.",
+         "You have 3 years of experience after your qualification."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "The pay is ₹93,000 a month plus house rent."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "MBBS / BVSc / BDS with MPH / PhD"
+      },
+      "age": {
+       "p": 1,
+       "t": "45 Years"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "aiims-bilaspur-vrdl-2027",
+   "title": "Lab Technician, Data Entry Operator, Research Assistant and Scientist",
+   "org": "AIIMS Bilaspur (Himachal Pradesh)",
+   "level": "Central",
+   "state": "HP",
+   "kind": "Contract (1 year, can be extended)",
+   "vacancies": 5,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-11",
+   "closesTime": "4:00 pm",
+   "closesNote": "The paper form, undertaking and certificates must reach the Department of Microbiology, AIIMS Bilaspur, before this time.",
+   "apply": "https://www.aiimsbilaspur.edu.in",
+   "notice": "https://aiimsbilaspur.edu.in/sites/default/files/2026-12/VRDL%20advertisement%20AIIMS%20Bilaspur%2028-12-2026.pdf",
+   "age": {
+    "max": 50,
+    "on": "2027-01-11"
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "No age relaxation is mentioned for any category.",
+    "Selection is by a written test, an interview, or both."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "above mentioned address before 4 pm, on 11-01-2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Upper Age Limit (in Years)"
+    },
+    "edu": {
+     "p": 4,
+     "t": "Graduate with knowledge of data entry work."
+    },
+    "seats": {
+     "p": 1,
+     "t": "01 (UR) 01 (EWS)"
+    }
+   },
+   "posts": [
+    {
+     "id": "lt",
+     "name": "Laboratory Technician",
+     "vacancies": 2,
+     "seats": {
+      "UR": 1,
+      "EWS": 1
+     },
+     "edu": {
+      "text": "B.Sc. or 12th, with a diploma or degree in Medical Lab Technology",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "mlt"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "bsc-bio",
+         "bsc-biotech",
+         "other"
+        ],
+        "needs": [
+         "You have a diploma or degree in Medical Lab Technology."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "The pay is ₹28,000 a month plus house rent."
+     ],
+     "src": {
+      "edu": {
+       "p": 4,
+       "t": "B. Sc. /Intermediate with diploma in Medical Laboratory Technology"
+      }
+     }
+    },
+    {
+     "id": "deo",
+     "name": "Data Entry Operator",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "Graduate in any subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     },
+     "needs": [
+      "You know data entry work."
+     ],
+     "checks": [
+      "The pay is ₹20,000 a month."
+     ],
+     "src": {
+      "seats": {
+       "p": 1,
+       "t": "4. Data Entry operator 01 (UR)"
+      }
+     }
+    },
+    {
+     "id": "ra",
+     "name": "Research Assistant",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "age": {
+      "max": 30,
+      "on": "2027-01-11"
+     },
+     "edu": {
+      "text": "M.Sc. in Microbiology, Virology or Biotechnology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-other"
+        ],
+        "needs": [
+         "Your M.Sc. is in Microbiology, Virology or Biotechnology."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "The pay is ₹35,000 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 4,
+       "t": "M.Sc degree in Life Sciences (Microbiology/Virology/ Biotechnology)"
+      }
+     }
+    },
+    {
+     "id": "prs1",
+     "name": "Project Research Scientist-I (Non-Medical)",
+     "vacancies": 1,
+     "seats": {
+      "OBC": 1
+     },
+     "age": {
+      "max": 35,
+      "on": "2027-01-11"
+     },
+     "edu": {
+      "text": "M.Sc. in Microbiology, Biotechnology, Biochemistry or a similar subject, or M.Tech in Biotechnology or Bioinformatics",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-other"
+        ],
+        "maybe": [
+         "mtech"
+        ],
+        "needs": [
+         "Your degree is in one of the subjects the notice names, with First class. With Second class, you also need a Ph.D.",
+         "You have 2 years of research or teaching experience in this field after your postgraduate degree."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "The pay is ₹56,000 a month plus house rent."
+     ],
+     "src": {
+      "edu": {
+       "p": 4,
+       "t": "recognized university/Institute with 2 years of R & D/Teaching experience in the"
+      },
+      "seats": {
+       "p": 1,
+       "t": "01 (OBC)"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
   }
  ]
 }
