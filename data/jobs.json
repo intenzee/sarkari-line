@@ -72262,6 +72262,1228 @@
     }
    ],
    "checkedOn": "2026-12-30"
+  },
+  {
+   "org": "BRIC – Translational Health Science and Technology Institute (THSTI), Faridabad",
+   "level": "Central",
+   "state": "HR",
+   "kind": "Temporary (project work)",
+   "opens": "2027-01-11",
+   "closes": "2027-01-11",
+   "posted": "2026-12-28",
+   "apply": "https://thsti.res.in/en/Jobs",
+   "notice": "https://thsti.res.in/public/upload/news/1798459074img.pdf",
+   "relax": {
+    "none": true
+   },
+   "closesTime": "9:00 am",
+   "closesNote": "This is a walk-in test and interview at THSTI, NCR Biotech Science Cluster, Faridabad on 11 January 2027 at 9:00 am. Late comers are not let in.",
+   "id": "thsti-walkin-jan-11-2027",
+   "title": "Project Research Scientist and Project Technical Support (walk-in)",
+   "vacancies": 2,
+   "age": {
+    "max": 35,
+    "on": "2027-01-11"
+   },
+   "notes": [
+    "The notice gives no extra years of age for any category.",
+    "Bring your CV, original papers, one set of copies and a photo ID."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 28th December 2026"
+    },
+    "dates": {
+     "p": 5,
+     "t": "interview: 11th January 2027"
+    },
+    "age": {
+     "p": 5,
+     "t": "35 years"
+    },
+    "edu": {
+     "p": 5,
+     "t": "Post-Graduate degree in any branch of Life Sciences from a recognized university."
+    }
+   },
+   "posts": [
+    {
+     "id": "prs1",
+     "name": "Project Research Scientist-I (₹56,000 a month plus house rent)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Postgraduate degree in any branch of Life Sciences",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-marine"
+        ],
+        "maybe": [
+         "msc-other",
+         "msc-agri"
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "Experience with cell culture and live viruses is preferred."
+     ]
+    },
+    {
+     "id": "pts2",
+     "name": "Project Technical Support-II (₹20,000 a month plus house rent)",
+     "vacancies": 1,
+     "age": {
+      "max": 30,
+      "on": "2027-01-11"
+     },
+     "edu": {
+      "text": "12th with Science and a lab diploma (MLT or DMLT), or a 3-year degree in Life Sciences",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "mlt"
+        ],
+        "needs": [
+         "Your 12th was in Science, and you have 5 years of wet lab experience after the diploma."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio",
+         "bsc-biotech"
+        ],
+        "maybe": [
+         "bsc-agri",
+         "bsc-env",
+         "bsc-pcm"
+        ],
+        "needs": [
+         "You have 2 years of wet lab experience after your degree."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "age": {
+       "p": 5,
+       "t": "30 years"
+      },
+      "edu": {
+       "p": 5,
+       "t": "12th in Science + Diploma (MLT/ DMLT or equivalent) from a recognized university with Five (5) years’ of post-qualification experience of working in a wet lab."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "org": "BRIC – Translational Health Science and Technology Institute (THSTI), Faridabad",
+   "level": "Central",
+   "state": "HR",
+   "kind": "Temporary (project work)",
+   "opens": "2027-01-12",
+   "closes": "2027-01-12",
+   "posted": "2026-12-28",
+   "apply": "https://thsti.res.in/en/Jobs",
+   "notice": "https://thsti.res.in/public/upload/news/1798459074img.pdf",
+   "relax": {
+    "none": true
+   },
+   "closesNote": "Walk-in interviews on 12 January 2027. Senior Technical Assistant: THSTI, Faridabad, 9:00 am. Research Officer: Room 201, OPD Building, Safdarjung Hospital, New Delhi.",
+   "id": "thsti-walkin-jan-12-2027",
+   "title": "Research Officer (Psychologist) and Senior Technical Assistant (walk-in)",
+   "vacancies": 2,
+   "age": {
+    "max": 40,
+    "on": "2027-01-12"
+   },
+   "notes": [
+    "The notice gives no extra years of age for any category.",
+    "Bring your CV, original papers, one set of copies and a photo ID."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 28th December 2026"
+    },
+    "dates": {
+     "p": 3,
+     "t": "interview: 12th January 2027"
+    },
+    "age": {
+     "p": 3,
+     "t": "40 years"
+    },
+    "edu": {
+     "p": 3,
+     "t": "Graduate degree in Psychology / Clinical Psychology or relevant subjects"
+    }
+   },
+   "posts": [
+    {
+     "id": "ro",
+     "name": "Research Officer, Psychologist (₹55,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree or PG degree in Psychology, Clinical Psychology or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other",
+         "msc-other",
+         "other"
+        ],
+        "needs": [
+         "You have 1 year of research experience in this field after your PG degree."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "ba-social",
+         "other"
+        ],
+        "needs": [
+         "You have 3 years of experience in this field after your degree."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "The notice gives no time for this interview, so please ask THSTI.",
+      "You know Hindi and English."
+     ]
+    },
+    {
+     "id": "sta",
+     "name": "Senior Technical Assistant (₹53,000 a month)",
+     "vacancies": 1,
+     "age": {
+      "max": 35,
+      "on": "2027-01-12"
+     },
+     "edu": {
+      "text": "PG degree or B.Sc. in Life Sciences, Biotechnology, Bioinformatics or Computational Science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-marine"
+        ],
+        "maybe": [
+         "mca",
+         "msc-other",
+         "msc-agri"
+        ],
+        "needs": [
+         "You have 1 year of experience in this kind of work."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio",
+         "bsc-biotech"
+        ],
+        "maybe": [
+         "bca",
+         "bsc-agri",
+         "bsc-env",
+         "bsc-pcm"
+        ],
+        "needs": [
+         "You have 3 years of experience in this kind of work."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "Experience of working with animals is preferred."
+     ],
+     "src": {
+      "age": {
+       "p": 4,
+       "t": "35 years"
+      },
+      "dates": {
+       "p": 4,
+       "t": "interview: 12th January 2027"
+      },
+      "edu": {
+       "p": 4,
+       "t": "BSc degree in any branch of Life Sciences/ Bioinformatics/ Biotechnology/ Computational Science or equivalent with atleast three (3) years"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "echs-panaji-sindhudurg-2027",
+   "title": "Medical Officer, Lab Technician, Nursing Assistant, Clerk, Peon and Chowkidar",
+   "org": "Ex-Servicemen Contributory Health Scheme (ECHS)",
+   "level": "Central",
+   "state": "GA",
+   "kind": "Contract (1 year, can be extended)",
+   "vacancies": 10,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-15",
+   "closesTime": "2:00 pm",
+   "closesNote": "Your paper form, in two copies, must reach the ECHS Cell, Station HQ, Panaji by this time.",
+   "apply": "https://www.echs.gov.in",
+   "notice": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20panaji.pdf",
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "The notice does not say on which date age is counted. We used the last date."
+   ],
+   "notes": [
+    "The clinics are in Panaji (Goa) and Sindhudurg (Maharashtra). Ex-servicemen get preference.",
+    "Monthly pay is ₹95,000 for Medical Officers, ₹36,500 for lab, nursing and dental staff, ₹29,200 for the Chowkidar and ₹21,800 for the Clerk and Peons.",
+    "The interview is on 24 January 2027 at the ECHS Cell, Station HQ, Panaji. Reach by 9:00 am."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Any application received after 15 Jan 2027 at 1400 hrs will not be accepted."
+    },
+    "age": {
+     "p": 1,
+     "t": "Age limit"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Minimum Qualification"
+    }
+   },
+   "posts": [
+    {
+     "id": "mo",
+     "name": "Medical Officer, Panaji",
+     "vacancies": 2,
+     "age": {
+      "max": 66,
+      "on": "2027-01-15"
+     },
+     "edu": {
+      "text": "MBBS",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "mbbs"
+        ],
+        "needs": [
+         "Only MBBS counts here, not BDS or AYUSH.",
+         "You have at least 3 years of experience after your internship."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "MBBS & Min 03 Yrs of experience after internship."
+      },
+      "age": {
+       "p": 1,
+       "t": "66"
+      }
+     }
+    },
+    {
+     "id": "lab",
+     "name": "Lab Technician, Sindhudurg",
+     "vacancies": 1,
+     "age": {
+      "max": 56,
+      "on": "2027-01-15"
+     },
+     "needs": [
+      "You have at least 3 years of work experience as a lab assistant in a medical lab, and basic computer knowledge."
+     ],
+     "edu": {
+      "text": "B.Sc. in Medical Lab Technology, or 12th Science with a lab diploma (MLT), or the armed forces Class 1 lab course",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "mlt"
+        ],
+        "needs": [
+         "You passed 12th with Science."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "bsc-bio",
+         "bsc-biotech"
+        ],
+        "needs": [
+         "Your B.Sc. is in Medical Lab Technology."
+        ]
+       },
+       {
+        "need": "none",
+        "needs": [
+         "You served in the armed forces and did the Class 1 lab technician course."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "B.Sc (Med Lab Tech) or 12th with science from recognized institution/Board & Diploma in MLT/ Class I tech course (Armed Forces) min 3 yrs work experience as a Lab Asst in Medical Lab."
+      },
+      "age": {
+       "p": 1,
+       "t": "56"
+      }
+     }
+    },
+    {
+     "id": "nurse",
+     "name": "Nursing Assistant, Sindhudurg",
+     "vacancies": 1,
+     "age": {
+      "max": 56,
+      "on": "2027-01-15"
+     },
+     "needs": [
+      "You have at least 5 years of work experience in this job."
+     ],
+     "edu": {
+      "text": "GNM nursing diploma, or the armed forces Class 1 Nursing Assistant course",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "nursing"
+        ]
+       },
+       {
+        "need": "none",
+        "needs": [
+         "You served in the armed forces and did the Class 1 Nursing Assistant course."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "GNM Diploma/ Class I Nursing assistant course (Armed Forces), min 05 Yrs work experience"
+      },
+      "age": {
+       "p": 1,
+       "t": "56"
+      }
+     }
+    },
+    {
+     "id": "dental",
+     "name": "Dental Assistant, Technician or Hygienist, 1 seat each in Sindhudurg and Panaji",
+     "vacancies": 2,
+     "age": {
+      "max": 56,
+      "on": "2027-01-15"
+     },
+     "needs": [
+      "You have at least 5 years of work experience in this job."
+     ],
+     "edu": {
+      "text": "Diploma in Dental Hygiene, or the armed forces Class 1 dental course (DH or DORA)",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [],
+        "maybe": [],
+        "needs": [
+         "Your diploma is in Dental Hygiene."
+        ]
+       },
+       {
+        "need": "none",
+        "needs": [
+         "You served in the armed forces and did the Class 1 dental course (DH or DORA)."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Diploma holder in Dental Hyg/Class-I DH/DORA course (Armed Forces) , Min 05 yrs work experience"
+      },
+      "age": {
+       "p": 1,
+       "t": "56"
+      }
+     }
+    },
+    {
+     "id": "clerk",
+     "name": "Clerk or Data Entry Operator, Sindhudurg",
+     "vacancies": 1,
+     "age": {
+      "max": 53,
+      "on": "2027-01-15"
+     },
+     "needs": [
+      "You have at least 5 years of work experience in this job.",
+      "You are qualified in computers."
+     ],
+     "edu": {
+      "text": "Any degree, or the armed forces Class 1 clerical trade",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       },
+       {
+        "need": "none",
+        "needs": [
+         "You served in the armed forces and did the Class 1 clerical trade."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Graduate/Class-I Clerical Trade (Armed Forces) and Computer qualified, Min 05 years work experience."
+      },
+      "age": {
+       "p": 1,
+       "t": "53"
+      }
+     }
+    },
+    {
+     "id": "peon",
+     "name": "Peon, 1 seat each in Sindhudurg and Panaji",
+     "vacancies": 2,
+     "age": {
+      "max": 53,
+      "on": "2027-01-15"
+     },
+     "needs": [
+      "You have 5 years of work experience."
+     ],
+     "edu": {
+      "text": "8th pass, or the GD trade in the armed forces",
+      "anyOf": [
+       {
+        "need": "8"
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Education 8th class/GD trade for armed forces personnel, 5 years work experience"
+      },
+      "age": {
+       "p": 1,
+       "t": "53"
+      }
+     }
+    },
+    {
+     "id": "chowkidar",
+     "name": "Chowkidar, Panaji",
+     "vacancies": 1,
+     "age": {
+      "max": 53,
+      "on": "2027-01-15"
+     },
+     "edu": {
+      "text": "8th pass, or the GD trade in the armed forces",
+      "anyOf": [
+       {
+        "need": "8"
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Education 8th class/GD trade for armed forces personnel."
+      },
+      "age": {
+       "p": 1,
+       "t": "53"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "echs-karwar-2027",
+   "title": "Dental Officer, Pharmacist, Nursing Assistant, Clerk, Driver and support staff",
+   "org": "Ex-Servicemen Contributory Health Scheme (ECHS)",
+   "level": "Central",
+   "state": "KA",
+   "kind": "Contract (1 year, can be extended)",
+   "vacancies": 9,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-22",
+   "closesTime": "5:00 pm",
+   "closesNote": "Your paper form, in two copies, must reach the ECHS Cell, INS Kadamba, Karwar by this time.",
+   "apply": "https://www.echs.gov.in",
+   "notice": "https://www.echs.gov.in/assets/advertisement/Stn%20Hq%20karwar_removed.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit. It says the contract can go on only up to a maximum age, so ask what that age is."
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "The contract is for 1 year for ex-servicemen and 11 months for civilians. It can be renewed.",
+    "Monthly pay is ₹95,000 for the Dental Officer, ₹36,500 for nursing, pharmacy and lab staff, ₹29,200 for the Clerk, ₹25,600 for the Driver and ₹21,800 for the rest.",
+    "Interviews are in the last week of January 2027."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Any application received after 5 PM on 22 Jan 2027 will not be accepted."
+    },
+    "age": {
+     "p": 1,
+     "t": "renewable for additional period of one year /11 months attaining till attaining the maximum age"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Minimum Qualification"
+    }
+   },
+   "posts": [
+    {
+     "id": "dental",
+     "name": "Dental Officer",
+     "vacancies": 1,
+     "needs": [
+      "You have at least 3 years of work experience in this job."
+     ],
+     "checks": [
+      "The notice says 60% of this post is reserved for ex-servicemen. There is only 1 seat, so ask if others can be chosen."
+     ],
+     "edu": {
+      "text": "BDS",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "mbbs"
+        ],
+        "needs": [
+         "Only BDS counts here, not MBBS or AYUSH."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "BDS (Minimum 3 years’ experience)"
+      }
+     }
+    },
+    {
+     "id": "nurse",
+     "name": "Nursing Assistant (General)",
+     "vacancies": 1,
+     "needs": [
+      "You have at least 5 years of work experience in this job."
+     ],
+     "checks": [
+      "The notice says 70% of this post is reserved for ex-servicemen. There is only 1 seat, so ask if others can be chosen."
+     ],
+     "edu": {
+      "text": "GNM nursing diploma, or the armed forces Class 1 Nursing Assistant course",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "nursing"
+        ]
+       },
+       {
+        "need": "none",
+        "needs": [
+         "You served in the armed forces and did the Class 1 Nursing Assistant course."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "GNM Diploma/ Class I Nursing Assistants Course (Armed Forces) (Minimum 5 years experience)"
+      }
+     }
+    },
+    {
+     "id": "pharmacist",
+     "name": "Pharmacist",
+     "vacancies": 1,
+     "needs": [
+      "You have at least 3 years of work experience in this job.",
+      "You are registered as a pharmacist under the Pharmacy Act, 1948."
+     ],
+     "checks": [
+      "The notice says 70% of this post is reserved for ex-servicemen. There is only 1 seat, so ask if others can be chosen."
+     ],
+     "edu": {
+      "text": "B.Pharm., or 12th (Physics, Chemistry, Biology) with a diploma in Pharmacy",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "pharmacy"
+        ]
+       },
+       {
+        "need": "diploma",
+        "fields": [
+         "pharmacy"
+        ],
+        "needs": [
+         "You passed 12th with Physics, Chemistry and Biology."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "(i) B Pharmacy from a recognized Institute. Or (i)10+2 with Science stream (Physics, Chemistry, Biology from a recognized Board. And (ii) Approved Diploma in Pharmacy"
+      }
+     }
+    },
+    {
+     "id": "lab",
+     "name": "Lab Technician",
+     "vacancies": 1,
+     "needs": [
+      "You have at least 3 years of work experience in this job."
+     ],
+     "checks": [
+      "The notice says 70% of this post is reserved for ex-servicemen. There is only 1 seat, so ask if others can be chosen."
+     ],
+     "edu": {
+      "text": "B.Sc. in Medical Lab Technology, or 10th or 12th with Science and a lab diploma (MLT)",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "mlt"
+        ],
+        "needs": [
+         "You passed 10th or 12th with Science."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "bsc-bio",
+         "bsc-biotech"
+        ],
+        "needs": [
+         "Your B.Sc. is in Medical Lab Technology."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "(i) B. Sc (Medical Lab Technology) Or (ii) Matriculation/ Higher Secondary/Senior Secondary (10+2) with Science from Recognized Institution/ Board. (ii) Diploma in Medical Lab Technology"
+      }
+     }
+    },
+    {
+     "id": "clerk",
+     "name": "Clerk or Data Entry Operator",
+     "vacancies": 1,
+     "needs": [
+      "You have at least 5 years of work experience in this job."
+     ],
+     "checks": [
+      "The notice says 70% of this post is reserved for ex-servicemen. There is only 1 seat, so ask if others can be chosen."
+     ],
+     "edu": {
+      "text": "Any degree, or the armed forces Class 1 clerical trade",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       },
+       {
+        "need": "none",
+        "needs": [
+         "You served in the armed forces and did the Class 1 clerical trade."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Graduation/ Class 1Clerical trade (Armed Forces) (Minimum 5 years Experience)"
+      }
+     }
+    },
+    {
+     "id": "driver",
+     "name": "Driver",
+     "vacancies": 1,
+     "needs": [
+      "You have a civil driving licence and at least 5 years of experience as a driver."
+     ],
+     "checks": [
+      "The notice says 70% of this post is reserved for ex-servicemen. There is only 1 seat, so ask if others can be chosen.",
+      "The notice also names the armed forces Class 1 MT Driver trade. Ask if civilians need it."
+     ],
+     "edu": {
+      "text": "8th pass",
+      "anyOf": [
+       {
+        "need": "8"
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "8th Class, Class 1 MT Driver (Armed Forces) Posses civil driving license (Minimum 5 years experience as Driver)"
+      }
+     }
+    },
+    {
+     "id": "chowkidar",
+     "name": "Chowkidar",
+     "vacancies": 1,
+     "needs": [
+      "You have at least 5 years of work experience in this job."
+     ],
+     "checks": [
+      "The notice says 70% of this post is reserved for ex-servicemen. There is only 1 seat, so ask if others can be chosen."
+     ],
+     "edu": {
+      "text": "8th pass, or the GD trade in the armed forces",
+      "anyOf": [
+       {
+        "need": "8"
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "8th Class or GD trade for Armed Forces personnel (Minimum 5 years experience)"
+      }
+     }
+    },
+    {
+     "id": "attendant",
+     "name": "Female Attendant",
+     "vacancies": 1,
+     "gender": [
+      "F"
+     ],
+     "needs": [
+      "You have at least 5 years of experience in civil or army health institutions."
+     ],
+     "edu": {
+      "text": "Able to read and write",
+      "anyOf": [
+       {
+        "need": "none"
+       }
+      ]
+     },
+     "src": {
+      "gender": {
+       "p": 1,
+       "t": "Female Attendant"
+      },
+      "edu": {
+       "p": 1,
+       "t": "Literate (Minimum 05 years experience as in Civil/ Army Health Institutions)"
+      }
+     }
+    },
+    {
+     "id": "safaiwala",
+     "name": "Safaiwala (cleaner)",
+     "vacancies": 1,
+     "needs": [
+      "You have at least 5 years of work experience in this job."
+     ],
+     "edu": {
+      "text": "Able to read and write",
+      "anyOf": [
+       {
+        "need": "none"
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Literate (Minimum 05 years experience)"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "icar-crida-nicra-26-2026",
+   "title": "Young Professional-II and Senior Research Fellow (walk-in)",
+   "org": "ICAR – Central Research Institute for Dryland Agriculture (CRIDA), Hyderabad",
+   "level": "Central",
+   "state": "TG",
+   "kind": "Walk-in interview",
+   "vacancies": 9,
+   "opens": "2027-01-05",
+   "closes": "2027-01-05",
+   "closesTime": "10:00 am",
+   "closesNote": "This is a walk-in test and interview at ICAR-CRIDA, Santoshnagar, Hyderabad. Nobody is let in after 10:00 am.",
+   "posted": "2026-12-16",
+   "apply": "https://www.icar-crida.res.in/",
+   "notice": "https://icar-crida.res.in/Recruitment/2026/Dec_2026/NICRA_Advt_26_2026.pdf",
+   "relax": {
+    "unclear": true
+   },
+   "notes": [
+    "The work is temporary: 6 months, or until the project ends.",
+    "Young Professionals get ₹42,000 a month. The Senior Research Fellow gets ₹37,000 a month plus house rent, and ₹42,000 in the 3rd year.",
+    "Bring the filled form, self-attested copies and all original certificates. Without the originals you are rejected."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "Eligible candidates may report for the Written Test/ walk-in-interview by 10.00 hrs on 05.01.2027 (Tuesday)"
+    },
+    "age": {
+     "p": 2,
+     "t": "The upper age limit as on the date of interview"
+    },
+    "relax": {
+     "p": 2,
+     "t": "with relaxation as per rules."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Qualifications"
+    },
+    "posted": {
+     "p": 1,
+     "t": "Date: 16.12.2026"
+    }
+   },
+   "posts": [
+    {
+     "id": "yp1",
+     "name": "Young Professional-II (position 1)",
+     "vacancies": 1,
+     "age": {
+      "min": 21,
+      "max": 45,
+      "on": "2027-01-05"
+     },
+     "edu": {
+      "text": "M.Sc. in Agricultural Economics, Agricultural Statistics or Agronomy",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "econ",
+         "stats"
+        ],
+        "needs": [
+         "Your master’s degree is in one of the subjects named for this post."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Master's Degree (M.Sc.) in Agricultural Economics / Agricultural Statistics/ Agronomy"
+      },
+      "age": {
+       "p": 2,
+       "t": "Young Professional – II 21 years and maximum 45 years, with relaxation as per rules."
+      }
+     }
+    },
+    {
+     "id": "yp2",
+     "name": "Young Professional-II (position 2)",
+     "vacancies": 1,
+     "age": {
+      "min": 21,
+      "max": 45,
+      "on": "2027-01-05"
+     },
+     "edu": {
+      "text": "Master’s degree in Agricultural Economics or Agricultural Statistics",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "econ",
+         "stats"
+        ],
+        "needs": [
+         "Your master’s degree is in one of the subjects named for this post."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Master's Degree in Agricultural Economics / Agricultural Statistics"
+      },
+      "age": {
+       "p": 2,
+       "t": "Young Professional – II 21 years and maximum 45 years, with relaxation as per rules."
+      }
+     }
+    },
+    {
+     "id": "yp3",
+     "name": "Young Professional-II (position 3)",
+     "vacancies": 2,
+     "age": {
+      "min": 21,
+      "max": 45,
+      "on": "2027-01-05"
+     },
+     "edu": {
+      "text": "Master’s degree in Genetics and Plant Breeding, Molecular Biology, Plant Biotechnology or a related life science, with a bachelor’s degree in Agriculture",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other"
+        ],
+        "needs": [
+         "Your master’s degree is in one of the subjects named for this post.",
+         "Your bachelor’s degree is in Agriculture."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Master's degree in Genetics & Plant Breeding / Molecular Biology / Plant Biotechnology or relevant discipline of Life Sciences with Bachelor's degree in Agriculture science."
+      },
+      "age": {
+       "p": 2,
+       "t": "Young Professional – II 21 years and maximum 45 years, with relaxation as per rules."
+      }
+     }
+    },
+    {
+     "id": "yp4",
+     "name": "Young Professional-II (position 4)",
+     "vacancies": 1,
+     "age": {
+      "min": 21,
+      "max": 45,
+      "on": "2027-01-05"
+     },
+     "edu": {
+      "text": "Master’s degree in Agricultural Meteorology, Agricultural Physics, Agronomy or Soil Science, or a degree in Engineering or Technology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other"
+        ],
+        "needs": [
+         "Your master’s degree is in one of the subjects named for this post."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Master's degree in Agricultural Meteorology/ Agricultural Physics/ Agronomy/ Soil Science or Graduate degree in Engineering/ Technology"
+      },
+      "age": {
+       "p": 2,
+       "t": "Young Professional – II 21 years and maximum 45 years, with relaxation as per rules."
+      }
+     }
+    },
+    {
+     "id": "yp5",
+     "name": "Young Professional-II (position 5)",
+     "vacancies": 2,
+     "age": {
+      "min": 21,
+      "max": 45,
+      "on": "2027-01-05"
+     },
+     "edu": {
+      "text": "Master’s degree in Agricultural Meteorology, Agricultural Physics, Agricultural Engineering, Agronomy, Meteorology, Atmospheric Science or Soil Science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other",
+         "mtech"
+        ],
+        "needs": [
+         "Your master’s degree is in one of the subjects named for this post."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Master's degree in Agricultural Meteorology/ Agricultural Physics/ Agricultural Engineering/ Agronomy/ Meteorology/ Atmospheric Science/ Soil Science"
+      },
+      "age": {
+       "p": 2,
+       "t": "Young Professional – II 21 years and maximum 45 years, with relaxation as per rules."
+      }
+     }
+    },
+    {
+     "id": "yp6",
+     "name": "Young Professional-II (position 6)",
+     "vacancies": 1,
+     "age": {
+      "min": 21,
+      "max": 45,
+      "on": "2027-01-05"
+     },
+     "edu": {
+      "text": "Master’s degree in Agronomy, Soil Science, Soil and Water Conservation Engineering or Agricultural Meteorology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other",
+         "mtech"
+        ],
+        "needs": [
+         "Your master’s degree is in one of the subjects named for this post."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Master's Degree in Agronomy/ Soil Science / Soil & Water Conservation Engineering / Agricultural Meteorology"
+      },
+      "age": {
+       "p": 2,
+       "t": "Young Professional – II 21 years and maximum 45 years, with relaxation as per rules."
+      }
+     }
+    },
+    {
+     "id": "srf",
+     "name": "Senior Research Fellow",
+     "vacancies": 1,
+     "age": {
+      "max": 35,
+      "F": {
+       "max": 40
+      },
+      "on": "2027-01-05"
+     },
+     "edu": {
+      "text": "Master’s degree in Agronomy, Soil Science, Soil and Water Conservation Engineering or Agricultural Meteorology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other",
+         "mtech"
+        ],
+        "needs": [
+         "Your master’s degree is in one of the subjects named for this post.",
+         "Your bachelor’s degree took 4 or 5 years. If it took 3 years, you have UGC, CSIR or ICAR NET and 2 years of research experience."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Master Degree in Agronomy / Soil Science/ Soil and water conservation engineering / Agricultural Meteorology with 4/5 years of Bachelors' degree."
+      },
+      "age": {
+       "p": 2,
+       "t": "The upper age limit as on the date of interview for SRF will be, 35 years for men; 40 years for women with relaxation as per rules."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
   }
  ]
 }
