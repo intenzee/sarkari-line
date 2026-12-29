@@ -16,6 +16,7 @@ test("a job is described to Google only when the page has one job and a real pos
   assert.equal(jobPosting({ ...job, posts: [...job.posts, { id: "d", name: "Peon" }] }, "2026-12-29"), null, "two jobs");
   assert.equal(jobPosting({ ...job, dateDoubt: "The year looks wrong." }, "2026-12-29"), null, "unsure last date");
   assert.equal(jobPosting(job, "2027-01-06"), null, "closed");
+  for (const k of ["Voluntary work (paid per day of work)", "Panel of lawyers (3 years)"]) assert.equal(jobPosting(job, "2026-12-29", k), null, k);
 });
 test("last dates carry Indian time", () => {
   assert.equal(lastMoment("2027-01-05", "12:15 am"), "2027-01-05T00:15:00+05:30"); assert.equal(lastMoment("2027-01-05", "12:00 pm"), "2027-01-05T12:00:00+05:30");

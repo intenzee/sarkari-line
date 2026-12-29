@@ -151,7 +151,7 @@ test("structured data is valid, matches the page and has no invented dates; last
     if (x["@type"] === "JobPosting") {
       const j = byId[/job\/(.*)\.html/.exec(f)[1]];
       assert.ok(j.posted && j.posts.length === 1 && !j.dateDoubt, f); assert.equal(x.datePosted, j.posted); assert.ok(x.validThrough.startsWith(j.closes));
-      assert.ok(visible(s).includes(/^<p>(.*?),/.exec(x.description)[1]), `${f} must show what the data says`); assert.match(visible(s), /On the official website since|आधिकारिक वेबसाइट पर कब से/);
+      assert.ok(visible(s).includes(/^<p>(.*?),/.exec(x.description)[1]), `${f} must show what the data says`); assert.match(visible(s), /Notice published|सूचना जारी हुई/);
     }
   }
   const newest = [checkedOn, new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date(collectedAt))].sort().pop();

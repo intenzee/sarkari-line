@@ -30,6 +30,7 @@ function inWords(x, key) {
   return x;
 }
 const listStamp = createHash("sha256").update(JSON.stringify(jobsIn)).digest("hex").slice(0, 12); // changes when the checked jobs change
+const kinds = Object.fromEntries(jobsIn.map((j) => [j.id, j.kind]));
 const pages = [], changed = {}; // changed: the day the facts on a page were last read, for the sitemap
 const latest = [checkedOn, collectedOn].sort().pop();
 const origin = (u) => new URL(u).origin;
@@ -208,7 +209,7 @@ for (const j of jobs) {
   const same = (k) => j.posts.every((p) => !p[k]) && j[k];
   const relax = j.relax || j.posts.find((p) => p.relax)?.relax, needs = [...new Set([...(j.needs || []), ...j.posts.flatMap((p) => p.needs || [])])], checks = [...new Set([...(j.checks || []), ...j.posts.flatMap((p) => p.checks || [])])];
   const seats = j.posts.some((p) => p.seats), closed = statusOn(j, today) === "closed";
-  const posting = jobPosting(j, today);
+  const posting = jobPosting(j, today, kinds[j.id]);
   const save = JSON.stringify({ id: j.id, t: j.title, o: j.org, c: j.closes, u: `job/${j.id}.html` });
   await page(`job/${j.id}.html`, {
     title: `${j.title}, ${j.org}: ${j.vacancies ? count(j.vacancies, "vacancy", "vacancies") + ", " : ""}${tr`last date ${niceDate(j.closes)}`}`, line: "job", here: "jobs.html", scripts: ["common", "job"], mod: j.checkedOn, trail: [[tr("Jobs"), "jobs.html"], [j.title]], data: posting ? [posting] : [],
@@ -220,7 +221,7 @@ ${[j.apply, j.notice].some((u) => u.startsWith("http:")) ? `<p class="warn">${tr
 <section id="fit" aria-live="polite"><h2>${tr("Can I apply?")}</h2><p>${tr("Answer a few questions once, and this page will tell you.")}</p><p><a class="go" href="../check.html">${tr("Check my jobs")}</a></p></section>
 <section><h2>${tr("Main facts")}</h2><dl class="facts">
 ${j.vacancies ? `<div><dt>${tr("Vacancies")}</dt><dd>${j.vacancies.toLocaleString("en-IN")}</dd></div>` : ""}<div><dt>${tr("Kind of job")}</dt><dd>${esc(j.kind)}</dd></div>
-${j.posted ? `<div><dt>${tr("On the official website since")}</dt><dd>${niceDate(j.posted)}</dd></div>\n` : ""}${j.opens ? `<div><dt>${tr("Form opens")}</dt><dd>${niceDate(j.opens)}</dd></div>` : ""}<div><dt>${tr("Form closes")}</dt><dd>${niceDate(j.closes)}${quote(j, j.src.dates)}</dd></div>
+${j.posted ? `<div><dt>${tr("Notice published")}</dt><dd>${niceDate(j.posted)}</dd></div>\n` : ""}${j.opens ? `<div><dt>${tr("Form opens")}</dt><dd>${niceDate(j.opens)}</dd></div>` : ""}<div><dt>${tr("Form closes")}</dt><dd>${niceDate(j.closes)}${quote(j, j.src.dates)}</dd></div>
 ${same("age") ? `<div><dt>${tr("Age")}</dt><dd>${esc(ageText(j.age))}${quote(j, j.src.age)}</dd></div>` : ""}
 <div><dt>${tr("Extra years")}</dt><dd><ul>${relaxText(relax, j.age || j.posts[0].age).map((t) => `<li>${esc(t)}</li>`).join("")}</ul>${quote(j, j.src.relax)}</dd></div>
 ${same("edu") ? `<div><dt>${tr("Education")}</dt><dd>${esc(j.edu.text)}${quote(j, j.src.edu)}</dd></div>` : ""}

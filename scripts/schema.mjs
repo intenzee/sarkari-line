@@ -20,9 +20,10 @@ export function lastMoment(date, time = "") {
 /**
  * A job for Google's job search, or null.
  * Google wants one job per page and the real date the employer posted it, so a job without them gets nothing.
+ * Voluntary work and panels paid by the case are not jobs in that sense. `kind` is the English kind of the job.
  */
-export function jobPosting(j, today) {
-  if (j.posts.length !== 1 || !j.posted || j.dateDoubt || statusOn(j, today) === "closed") return null;
+export function jobPosting(j, today, kind = j.kind) {
+  if (j.posts.length !== 1 || !j.posted || j.dateDoubt || /^(Voluntary|Panel)/.test(kind) || statusOn(j, today) === "closed") return null;
   const p = j.posts[0], list = (l) => `<ul>${l.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>`;
   const facts = [
     ...(j.vacancies ? [[tr("Vacancies"), j.vacancies]] : []), [tr("Kind of job"), j.kind], [tr("Form closes"), `${niceDate(j.closes)}${j.closesTime ? `, ${j.closesTime}` : ""}`],
