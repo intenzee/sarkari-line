@@ -84722,6 +84722,2467 @@
     }
    ],
    "checkedOn": "2026-12-30"
+  },
+  {
+   "opens": "2026-12-16",
+   "checkedOn": "2026-12-30",
+   "id": "ampri-bhopal-08-2026",
+   "title": "Research Associate and Project Associate (walk-in after online form)",
+   "org": "CSIR-AMPRI, Bhopal",
+   "level": "Central",
+   "state": "MP",
+   "kind": "Temporary (project work)",
+   "closes": "2027-01-03",
+   "closesNote": "Fill the online form first. Then go to the interview in Bhopal with a printout.",
+   "apply": "https://www.ampri.res.in",
+   "notice": "https://ampri.res.in/en/wp-content/uploads/2026/12/Advt-PROJ-082026.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-03"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "PwBD": 5,
+    "pwbd": "unclear",
+    "women": 5,
+    "womenMax": true
+   },
+   "checks": [
+    "You have not already worked 6 years or more as project staff in any CSIR lab.",
+    "Your result is already out. People waiting for a result cannot apply."
+   ],
+   "notes": [
+    "Interviews are planned for 4 January 2027 (post codes 01 and 02) and 5 January 2027 (post code 03).",
+    "The jobs end when the project ends."
+   ],
+   "src": {
+    "dates": {
+     "p": 4,
+     "t": "Candidates may apply from 16.12.2026 to 03.01.2027 through online portal."
+    },
+    "age": {
+     "p": 2,
+     "t": "35 Years."
+    },
+    "edu": {
+     "p": 2,
+     "t": "BE/B.Tech in Applied Physics/ Materials Science OR M.Sc in Applied Physics/ Physics/ Materials Science from a recognized University."
+    },
+    "relax": {
+     "p": 6,
+     "t": "Relaxation in the age limit for the candidates belonging to the category of SC/ ST/ PwBD/ Women and the category of OBC shall be 05 years and 03 years respectively"
+    }
+   },
+   "posts": [
+    {
+     "id": "ra",
+     "name": "Research Associate-I, post code 01 (₹58,000 a month plus house rent)",
+     "vacancies": 1,
+     "age": {
+      "max": 40,
+      "on": "2027-01-03"
+     },
+     "edu": {
+      "text": "Ph.D. in Chemical Sciences, Biomedical Sciences or Nanotechnology Engineering; or M.Tech in Nanotechnology, Biotechnology or Material Science with research",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech"
+        ],
+        "needs": [
+         "You have a Ph.D. in one of these subjects. Or, after your M.Tech, you have 3 years of research experience and at least 1 paper in an SCI journal."
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ],
+        "needs": [
+         "You have a Ph.D. in one of these subjects."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "3 years of research experience after M. Tech in Nanotechnology/ Biotechnology/ Material Science with at least 1 research paper in an SCI journal."
+      },
+      "age": {
+       "p": 2,
+       "t": "40 Years."
+      }
+     }
+    },
+    {
+     "id": "pa-metal",
+     "name": "Project Associate-I, metal 3D printing, post code 02 (₹25,000 or ₹31,000 a month plus house rent)",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E./B.Tech in Applied Physics or Materials Science, or M.Sc. in Physics, Applied Physics or Materials Science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "eng-other"
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "The higher pay is for people who have passed NET, GATE or a similar national exam."
+     ]
+    },
+    {
+     "id": "pa-sisal",
+     "name": "Project Associate-I, sisal and bamboo, post code 03 (₹25,000 or ₹31,000 a month plus house rent)",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.Sc. in Chemistry, Microbiology, Material Science, Nano Science or Nanotechnology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "mtech"
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "The higher pay is for people who have passed NET, GATE or a similar national exam."
+     ],
+     "src": {
+      "edu": {
+       "p": 3,
+       "t": "M.Sc Chemistry/ M.Sc. Microbiology/ Material Science/ Nano Science/ Nanotechnology from a recognized University."
+      },
+      "age": {
+       "p": 3,
+       "t": "35 Years."
+      }
+     }
+    }
+   ],
+   "vacancies": 3
+  },
+  {
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "checkedOn": "2026-12-30",
+   "id": "aiims-delhi-tb-lab-technician-2027",
+   "title": "Laboratory Technician (Project Technical Support-III), TB project",
+   "org": "AIIMS New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Temporary (project work)",
+   "closes": "2027-01-03",
+   "closesTime": "5:00 pm",
+   "closesNote": "Email your resume to pulmonaryproject2021@gmail.com with the post name in the subject. The Hindi page prints a different address, lungsproject2021@gmail.com.",
+   "apply": "https://www.aiims.edu",
+   "notice": "https://www.aiims.edu/images/pdf/recruitment/advertisement/pulmed-22-12-26.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-03"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3
+   },
+   "notes": [
+    "The notice does not say on which date age is counted. We used the last date.",
+    "Write your date of birth in the resume, or you will not be called.",
+    "The pay is ₹36,400 a month. The work is for 5 years."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "by 3rd January 2027 till 5 PM"
+    },
+    "age": {
+     "p": 1,
+     "t": "35 years"
+    },
+    "relax": {
+     "p": 1,
+     "t": "5 years for SC/ST and 3 years for OBC"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Three Years Graduate degree in relevant subject / field + three Years’  post qualification experience or PG in relevant subject / field"
+    }
+   },
+   "posts": [
+    {
+     "id": "lt",
+     "name": "Project Technical Support-III (Laboratory Technician)",
+     "vacancies": 2,
+     "edu": {
+      "text": "Degree in a related subject with 3 years of experience, or a postgraduate degree in a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any",
+        "needs": [
+         "Your subject is related to this project. The notice does not name the subjects, so please ask."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "Your subject is related to this project. The notice does not name the subjects, so please ask.",
+         "You have 3 years of experience after your degree."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 2
+  },
+  {
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "checkedOn": "2026-12-30",
+   "id": "wb-home-consultant-2027",
+   "title": "Consultant, Public Grievance Cell",
+   "org": "Home and Hill Affairs Department, West Bengal",
+   "level": "State",
+   "state": "WB",
+   "kind": "Contract (2 years, can be extended)",
+   "posted": "2026-12-09",
+   "closes": "2027-01-04",
+   "closesTime": "4:00 pm",
+   "closesNote": "Send the filled form with copies of your papers by post, or email it to homewbgenabanna@gmail.com.",
+   "apply": "https://home.wb.gov.in",
+   "notice": "https://home.wb.gov.in/public/uploads/notices/2026/notice_105_20261215.pdf",
+   "age": {
+    "max": 41,
+    "on": "2026-12-01"
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "No age relaxation is mentioned for any category.",
+    "The pay is ₹1,25,000 a month.",
+    "People are shortlisted first. Then there is only a personality test."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated, 9th December, 2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "Last date of receiving of applications is 04.01.2027 up to 4 P.M."
+    },
+    "age": {
+     "p": 1,
+     "t": "Maximum 41 years as on 1st December, 2026"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Bachelor’s Degree (Honours) or an equivalent degree in any discipline from a recognized university or Institution"
+    },
+    "extra": {
+     "p": 1,
+     "t": "A minimum of 5 (five) years of post-qualification work experience relevant to the job description outlined above."
+    }
+   },
+   "posts": [
+    {
+     "id": "consultant",
+     "name": "Consultant",
+     "vacancies": 3,
+     "edu": {
+      "text": "Honours degree, or an equal degree, in any subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     },
+     "needs": [
+      "Your degree is Honours, or equal to it.",
+      "You have at least 5 years of work experience after your degree that fits this job. The notice does not print the job description, so please ask."
+     ]
+    }
+   ],
+   "vacancies": 3
+  },
+  {
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "checkedOn": "2026-12-30",
+   "id": "bihar-biodiversity-project-associate-2027",
+   "title": "Project Associate, wetland biodiversity (walk-in)",
+   "org": "Bihar State Biodiversity Board, Patna",
+   "level": "State",
+   "state": "BR",
+   "kind": "Contract (3 months, can be extended by 3 months)",
+   "closes": "2027-01-05",
+   "closesTime": "11:00 am",
+   "closesNote": "This is a walk-in interview at the Board's office, 4th Floor, Building Construction Corporation complex, Shastri Nagar, Patna.",
+   "apply": "https://bsbb.bihar.gov.in/",
+   "notice": "https://bsbb.bihar.gov.in/view/01MA4C7M8XYGDD6EY5T17XEMRK.01MA4C7MCET0T8JM3XJQ4XVV1E.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-05"
+   },
+   "relax": {
+    "unclear": true,
+    "unclearWomen": true
+   },
+   "checks": [
+    "At least 55% marks in your M.Sc.",
+    "You can use a computer, including Word, Excel and PowerPoint.",
+    "If you have a job now, bring a no-objection letter from your employer."
+   ],
+   "notes": [
+    "The pay is ₹45,000 a month.",
+    "The work is in Ara (Bhojpur) and Patna, with field work in Bhojpur, Buxar and Saran districts."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "interview at 11 AM on 05 January 2027"
+    },
+    "age": {
+     "p": 2,
+     "t": "Age limit for candidate as on date of interview should be 35 years"
+    },
+    "relax": {
+     "p": 2,
+     "t": "with relaxations for SC/ST/OBC/Women as per government provisions"
+    },
+    "edu": {
+     "p": 1,
+     "t": "MSc or equivalent degree in (Botany, Zoology, Life Sciences, Biological Sciences, Wildlife Science, Ecology) with 55% marks or equivalent CGPA"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Minimum one year of work experience in biodiversity assessment and documentation."
+    }
+   },
+   "posts": [
+    {
+     "id": "pa",
+     "name": "Project Associate",
+     "vacancies": 2,
+     "edu": {
+      "text": "M.Sc. in Botany, Zoology, Life Sciences, Biological Sciences, Wildlife Science or Ecology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-marine",
+         "msc-other",
+         "msc-agri",
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have at least 1 year of work in biodiversity assessment and documentation.",
+      "You have worked with local communities in Bihar, or are willing to."
+     ]
+    }
+   ],
+   "vacancies": 2
+  },
+  {
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "checkedOn": "2026-12-30",
+   "id": "sgpgi-nephrology-pts3-2027",
+   "title": "Project Technical Support-III, kidney research project",
+   "org": "SGPGIMS, Lucknow",
+   "level": "State",
+   "state": "UP",
+   "kind": "Contract (3 years, can be extended by 1 year)",
+   "closes": "2027-01-05",
+   "closesNote": "Give a 2-page CV with certificates to Dr. Atul, Department of Nephrology, or email it to atulsgpgims@gmail.com. In the notice, the old last date (30 November 2026) is crossed out and this one is written by hand.",
+   "apply": "https://sgpgims.org.in/",
+   "notice": "https://sgpgims.org.in/Home/recruit/Project/2026/Proj_Nephro_PTS_DrAtul_291226.pdf",
+   "age": {
+    "max": 40,
+    "on": "2027-01-05"
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "Experience with cell culture and human samples is preferred."
+   ],
+   "notes": [
+    "No age relaxation is mentioned for any category.",
+    "The notice does not say on which date age is counted. We used the last date.",
+    "The pay is ₹33,600 a month, with house rent."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "5th Jan, 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "40 Years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "MSc in Biotechnology/Life Sciences or Computer Science. With 2 years of lab experience"
+    }
+   },
+   "posts": [
+    {
+     "id": "pts3",
+     "name": "Project Technical Support-III",
+     "vacancies": 2,
+     "edu": {
+      "text": "M.Sc. in Biotechnology, Life Sciences or Computer Science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "mca",
+         "msc-marine",
+         "msc-agri"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 2 years of lab experience."
+     ]
+    }
+   ],
+   "vacancies": 2
+  },
+  {
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "checkedOn": "2026-12-30",
+   "id": "mamc-pharmacology-sr-2027",
+   "title": "Senior Resident, Pharmacology (walk-in)",
+   "org": "Maulana Azad Medical College, New Delhi",
+   "level": "State",
+   "state": "DL",
+   "kind": "Ad hoc (until regular staff join)",
+   "posted": "2026-12-10",
+   "closes": "2027-01-06",
+   "closesTime": "10:00 am",
+   "closesNote": "This is a walk-in interview in Room 152, Department of Pharmacology. Papers are taken from 9:00 to 10:00 am, and the interview starts at 10:30 am.",
+   "apply": "https://mamc.delhi.gov.in",
+   "notice": "https://mamc.delhi.gov.in/sites/default/files/mamc/circulars-orders/926_0001.pdf",
+   "age": {
+    "max": 45,
+    "on": "2027-01-06"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3
+   },
+   "checks": [
+    "The OBC certificate must be from the Delhi government.",
+    "Bring your Delhi Medical Council (DMC) registration. The notice lists it among the papers."
+   ],
+   "notes": [
+    "The basic pay is ₹67,700 a month, with allowances."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated:-10/12/26"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Date of walk in interview 06.01.27"
+    },
+    "age": {
+     "p": 1,
+     "t": "Upper age limit for eligibility will be 45 years as on date of interview."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Relaxable for SC/ST candidates by 5 years and for OBC candidates by 3 years respectively."
+    },
+    "edu": {
+     "p": 1,
+     "t": "MBBS with P.G. Degree in Pharmacology from recognized University"
+    }
+   },
+   "posts": [
+    {
+     "id": "sr",
+     "name": "Senior Resident, Pharmacology",
+     "vacancies": 4,
+     "edu": {
+      "text": "MBBS with a postgraduate degree in Pharmacology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "other"
+        ],
+        "degreeFields": [
+         "mbbs"
+        ],
+        "needs": [
+         "You have an MBBS, and your postgraduate degree is in Pharmacology."
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ],
+        "needs": [
+         "You have an M.Sc. in Medical Pharmacology and a Ph.D. Such people are taken only if no suitable doctor applies."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 4
+  },
+  {
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "checkedOn": "2026-12-30",
+   "id": "aau-anand-project-staff-2027",
+   "title": "Senior Project Associate, Field Assistant and Research Fellow (walk-in)",
+   "org": "Anand Agricultural University, Anand",
+   "level": "University",
+   "state": "GJ",
+   "kind": "Walk-in interview",
+   "posted": "2026-12-23",
+   "closes": "2027-01-06",
+   "closesTime": "9:00 am",
+   "closesNote": "This is a walk-in interview at Yagyavalkya Hall, Directorate of Research, Anand. Be there by 9:00 am.",
+   "apply": "https://www.aau.in",
+   "notice": "https://aau.in/sites/default/files/walkin_interview_senior_project_associate_fa_rega_career_dec_2026.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-06"
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "Bring a cover letter with the post and project names, the bio-data form, and your original papers."
+   ],
+   "notes": [
+    "No age relaxation is mentioned for any category.",
+    "The notice does not say on which date age is counted. We used the last date.",
+    "This is contract work in research projects."
+   ],
+   "src": {
+    "posted": {
+     "p": 2,
+     "t": "Date :23 - 12-2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "remain present on 6th January, 2027 at Yagyavalkya Hall Directorate of Research, Anand Agricultural University, Anand at 9.00 hrs"
+    },
+    "age": {
+     "p": 1,
+     "t": "Maximum 35 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "B.Sc. (Hons.) Agri"
+    }
+   },
+   "posts": [
+    {
+     "id": "spa",
+     "name": "Senior Project Associate, tissue culture (₹42,000 a month plus house rent)",
+     "vacancies": 1,
+     "age": {
+      "max": 40,
+      "on": "2027-01-06"
+     },
+     "edu": {
+      "text": "Ph.D. or M.Sc. in Plant Molecular Biology, Molecular Biology or Biotechnology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have a Ph.D. in the subject. Or you have an M.Sc. in it and 4 years of research experience in plant science."
+     ],
+     "src": {
+      "age": {
+       "p": 1,
+       "t": "Maximum 40 years"
+      },
+      "edu": {
+       "p": 1,
+       "t": "M.Sc. in Plant Molecular Biology and Biotechnology / Molecular Biology and Biotechnology / Biotechnology with 4 years of research experience in plant science"
+      }
+     }
+    },
+    {
+     "id": "field",
+     "name": "Field Assistant, vegetable research (₹20,000 a month, or ₹25,000 with M.Sc.)",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.Sc. (Hons) or M.Sc. in Agriculture",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-agri"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-agri"
+        ],
+        "needs": [
+         "Your B.Sc. (Hons) is in Agriculture."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "fellow",
+     "name": "Research Fellow, tobacco research (₹20,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.Sc. (Hons) in Agriculture, or now doing M.Sc. (Agriculture) in Nematology or Plant Pathology",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-agri"
+        ],
+        "needs": [
+         "Your B.Sc. (Hons) is in Agriculture, or you are doing an M.Sc. (Agriculture) in Nematology or Plant Pathology."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Pursuing M.Sc. (Agri.) in Nematology / Plant Pathology"
+      }
+     }
+    }
+   ],
+   "vacancies": 3
+  },
+  {
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "checkedOn": "2026-12-30",
+   "id": "aiims-deoghar-bridge-2027",
+   "title": "Research Associate and Field Investigator (walk-in)",
+   "org": "AIIMS Deoghar",
+   "level": "Central",
+   "state": "JH",
+   "kind": "Contract (up to 12 months)",
+   "posted": "2026-12-16",
+   "closes": "2027-01-07",
+   "closesTime": "9:00 am",
+   "closesNote": "This is a walk-in interview at the Conference Hall, 4th Floor, Academic Building, AIIMS Deoghar.",
+   "apply": "https://aiimsdeoghar.edu.in/",
+   "notice": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/bridge_abpmjay_recruitment_notification_24122026045749877.pdf",
+   "age": {
+    "max": 30,
+    "on": "2027-01-07"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "checks": [
+    "Bring the filled form, original papers and a set of copies.",
+    "If you work for the government or a PSU, bring a no-objection letter."
+   ],
+   "notes": [
+    "The pay is ₹32,000 a month for both posts.",
+    "The work is in the hospital and in villages of Deoghar district."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 16.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "attend the walk-in interview on 07.01.2027 at 9:00 AM"
+    },
+    "age": {
+     "p": 2,
+     "t": "30 years"
+    },
+    "relax": {
+     "p": 3,
+     "t": "Age relaxation: As per applicable approved recruitment norms."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Three-year graduate degree in a relevant subject/field with one year of relevant post-qualification experience OR postgraduate degree in a relevant subject/field from a recognized university."
+    }
+   },
+   "posts": [
+    {
+     "id": "fi",
+     "name": "Field Investigator",
+     "vacancies": 3,
+     "edu": {
+      "text": "Degree in a related subject with 1 year of experience, or a postgraduate degree in a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any",
+        "needs": [
+         "Your subject is related to this project. The notice does not name the subjects, so please ask."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "Your subject is related to this project. The notice does not name the subjects, so please ask.",
+         "You have 1 year of experience after your degree."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "Public Health, Social Work, Social Sciences, Nursing, Life Sciences or Allied Health is preferred. Knowing Hindi and local languages helps."
+     ]
+    },
+    {
+     "id": "ra",
+     "name": "Research Associate",
+     "vacancies": 1,
+     "age": {
+      "max": 35,
+      "on": "2027-01-07"
+     },
+     "edu": {
+      "text": "Degree in a related subject with 3 years of experience, or a postgraduate degree in a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any",
+        "needs": [
+         "Your subject is related to this project. The notice does not name the subjects, so please ask."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "Your subject is related to this project. The notice does not name the subjects, so please ask.",
+         "You have 3 years of experience after your degree."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "Public Health, Epidemiology, Statistics, Health Economics, Health Management or Social Sciences is preferred."
+     ],
+     "src": {
+      "age": {
+       "p": 2,
+       "t": "35 years"
+      },
+      "edu": {
+       "p": 1,
+       "t": "Three-year graduate degree in a relevant subject/field with three years of relevant post-qualification experience OR postgraduate degree in a relevant subject/field from a recognized university."
+      }
+     }
+    }
+   ],
+   "vacancies": 4
+  },
+  {
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "checkedOn": "2026-12-30",
+   "id": "bmrcl-legal-0008-2026",
+   "title": "Legal Advisor, General Manager and Deputy General Manager (Law)",
+   "org": "Bangalore Metro Rail Corporation (BMRCL)",
+   "level": "PSU",
+   "state": "KA",
+   "kind": "Contract (3 years, can be extended)",
+   "posted": "2026-12-04",
+   "closes": "2027-01-05",
+   "closesNote": "Fill the online form by this date. The signed print with papers must also reach BMRCL by speed post or courier by 08.01.2027.",
+   "apply": "https://www.bmrc.co.in",
+   "notice": "https://www.bmrc.co.in:8282/Kannada/uploads/career/kannada//fileuploads/BMRCL_HR_0008_PRJ_2026.pdf",
+   "age": {
+    "max": 65,
+    "on": "2026-12-04"
+   },
+   "relax": {
+    "none": true
+   },
+   "language": {
+    "name": "Kannada",
+    "states": [
+     "KA"
+    ],
+    "text": "You know Kannada."
+   },
+   "checks": [
+    "You do not already work in BMRCL.",
+    "If you work in a metro or in the railways, you need a no-objection letter."
+   ],
+   "notes": [
+    "No age relaxation is mentioned for any category.",
+    "The contract is 1 year at a time for people above 60."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date:  04/12/2026"
+    },
+    "dates": {
+     "p": 7,
+     "t": "Last date for receipt of on-line applications is 05/01/2027 and for receipt of signed print copy along with supporting documents is 08/01/2027."
+    },
+    "age": {
+     "p": 2,
+     "t": "65 Years"
+    },
+    "edu": {
+     "p": 3,
+     "t": "Bachelor's Degree in Law (L.L.B.) from a recognized University/Institution."
+    },
+    "extra": {
+     "p": 5,
+     "t": "Knowledge of Kannada is essential."
+    }
+   },
+   "posts": [
+    {
+     "id": "advisor",
+     "name": "Legal Advisor / Consultant (Law)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Law degree (LLB)",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "law"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "llm"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You are a retired District Judge. Or you have 20 years of legal work after your degree, with 15 of them in a PSU or in a private company with yearly turnover above ₹100 crore."
+     ],
+     "src": {
+      "extra": {
+       "p": 3,
+       "t": "Legal officers with minimum 20 years of post-qualification experience in handling Legal matters"
+      }
+     }
+    },
+    {
+     "id": "gm",
+     "name": "General Manager (Law), ₹2,06,250 a month",
+     "vacancies": 1,
+     "age": {
+      "max": 55,
+      "on": "2026-12-04"
+     },
+     "edu": {
+      "text": "Law degree (LLB)",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "law"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "llm"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You are a retired District Judge. Or you are a legal officer of Deputy General Manager rank with 15 years of legal work after your degree, with 10 of them in a PSU or in a private company with yearly turnover above ₹100 crore."
+     ],
+     "src": {
+      "age": {
+       "p": 2,
+       "t": "55 Years"
+      },
+      "extra": {
+       "p": 3,
+       "t": "Legal officers at the rank of DGM with minimum 15 years of post-qualification experience"
+      }
+     }
+    },
+    {
+     "id": "dgm",
+     "name": "Deputy General Manager (Law), ₹1,64,000 a month",
+     "vacancies": 1,
+     "age": {
+      "min": 40,
+      "max": 50,
+      "on": "2026-12-04"
+     },
+     "edu": {
+      "text": "Law degree (LLB)",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "law"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "llm"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You are a retired Judicial Magistrate (JMFC). Or you have 10 years of legal work after your degree in a government department, a PSU or a company with turnover of at least ₹100 crore."
+     ],
+     "src": {
+      "age": {
+       "p": 2,
+       "t": "40 to 50 Years"
+      },
+      "extra": {
+       "p": 4,
+       "t": "Legal Officers / AGM/Manager with the minimum 10 years of post-qualification experience"
+      }
+     }
+    }
+   ],
+   "vacancies": 3
+  },
+  {
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "checkedOn": "2026-12-30",
+   "id": "iima-retail-research-associate-2027",
+   "title": "Research Associate, retail and consumer project",
+   "org": "IIM Ahmedabad",
+   "level": "Central",
+   "state": "GJ",
+   "kind": "Contract (6 months)",
+   "closes": "2027-01-05",
+   "closesNote": "Email your CV, a statement of up to 300 words and one writing or work sample to rajats@iima.ac.in.",
+   "apply": "https://www.iima.ac.in",
+   "notice": "https://iima.ac.in/sites/default/files/2026-12/Research%20Associate.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You speak and write English and Hindi well."
+   ],
+   "checks": [
+    "You are ready for field visits of about 5 to 10 days in towns and villages.",
+    "You can use Excel and presentation tools."
+   ],
+   "notes": [
+    "The work is from January to July 2027 in Ahmedabad, with travel to districts in two states.",
+    "The notice gives no pay figure. Pay depends on your degree and experience."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "Application deadline: January 5, 2027"
+    },
+    "age": {
+     "p": 2,
+     "t": "Qualifications and skills",
+     "en": "No age limit is printed in the notice."
+    },
+    "edu": {
+     "p": 2,
+     "t": "A master’s degree in management, marketing, economics, psychology, sociology, statistics, public policy, development studies or a related discipline is preferred. Candidates with a four-year bachelor’s degree and strong relevant research or analytical experience may also apply."
+    },
+    "extra": {
+     "p": 2,
+     "t": "Strong written and verbal communication in English and Hindi"
+    }
+   },
+   "posts": [
+    {
+     "id": "ra",
+     "name": "Research Associate",
+     "vacancies": 2,
+     "edu": {
+      "text": "Master's degree in Management, Marketing, Economics, Psychology, Sociology, Statistics, Public Policy, Development Studies or a close subject; or a 4-year bachelor's degree with strong research experience",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-hr",
+         "mba-fin",
+         "mba-mktg",
+         "mba-other",
+         "econ",
+         "ma-sociology",
+         "stats"
+        ],
+        "maybe": [
+         "ma-other",
+         "msw",
+         "mcom",
+         "maths",
+         "msc-other",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "Your bachelor's degree is a 4-year course, and you have strong research or analysis experience."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 2
+  },
+  {
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "checkedOn": "2026-12-30",
+   "id": "sndt-history-assistant-professor-2027",
+   "title": "Assistant Professor, M.A. History (temporary, walk-in)",
+   "org": "S.N.D.T. Women's University, Mumbai",
+   "level": "University",
+   "state": "MH",
+   "kind": "Temporary (January to May 2027)",
+   "posted": "2026-12-23",
+   "closes": "2027-01-05",
+   "closesTime": "12 noon",
+   "closesNote": "This is a walk-in interview at the Department of History, 7th Floor, Patkar Hall Building, 1 N.T. Road, New Marine Lines, Mumbai.",
+   "apply": "https://sndt.ac.in/",
+   "notice": "https://www.sndt.ac.in/pdf/vacancies/2026/advertisement-for-the-assistant-professor-temporary-two-posts-for-ay-26-27-at-department-of-history-churchgate-sndtwu.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "language": {
+    "name": "Marathi",
+    "states": [
+     "MH"
+    ],
+    "text": "You can teach in Marathi and in English."
+   },
+   "checks": [
+    "At least 55% marks in M.A. History."
+   ],
+   "notes": [
+    "The pay is a fixed salary or by the hour. The notice gives no figure."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 23.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "on 05.01.2027 at 12 noon."
+    },
+    "age": {
+     "p": 1,
+     "t": "Qualifications",
+     "en": "No age limit is printed in the notice."
+    },
+    "edu": {
+     "p": 1,
+     "t": "M.A in History (with minimum 55%) from a recognized University. NET or SET or Ph. D. is required."
+    },
+    "extra": {
+     "p": 1,
+     "t": "Candidates should be able to teach in English and Marathi languages."
+    }
+   },
+   "posts": [
+    {
+     "id": "ap",
+     "name": "Assistant Professor, History",
+     "vacancies": 2,
+     "edu": {
+      "text": "M.A. in History with NET, SET or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have passed NET or SET, or have a Ph.D."
+     ]
+    }
+   ],
+   "vacancies": 2
+  },
+  {
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "checkedOn": "2026-12-30",
+   "id": "andhra-university-health-centre-2027",
+   "title": "Medical Officer, Radiographer and Stretcher Boy (walk-in)",
+   "org": "Andhra University, Visakhapatnam",
+   "level": "University",
+   "state": "AP",
+   "kind": "Contract (11 months, can be extended)",
+   "posted": "2026-12-22",
+   "closes": "2027-01-06",
+   "closesTime": "10:30 am",
+   "closesNote": "This is a walk-in interview at the Health Centre, Andhra University. It starts at this time.",
+   "apply": "https://andhrauniversity.edu.in/",
+   "notice": "https://www.andhrauniversity.edu.in/file-desk/updates/26-12-2026/6b2f8cd08a56c.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "Bring the filled form, original papers, copies, your Aadhaar card and two photos.",
+    "Work is in shifts, with night duty."
+   ],
+   "notes": [
+    "People who have worked in a hospital or health centre get preference."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 22 -12-2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Date: 06-01-2027, Wednesday Time: 10-30 A.M. onwards"
+    },
+    "age": {
+     "p": 1,
+     "t": "Eligibility Criteria:",
+     "en": "No age limit is printed in the notice."
+    },
+    "edu": {
+     "p": 1,
+     "t": "MBBS with valid registration with Medical Council"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Registration with relevant statutory bodies is mandatory for Medical Officer and Radiographer posts."
+    }
+   },
+   "posts": [
+    {
+     "id": "mo",
+     "name": "Medical Officer (₹40,000 a month)",
+     "vacancies": 2,
+     "edu": {
+      "text": "MBBS",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "mbbs"
+        ],
+        "needs": [
+         "Your degree is MBBS, and you are registered with the Medical Council."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "radiographer",
+     "name": "Radiographer (₹20,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Certificate course in Radiographic Assistant",
+      "anyOf": [
+       {
+        "need": "10",
+        "needs": [
+         "You have passed a certificate course in Radiographic Assistant, and you are registered with the council for this work."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Certification Course in Radiographic Assistant"
+      }
+     }
+    },
+    {
+     "id": "stretcher",
+     "name": "Stretcher Boy (₹12,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "10th pass with a Basic Life Support (BLS) course",
+      "anyOf": [
+       {
+        "need": "10"
+       }
+      ]
+     },
+     "needs": [
+      "You have done a Basic Life Support (BLS) course."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "10th Class with BLS"
+      }
+     }
+    }
+   ],
+   "vacancies": 4
+  },
+  {
+   "opens": null,
+   "opensNote": "The form is already open. A later notice moved the last date from 20.12.2026.",
+   "checkedOn": "2026-12-30",
+   "id": "visva-bharati-04-2026",
+   "title": "Deputy Finance Officer, Senior System Analyst and Junior Engineer (Civil)",
+   "org": "Visva-Bharati, Santiniketan",
+   "level": "University",
+   "state": "WB",
+   "kind": "Regular job",
+   "posted": "2026-11-13",
+   "closes": "2027-01-04",
+   "closesTime": "11:59 pm",
+   "closesNote": "Fill the online form on the Samarth portal.",
+   "apply": "https://visvabharatint.samarth.edu.in",
+   "notice": "https://www.visvabharati.ac.in/files/716141126_SSA_AVDVT.pdf",
+   "extraNotice": "https://www.visvabharati.ac.in/home/wp-content/uploads/2026/12/Notification-3-3.pdf",
+   "age": {
+    "max": 50,
+    "on": "2027-01-04",
+    "altOn": [
+     "2026-12-20"
+    ],
+    "doubt": "The notice does not say if age is counted on the first last date or the new one."
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "If you work for the government, a PSU or a university, you need a no-objection certificate."
+   ],
+   "notes": [
+    "The fee is ₹1,600 for the two officer posts and ₹1,200 for Junior Engineer (₹300 for SC). Women pay no fee.",
+    "People already working in a university can get extra years of age as per rules. The notice gives no figure.",
+    "There is a written test. The two officer posts also have an interview."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "ADVERTISEMENT NO: 04/2026 dated 13.11.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "has been extended up to 04.01.2027, 11:59 P.M.",
+     "u": "https://www.visvabharati.ac.in/home/wp-content/uploads/2026/12/Notification-3-3.pdf"
+    },
+    "age": {
+     "p": 1,
+     "t": "50 Years"
+    },
+    "relax": {
+     "p": 3,
+     "t": "SC/ OBC(NCL) candidates who opt to apply for unreserved vacancies will not be eligible for age relaxation"
+    },
+    "edu": {
+     "p": 2,
+     "t": "B.E./B.Tech. (Computer Science & Engineering) with at least 55% of marks"
+    },
+    "seats": {
+     "p": 1,
+     "t": "1 – OBC"
+    }
+   },
+   "posts": [
+    {
+     "id": "dfo",
+     "name": "Deputy Finance Officer (Level 12, ₹78,800 a month to start)",
+     "vacancies": 1,
+     "seats": {
+      "OBC": 1
+     },
+     "relax": {
+      "unclear": true
+     },
+     "edu": {
+      "text": "Any master's degree with at least 55% marks",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any"
+       }
+      ]
+     },
+     "needs": [
+      "You have 5 years of experience as Assistant Registrar or in an equal post at pay Level 10 or above."
+     ],
+     "checks": [
+      "At least 55% marks in your master's degree.",
+      "Experience in accounts, finance or audit, or a CA or CMA, is preferred."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Master's Degree with at least 55% of the marks or an equivalent grade"
+      },
+      "extra": {
+       "p": 1,
+       "t": "Five years of experience as Assistant Registrar or in equivalent post in the Pay level 10 and above."
+      }
+     }
+    },
+    {
+     "id": "ssa",
+     "name": "Senior System Analyst (Level 12, ₹78,800 a month to start)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "B.E./B.Tech in Computer Science with 9 years of experience; or M.Sc. Computer Science, MCA or M.Tech in Computer Science with 8 years",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mca"
+        ],
+        "maybe": [
+         "mtech"
+        ],
+        "needs": [
+         "You have 8 years of experience in programming and system management."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs"
+        ],
+        "needs": [
+         "You have 9 years of experience in programming and system management."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "At least 55% marks in the degree you apply with."
+     ],
+     "src": {
+      "extra": {
+       "p": 2,
+       "t": "9 years of experience of extensive programming and system management"
+      },
+      "seats": {
+       "p": 1,
+       "t": "1 – UR"
+      }
+     }
+    },
+    {
+     "id": "je-ur",
+     "name": "Junior Engineer (Civil), open seat (Level 6, ₹35,400 a month to start)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "relax": {
+      "none": true
+     },
+     "age": {
+      "max": 35,
+      "on": "2027-01-04",
+      "altOn": [
+       "2026-12-20"
+      ],
+      "doubt": "The notice does not say if age is counted on the first last date or the new one."
+     },
+     "edu": {
+      "text": "Civil engineering degree with 1 year of experience, or civil engineering diploma with 3 years",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil"
+        ],
+        "needs": [
+         "You have 1 year of experience in this field."
+        ]
+       },
+       {
+        "need": "diploma",
+        "fields": [
+         "civil"
+        ],
+        "needs": [
+         "You have 3 years of civil work in CPWD, a state PWD, a government body or university, or a private builder with yearly turnover of at least ₹200 crore."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "age": {
+       "p": 1,
+       "t": "35 Years"
+      },
+      "edu": {
+       "p": 2,
+       "t": "Bachelor’s Degree of Engineering / Technology in relevant field from a recognized Institute / University with one-year relevant experience."
+      },
+      "seats": {
+       "p": 1,
+       "t": "1 – UR"
+      }
+     }
+    },
+    {
+     "id": "je-sc",
+     "name": "Junior Engineer (Civil), SC seat (Level 6, ₹35,400 a month to start)",
+     "vacancies": 1,
+     "seats": {
+      "SC": 1
+     },
+     "relax": {
+      "unclear": true
+     },
+     "age": {
+      "max": 35,
+      "on": "2027-01-04",
+      "altOn": [
+       "2026-12-20"
+      ],
+      "doubt": "The notice does not say if age is counted on the first last date or the new one."
+     },
+     "edu": {
+      "text": "Civil engineering degree with 1 year of experience, or civil engineering diploma with 3 years",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil"
+        ],
+        "needs": [
+         "You have 1 year of experience in this field."
+        ]
+       },
+       {
+        "need": "diploma",
+        "fields": [
+         "civil"
+        ],
+        "needs": [
+         "You have 3 years of civil work in CPWD, a state PWD, a government body or university, or a private builder with yearly turnover of at least ₹200 crore."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "age": {
+       "p": 1,
+       "t": "35 Years"
+      },
+      "edu": {
+       "p": 2,
+       "t": "Bachelor’s Degree of Engineering / Technology in relevant field from a recognized Institute / University with one-year relevant experience."
+      },
+      "seats": {
+       "p": 1,
+       "t": "1– SC"
+      }
+     }
+    }
+   ],
+   "vacancies": 4
+  },
+  {
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "checkedOn": "2026-12-30",
+   "id": "spa-vijayawada-assistant-professor-2027",
+   "title": "Assistant Professor, Architecture and Planning",
+   "org": "School of Planning and Architecture, Vijayawada",
+   "level": "Central",
+   "state": "AP",
+   "kind": "Regular job",
+   "posted": "2026-12-05",
+   "closes": "2027-01-05",
+   "closesTime": "5:30 pm",
+   "closesNote": "The paper form with copies must reach the School by this time, by post, by courier or by hand.",
+   "apply": "https://www.spav.ac.in",
+   "notice": "https://spav.ac.in/2026/recruit/ADVT%20SPAV_03_2026%2005.12.2026.pdf",
+   "extraNotice": "https://spav.ac.in/2026/recruit/Web%20note%2018.12.2026.pdf",
+   "age": {
+    "unstated": "The notice speaks of an age limit on the last date but gives no figure. Please ask before you apply."
+   },
+   "relax": {
+    "unclear": true
+   },
+   "needs": [
+    "You have a Ph.D., or 1 year of professional experience after your master's degree."
+   ],
+   "checks": [
+    "At least 60% marks in your master's degree.",
+    "Your last degree is not from SPA Vijayawada, unless you left at least 3 years ago."
+   ],
+   "notes": [
+    "1 of the 4 seats is for a person with a disability.",
+    "The fee is ₹1,500 for General men. Women, OBC, SC, ST, EWS, ex-servicemen and people with disabilities pay nothing.",
+    "A note of 18 December 2026 says office work, your own practice and teaching all count as professional experience."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 05th December, 2026"
+    },
+    "dates": {
+     "p": 7,
+     "t": "so as to reach SPA Vijayawada on or before 05.01.2027 by 5:30 P.M (IST)"
+    },
+    "age": {
+     "p": 8,
+     "t": "The date for determining the eligibility of candidates in all respects, including educational qualifications, experience, age limit"
+    },
+    "relax": {
+     "p": 1,
+     "t": "Reservations for SC/ST/OBC-NCL/EWS/PwD/Ex-servicemen and age relaxation are applicable as per GoI orders."
+    },
+    "edu": {
+     "p": 2,
+     "t": "Bachelor degree in Architecture (B.Arch.) with active membership from Council of Architecture, India"
+    },
+    "extra": {
+     "p": 15,
+     "t": "In case of Master’s degree, 1 year Professional Experience."
+    },
+    "seats": {
+     "p": 14,
+     "t": "Vacancy Matrix / Details"
+    }
+   },
+   "posts": [
+    {
+     "id": "arch",
+     "name": "Assistant Professor, Architecture",
+     "vacancies": 3,
+     "seats": {
+      "UR": 1,
+      "EWS": 1,
+      "OBC": 1
+     },
+     "edu": {
+      "text": "B.Arch. with M.Arch., M.Des. or a master's degree in Planning",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "other"
+        ],
+        "maybe": [
+         "mtech"
+        ],
+        "degreeFields": [
+         "barch"
+        ],
+        "needs": [
+         "Your postgraduate degree is M.Arch., a master's in Design, or a master's in Planning.",
+         "You are an active member of the Council of Architecture."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "The open seat is a lien vacancy. The old employee may come back to it."
+     ]
+    },
+    {
+     "id": "plan",
+     "name": "Assistant Professor, Planning",
+     "vacancies": 1,
+     "seats": {
+      "OBC": 1
+     },
+     "edu": {
+      "text": "Master's degree in Planning, with B.Plan., B.Arch., a Civil or Planning engineering degree, or a master's in Economics, Statistics, Sociology or Geography",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "other"
+        ],
+        "maybe": [
+         "mtech"
+        ],
+        "degreeFields": [
+         "eng-civil",
+         "barch"
+        ],
+        "needs": [
+         "You have a master's degree in Planning."
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "other",
+         "econ",
+         "stats",
+         "ma-sociology",
+         "ma-other"
+        ],
+        "needs": [
+         "You have a master's degree in Planning, and also a master's in Economics, Statistics, Sociology or Geography."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 3,
+       "t": "B.Plan/B.E. (Civil/Planning) / B.Tech.(Civil/Planning)/B.Arch./ Master's in Economics/Statistics / Sociology / Geography or any equivalent degree of these specialisations."
+      }
+     }
+    }
+   ],
+   "vacancies": 4
+  },
+  {
+   "opens": "2026-12-22",
+   "checkedOn": "2026-12-30",
+   "id": "tanfinet-54-2026",
+   "title": "Deputy Manager (Marketing) and Chief Operating Officer",
+   "org": "Tamil Nadu FibreNet Corporation (TANFINET), Chennai",
+   "level": "PSU",
+   "state": "TN",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-17",
+   "closes": "2027-01-11",
+   "closesTime": "5:45 pm",
+   "closesNote": "Your paper form must reach the Chennai office by post or courier by this time. One page of the notice prints the year of this date as 2026 by mistake.",
+   "apply": "https://tanfinet.tn.gov.in/",
+   "notice": "https://tanfinet.tn.gov.in/frontend/imageuploads/20261218042053Notification.pdf",
+   "age": {
+    "min": 25,
+    "max": 40,
+    "on": "2026-12-01"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 2,
+    "PwBD": 10,
+    "pwbd": "unclear"
+   },
+   "checks": [
+    "The 2 extra years for OBC are for the BC, BC Muslim, MBC and Denotified Community lists.",
+    "If you work for the government or a PSU, bring a no-objection certificate to the interview."
+   ],
+   "notes": [
+    "There is no application fee."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated:17.12.2026"
+    },
+    "dates": {
+     "p": 5,
+     "t": "shall reach TANFINET Corporation on or before 5.45 P.M of 11.01.2027."
+    },
+    "age": {
+     "p": 3,
+     "t": "Age, Qualification & Experience stipulated above shall be as on 01.12.2026."
+    },
+    "relax": {
+     "p": 3,
+     "t": "shall be relaxed by five years in respect of candidates belonging to Scheduled Castes / Scheduled Caste (Arunthathiyars) or Scheduled Tribes and two years in respect of candidates belonging to Most Backward Classes/ Denotified Communities, Backward Classes"
+    },
+    "edu": {
+     "p": 1,
+     "t": "MBA (Marketing) from recognized University."
+    }
+   },
+   "posts": [
+    {
+     "id": "dm",
+     "name": "Deputy Manager, Marketing (₹40,000 to ₹60,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBA in Marketing",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-mktg"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have at least 3 years of experience in telecom, IT or infrastructure after your MBA."
+     ],
+     "src": {
+      "extra": {
+       "p": 1,
+       "t": "Minimum 3 years of post-qualification experience in Telecom / IT / Infrastructure domain."
+      }
+     }
+    },
+    {
+     "id": "coo",
+     "name": "Chief Operating Officer (up to ₹2,50,000 a month)",
+     "vacancies": 1,
+     "age": {
+      "min": 40,
+      "max": 60,
+      "on": "2026-12-01"
+     },
+     "edu": {
+      "text": "B.E./B.Tech or M.Sc. in Electronics and Communication, Computer Science, Electrical or an equal subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-ece",
+         "eng-cs",
+         "eng-elec",
+         "eng-eee"
+        ],
+        "maybe": [
+         "eng-instr"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mca",
+         "msc-other",
+         "mtech"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have at least 20 years of experience in setting up media or telecom networks.",
+      "You have led a large optical fibre network project, at state or national level, for at least 1 year."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "BE/BTech/M.Sc. in Electronics and Communications/Computer Science / Electrical / equivalent."
+      },
+      "extra": {
+       "p": 1,
+       "t": "Minimum One year of experience as Project Lead or Technical Lead for deployment of large-scale Optical Fiber Network"
+      }
+     }
+    }
+   ],
+   "vacancies": 2
+  },
+  {
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "checkedOn": "2026-12-30",
+   "id": "echs-delhi-cantt-ayurveda-2027",
+   "title": "Ayurveda Doctor",
+   "org": "Ex-Servicemen Contributory Health Scheme (ECHS)",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (1 year, can be extended)",
+   "closes": "2027-01-13",
+   "closesNote": "Your paper form with copies must reach the ECHS Cell, Station HQ, Delhi Cantt by this date.",
+   "apply": "https://www.echs.gov.in",
+   "notice": "https://www.echs.gov.in/assets/advertisement/Stn%20hq%20delhi%20cannt.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit. It says the contract can go on only up to a maximum age, so ask what that age is."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have at least 3 years of experience after your internship.",
+    "You are registered with the national commission or a state board for Indian medicine."
+   ],
+   "notes": [
+    "Ex-servicemen get preference.",
+    "The pay is ₹95,000 a month."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Any application received after 13 January 2027 will not be accepted."
+    },
+    "age": {
+     "p": 1,
+     "t": "one year renewable for additional period of one year/till attaining the maximum age"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Applicant should be in possession of BAMS Degree"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Minimum 03 years of experience after internship"
+    }
+   },
+   "posts": [
+    {
+     "id": "ayurveda",
+     "name": "Ayurveda Doctor",
+     "vacancies": 3,
+     "edu": {
+      "text": "BAMS",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "mbbs"
+        ],
+        "needs": [
+         "Only BAMS counts here, not MBBS, BDS or other AYUSH degrees."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 3
+  },
+  {
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "checkedOn": "2026-12-30",
+   "id": "echs-shimla-2027",
+   "title": "Medical Officer, Clerk and Driver",
+   "org": "Ex-Servicemen Contributory Health Scheme (ECHS)",
+   "level": "Central",
+   "state": "HP",
+   "kind": "Contract (1 year, can be extended)",
+   "closes": "2027-01-15",
+   "closesNote": "Your paper form, in two copies, must reach the ECHS Cell, Station HQ, Shimla by this date.",
+   "apply": "https://www.echs.gov.in",
+   "notice": "https://www.echs.gov.in/assets/advertisement/Screenshot_3-12-2026_113941_.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit. It says the contract can go on only up to a maximum age, so ask what that age is."
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "The contract is for 1 year for ex-servicemen and 11 months for civilians.",
+    "Ex-servicemen get preference.",
+    "The interview is on 3 February 2027 at 10:00 am in Shimla."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "Any application received after 15 Jan 2027 will not be accepted."
+    },
+    "age": {
+     "p": 2,
+     "t": "till attaining the maximum age"
+    },
+    "edu": {
+     "p": 2,
+     "t": "Graduate/Class-1 Clerical trade (Armed Forces)."
+    }
+   },
+   "posts": [
+    {
+     "id": "mo",
+     "name": "Medical Officer (₹95,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBBS",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "mbbs"
+        ],
+        "needs": [
+         "Your degree is MBBS, not BDS or AYUSH."
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have at least 3 years of experience after your internship."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "MBBS"
+      },
+      "extra": {
+       "p": 2,
+       "t": "Min 03 years after internship"
+      }
+     }
+    },
+    {
+     "id": "clerk",
+     "name": "Clerk (₹29,200 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Any degree, or the armed forces Class 1 clerical trade",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       },
+       {
+        "need": "none",
+        "needs": [
+         "You served in the armed forces and did the Class 1 clerical trade."
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have at least 5 years of work experience in this job."
+     ],
+     "src": {
+      "extra": {
+       "p": 2,
+       "t": "Min work experience 05 years."
+      }
+     }
+    },
+    {
+     "id": "driver",
+     "name": "Driver (₹25,600 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "8th pass",
+      "anyOf": [
+       {
+        "need": "8"
+       }
+      ]
+     },
+     "needs": [
+      "You have a civil driving licence and at least 5 years of experience as a driver."
+     ],
+     "checks": [
+      "The notice also names the armed forces Class 1 MT Driver trade. Ask if civilians need it."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Education - 8 Class Class-1 MT driver (Armed Forces) possess of civil driving License."
+      },
+      "extra": {
+       "p": 2,
+       "t": "Min work experience 05 years."
+      }
+     }
+    }
+   ],
+   "vacancies": 3
+  },
+  {
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "checkedOn": "2026-12-30",
+   "id": "aiims-nagpur-smriti-2027",
+   "title": "Project Nurse and Project Technical Support, anaesthesia study",
+   "org": "AIIMS Nagpur",
+   "level": "Central",
+   "state": "MH",
+   "kind": "Contract (9 months, can be extended)",
+   "posted": "2026-12-29",
+   "closes": "2027-01-06",
+   "closesTime": "5:00 pm",
+   "closesNote": "Fill the Google Form given in the notice for your post, and upload your papers. Email and post are not accepted.",
+   "apply": "https://aiimsnagpur.edu.in",
+   "notice": "https://aiimsnagpur.edu.in/upload/recruitment/Advt_Project_Nurse_II_and_PTS_II_SMRITI_Anaesthesiology_29122026.pdf",
+   "age": {
+    "max": 30,
+    "on": "2027-01-06"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "notes": [
+    "The notice does not say on which date age is counted. We used the last date.",
+    "The pay is ₹24,000 a month with house rent.",
+    "The interview is on 11 January 2027 at 8:00 am. There may be a written test."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 29/12/2026"
+    },
+    "dates": {
+     "p": 3,
+     "t": "06/01/2027 before 17:00 hrs"
+    },
+    "age": {
+     "p": 1,
+     "t": "30 years"
+    },
+    "relax": {
+     "p": 3,
+     "t": "Age relaxation, where applicable, will be as per prevailing ICMR and institute rules."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Three-year General Nursing and Midwifery course from a recognized institution"
+    }
+   },
+   "posts": [
+    {
+     "id": "nurse",
+     "name": "Project Nurse-II",
+     "vacancies": 1,
+     "edu": {
+      "text": "3-year GNM nursing course",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "nursing"
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "Registration with a State Nursing Council is preferred."
+     ]
+    },
+    {
+     "id": "pts2",
+     "name": "Project Technical Support-II",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree in Medical Lab Technology, Biochemistry, Biotechnology, Life Sciences or Biomedical Sciences with 3 years of experience, or a postgraduate degree in these; or a 4-year engineering, IT or computer degree",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio",
+         "bsc-biotech"
+        ],
+        "needs": [
+         "You have 3 years of experience after your degree."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ],
+        "needs": [
+         "Your engineering or IT degree is a 4-year course, and it fits lab data systems or sample tracking."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Three-year graduate degree in a relevant subject or field with three years of relevant post-qualification experience, OR a postgraduate degree in a relevant subject or field."
+      },
+      "age": {
+       "p": 2,
+       "t": "30 years"
+      }
+     }
+    }
+   ],
+   "vacancies": 2
+  },
+  {
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "checkedOn": "2026-12-30",
+   "id": "aiims-rishikesh-bladder-trial-2027",
+   "title": "Project Research Scientist and Project Technical Support, bladder cancer trial",
+   "org": "AIIMS Rishikesh",
+   "level": "Central",
+   "state": "UK",
+   "kind": "Contract (11 months, can be extended)",
+   "closes": "2027-01-07",
+   "closesTime": "5:00 pm",
+   "closesNote": "Email the filled form and papers as one PDF to deelip.uro@aiimsrishikesh.edu.in.",
+   "apply": "https://aiimsrishikesh.edu.in",
+   "notice": "https://aiimsrishikesh.edu.in/images/upload_documents/manpower%20for%20project%20pdf%20File.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-07"
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "No age relaxation is mentioned for any category.",
+    "The notice does not say on which date age is counted. We used the last date.",
+    "The interview is on 13 January 2027 at 10:00 am."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Last date of receiving applications – 07.01 2027 Time: - 05 :00 PM"
+    },
+    "age": {
+     "p": 1,
+     "t": "35 Years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Post Graduate (PG) in Life Sciences/ Biotechnology, including integrated PG degrees"
+    }
+   },
+   "posts": [
+    {
+     "id": "prs1",
+     "name": "Project Research Scientist-I, Non-Medical (₹56,000 a month plus house rent)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Postgraduate degree in Life Sciences or Biotechnology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine",
+         "other"
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "1 year of work in the health sector is preferred."
+     ]
+    },
+    {
+     "id": "pts3",
+     "name": "Project Technical Support-III, research nursing or trial coordinator (₹28,000 a month plus house rent)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Life sciences degree with 3 years of experience, or a postgraduate degree in a life sciences subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio",
+         "bsc-biotech"
+        ],
+        "maybe": [
+         "nursing"
+        ],
+        "needs": [
+         "You have 3 years of experience after your degree."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Three-year graduate degree in Life Sciences subject +three years post qualification experience or PG in Life Sciences subject."
+      },
+      "age": {
+       "p": 2,
+       "t": "35 Years"
+      }
+     }
+    },
+    {
+     "id": "pts2",
+     "name": "Project Technical Support-II (₹20,000 a month plus house rent)",
+     "vacancies": 1,
+     "age": {
+      "max": 30,
+      "on": "2027-01-07"
+     },
+     "edu": {
+      "text": "12th with Science and a lab technology diploma (MLT) with 5 years of experience, or a degree in a related subject with 2 years",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "mlt"
+        ],
+        "needs": [
+         "You passed 12th with Science.",
+         "You have 5 years of experience in this field after your diploma."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "Your subject is related to this project. The notice does not name the subjects, so please ask.",
+         "You have 2 years of experience after your degree."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "12th in science + Diploma (MLT/ DMLT or Equivalent) + 5 years’ experience in relevant subject/ field OR 3-years Graduate degree in relevant subject/field + 2 years’ experience"
+      },
+      "age": {
+       "p": 2,
+       "t": "30 Years"
+      }
+     }
+    }
+   ],
+   "vacancies": 3
+  },
+  {
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "checkedOn": "2026-12-30",
+   "id": "aiims-rishikesh-urinary-dna-2027",
+   "title": "Project Research Scientist and Project Technical Support, urinary DNA study",
+   "org": "AIIMS Rishikesh",
+   "level": "Central",
+   "state": "UK",
+   "kind": "Contract (1 year, can be extended)",
+   "closes": "2027-01-07",
+   "closesTime": "5:00 pm",
+   "closesNote": "Email the filled form and papers as one PDF to vikas.uro@aiimsrishikesh.edu.in.",
+   "apply": "https://aiimsrishikesh.edu.in",
+   "notice": "https://aiimsrishikesh.edu.in/images/upload_documents/manpower%20for%20project%20word%20File%20Dr.%20Vikas.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-07"
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "No age relaxation is mentioned for any category.",
+    "The notice does not say on which date age is counted. We used the last date.",
+    "The interview is on 13 January 2027 at 12 noon."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Last date of receiving applications – 07.01 2027 Time: - 05 :00 PM"
+    },
+    "age": {
+     "p": 1,
+     "t": "35 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Post Graduate degree, including integrated PG degree, in Life Sciences / Biotechnology / Molecular Biology / Genetics / Bioinformatics; OR four-year Graduate degree in Engineering / IT / CS (relevant discipline)"
+    }
+   },
+   "posts": [
+    {
+     "id": "prs1",
+     "name": "Project Research Scientist-I, Non-Medical (₹61,600 a month with house rent)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Postgraduate degree in Life Sciences, Biotechnology, Molecular Biology, Genetics or Bioinformatics; or a 4-year engineering, IT or computer science degree in a related branch",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ],
+        "needs": [
+         "Your engineering or IT degree is a 4-year course in a branch that fits this project. Please ask."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "Lab experience with DNA extraction and gene sequencing is preferred."
+     ]
+    },
+    {
+     "id": "pts2",
+     "name": "Project Technical Support-II (₹22,000 a month with house rent)",
+     "vacancies": 1,
+     "age": {
+      "max": 30,
+      "on": "2027-01-07"
+     },
+     "edu": {
+      "text": "12th with Science and a diploma in lab technology (MLT), engineering or an equal course with 5 years of experience, or a degree in a related subject with 2 years",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "mlt"
+        ],
+        "maybe": [
+         "civil",
+         "mech",
+         "elec",
+         "eee",
+         "ece",
+         "instr",
+         "chem",
+         "cs",
+         "auto",
+         "other"
+        ],
+        "needs": [
+         "You passed 12th with Science.",
+         "You have 5 years of experience in this field after your diploma."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "Your subject is related to this project. The notice does not name the subjects, so please ask.",
+         "You have 2 years of experience after your degree."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "12th in Science + Diploma (MLT / DMLT / Engineering or equivalent) + five years' experience in relevant subject/field; OR three-year Graduate degree in relevant subject/field + two years' experience"
+      },
+      "age": {
+       "p": 2,
+       "t": "30 years"
+      }
+     }
+    }
+   ],
+   "vacancies": 2
   }
  ]
 }
