@@ -2,7 +2,7 @@
 export const SITE_NAME = "Sarkari Line";
 export const MADE_BY = "Tanmoy Roy";
 // Full https:// address of the portfolio. While this is empty the name shows as plain text.
-export const PORTFOLIO_URL = "";
+export const PORTFOLIO_URL = "https://tanmayroy.vercel.app";
 // Full https:// address of this website once it is online, without a slash at the end. Used for search engines and link previews.
 export const SITE_URL = "https://sarkari-line.vercel.app";
 // Show a warning when the lists have not been checked for this many days.

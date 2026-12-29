@@ -53,11 +53,7 @@ If a check fails, nothing changes and the live site stays as it was. The program
 
 ## Hosting
 
-The site is on Vercel's free Hobby plan (project `sarkari-line`). To publish by hand, run this in the project folder:
-
-```bash
-vercel deploy --prod --yes --project sarkari-line
-```
+The site is on Vercel's free Hobby plan (project `sarkari-line`), connected to this repository. Every push to `main` goes live by itself, including the daily update.
 
 Vercel runs the data check and the build itself (`vercel.json`), so a job file with mistakes in it never goes live. The same file sets the security headers. If the address changes, change `SITE_URL` in `src/site.js`. Vercel's terms allow the Hobby plan only for personal or non-commercial use, so move to a paid plan or another host before adding ads.
 
