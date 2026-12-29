@@ -1,0 +1,46 @@
+<div class="band"><div class="in"><h1>Which jobs can I apply for?</h1><p>Answer once. Each result shows the line of the official notice behind it.</p></div></div>
+<div class="in checkpage">
+<section class="panel" aria-labelledby="form-title">
+    <form id="form" novalidate>
+      <h2 id="form-title">About you</h2>
+      <p class="private">Your answers stay on this device. No login, name or phone number.</p>
+
+      <fieldset id="f-dob">
+        <legend>Date of birth</legend>
+        <div class="dob">
+          <label><span>Day</span><select name="day"></select></label>
+          <label><span>Month</span><select name="month"></select></label>
+          <label><span>Year</span><select name="year"></select></label>
+        </div>
+        <p class="err" id="e-dob" hidden></p>
+      </fieldset>
+
+      <fieldset id="f-gender"><legend>Gender</legend><div class="chips" data-radios="gender"></div><p class="err" id="e-gender" hidden></p></fieldset>
+      <fieldset id="f-category"><legend>Category</legend><div class="chips" data-radios="category"></div><p class="err" id="e-category" hidden></p></fieldset>
+
+      <div class="field"><label for="state">Home state (domicile)</label><select id="state" name="state"></select><p class="err" id="e-state" hidden></p></div>
+
+      <div class="field"><label for="level">Highest education you have completed</label><select id="level" name="level"></select><p class="err" id="e-level" hidden></p></div>
+      <div class="field" data-for="pg" hidden><label for="pg">Postgraduate subject</label><select id="pg" name="pg"></select><p class="err" id="e-pg" hidden></p></div>
+      <div class="field" data-for="degree pg" hidden><label for="degree">Bachelor's degree</label><select id="degree" name="degree"></select><p class="err" id="e-degree" hidden></p></div>
+      <div class="field" data-for="12 iti diploma degree pg" hidden><label for="stream">12th stream</label><select id="stream" name="stream"></select><p class="err" id="e-stream" hidden></p></div>
+      <label class="tick" data-for="degree pg" hidden><input type="checkbox" name="hasDiploma"> I also have a diploma</label>
+      <div class="field" data-for="diploma" data-also="hasDiploma" hidden><label for="diploma">Diploma in</label><select id="diploma" name="diploma"></select><p class="err" id="e-diploma" hidden></p></div>
+      <label class="tick" data-for="12 diploma degree pg" hidden><input type="checkbox" name="hasIti"> I also have an ITI</label>
+      <div class="field" data-for="iti" data-also="hasIti" hidden><label for="iti">ITI trade</label><select id="iti" name="iti"></select><p class="err" id="e-iti" hidden></p></div>
+
+      <fieldset>
+        <legend>Tick if true</legend>
+        <label class="tick"><input type="checkbox" name="pwbd"> I have a disability certificate (40% or more)</label>
+        <label class="tick"><input type="checkbox" name="esm"> I am an ex-serviceman</label>
+      </fieldset>
+
+      <button class="go" type="submit">Show my jobs</button>
+      <button class="clear" type="button" id="clear" hidden>Clear my answers from this device</button>
+    </form>
+    <div id="summary" hidden><p id="summary-text"></p><button type="button" id="edit">Change answers</button></div>
+  </section>
+
+  <section id="results" aria-live="polite" tabindex="-1"><p class="muted">Your matching jobs will show here.</p></section>
+  <noscript><p>This page needs JavaScript to check your answers on your own device.</p></noscript>
+</div>

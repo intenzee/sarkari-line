@@ -1,0 +1,50 @@
+# Reads the official websites every morning and saves the new notices, but only if every check passes.
+# Vercel publishes the site when the new file reaches main. Eligibility rules are never changed here.
+name: Daily update
+
+on:
+  schedule:
+    - cron: "17 1 * * *" # 6:47 am in India
+  workflow_dispatch:
+    inputs:
+      save:
+        description: Save and publish the result
+        type: boolean
+        default: false
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Read the official websites
+        run: |
+          cp data/notices.json "$RUNNER_TEMP/old.json"
+          npm run collect
+      - name: Stop if too many websites did not answer
+        run: node scripts/compare.mjs "$RUNNER_TEMP/old.json"
+      - name: Check the job rules
+        run: npm run check
+      - name: Build and test
+        run: npm test
+      - name: Save the new notices
+        if: github.event_name == 'schedule' || inputs.save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/notices.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update notices for $(TZ=Asia/Kolkata date +'%-d %B %Y')"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

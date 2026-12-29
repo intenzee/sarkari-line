@@ -1,0 +1,13 @@
+{
+  "name": "sarkari-line",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.js",
+    "check": "node scripts/check-data.mjs",
+    "collect": "node --use-system-ca scripts/collect.mjs"
+  }
+}

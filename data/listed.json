@@ -1,0 +1,50 @@
+{
+ "checkedOn": "2026-12-29",
+ "listed": [
+  {
+   "id": "iitd-asst-professor",
+   "title": "Assistant Professor (rolling advertisement)",
+   "org": "IIT Delhi",
+   "level": "Central",
+   "closes": "2026-12-31",
+   "notice": "https://home.iitd.ac.in/jobs-iitd/uploads/Rollling%20Advt.%20IITD%202026-%20AP-2_w.e.f.%2016.11.2026.pdf",
+   "q": [
+    "pg"
+   ]
+  },
+  {
+   "id": "hppa-panels",
+   "title": "Expert panels (empanelment)",
+   "org": "Haryana Parivar Pehchan Authority",
+   "level": "State",
+   "state": "HR",
+   "closes": "2027-01-07",
+   "notice": "https://hppa.haryana.gov.in/Docs/Detail_Document.pdf"
+  },
+  {
+   "id": "jkssb-advt-4",
+   "title": "Posts in several departments (Advertisement 04 of 2026)",
+   "org": "J&K Services Selection Board",
+   "level": "State",
+   "state": "JK",
+   "opens": "2026-12-16",
+   "closes": "2027-01-14",
+   "notice": "https://jkssb.nic.in/Pdf/Instructions_Notice_04OF2026_15122026.pdf",
+   "vacancies": 130,
+   "apply": "https://jkssb.nic.in/"
+  },
+  {
+   "id": "rrb-level-1-2026",
+   "title": "Group D (Level 1): Track Maintainer, Pointsman, Assistant and more",
+   "org": "Railway Recruitment Boards",
+   "level": "Central",
+   "opens": "2027-01-05",
+   "closes": "2027-02-03",
+   "closesTime": "11:59 pm",
+   "notice": "https://rrb.indianrailways.gov.in/",
+   "vacancies": 35600,
+   "apply": "https://www.rrbapply.gov.in/",
+   "note": "Dates and vacancies come from the short notice CEN 10/2026, which calls them tentative. The full notice with the age and education rules is not out yet."
+  }
+ ]
+}

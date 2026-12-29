@@ -1,0 +1,26 @@
+<div class="band"><div class="in"><h1>Tools</h1><p>These run on your own device. Your photos and answers are not uploaded.</p>
+<ul class="jump"><li><a href="#age">Age calculator</a></li><li><a href="#photo">Photo and signature resizer</a></li><li><a href="#typing">Typing test</a></li><li><a href="#score">Score calculator</a></li><li><a href="#marks">Marks and CGPA</a></li><li><a href="#papers">Document checklist</a></li></ul></div></div>
+<div class="in tools">
+<section id="age"><h2>Age calculator</h2><p>Notices count your age on one fixed date. Put that date here.</p>
+<form><div class="row"><div><label for="a-dob">Date of birth</label><input type="date" id="a-dob" name="dob" min="1930-01-01"></div><div><label for="a-on">Age on this date</label><input type="date" id="a-on" name="on"></div></div><output role="status"></output></form></section>
+
+<section id="photo"><h2>Photo and signature resizer</h2><p>Copy the size from your form. Different exams ask for different sizes.</p>
+<form><div><label for="p-file">Photo or signature</label><input type="file" id="p-file" name="file" accept="image/*"></div>
+<div class="row"><div><label for="p-w">Width (pixels)</label><input type="number" id="p-w" name="w" min="20" max="4000" value="200" inputmode="numeric"></div><div><label for="p-h">Height (pixels)</label><input type="number" id="p-h" name="h" min="20" max="4000" value="230" inputmode="numeric"></div><div><label for="p-kb">Largest size (KB)</label><input type="number" id="p-kb" name="kb" min="3" max="5000" value="50" inputmode="numeric"></div></div>
+<fieldset><legend>If the shape is different</legend><div class="chips"><label><input type="radio" name="fit" value="crop" checked><span>Cut the edges</span></label><label><input type="radio" name="fit" value="pad"><span>Add white space</span></label></div></fieldset>
+<button class="go" type="submit">Resize</button><output role="status"></output><div id="p-out"></div></form></section>
+
+<section id="typing"><h2>Typing test</h2><p>Speed is counted as 5 key strokes to a word. Each exam has its own rules for mistakes, so treat this as practice.</p>
+<form><div class="row"><div><label for="t-lang">Language</label><select id="t-lang" name="lang"><option value="en">English</option><option value="hi">Hindi (Unicode)</option></select></div><div><label for="t-min">Time</label><select id="t-min" name="min"><option value="1">1 minute</option><option value="5">5 minutes</option><option value="10">10 minutes</option></select></div></div>
+<div id="t-text" class="passage"></div><label for="t-in">Type here. The clock starts with your first letter.</label><textarea id="t-in" rows="5" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+<p class="clock"><strong id="t-left">1:00</strong> <button type="reset" class="second">Start again</button></p><output role="status"></output></form></section>
+
+<section id="score"><h2>Score calculator</h2><p>Count your right and wrong answers from the official answer key.</p>
+<form><div class="row"><div><label for="s-r">Right answers</label><input type="number" id="s-r" name="right" min="0" inputmode="numeric"></div><div><label for="s-w">Wrong answers</label><input type="number" id="s-w" name="wrong" min="0" inputmode="numeric"></div><div><label for="s-m">Marks for each right answer</label><input type="number" id="s-m" name="mark" min="0" step="any" value="1" inputmode="decimal"></div><div><label for="s-c">Marks cut for each wrong answer</label><input type="number" id="s-c" name="cut" min="0" step="any" value="0.25" inputmode="decimal"></div></div><output role="status"></output></form></section>
+
+<section id="marks"><h2>Marks and CGPA</h2>
+<form><div class="row"><div><label for="m-g">Marks you got</label><input type="number" id="m-g" name="got" min="0" step="any" inputmode="decimal"></div><div><label for="m-t">Total marks</label><input type="number" id="m-t" name="total" min="0" step="any" inputmode="decimal"></div></div>
+<div class="row"><div><label for="m-c">CGPA out of 10</label><input type="number" id="m-c" name="cgpa" min="0" max="10" step="any" inputmode="decimal"></div><div><label for="m-x">Multiply by</label><input type="number" id="m-x" name="times" min="0" step="any" value="9.5" inputmode="decimal"></div></div><p class="muted">Universities use different rules for CGPA. Use the one printed on your mark sheet.</p><output role="status"></output></form></section>
+
+<section id="papers"><h2>Document checklist</h2><p>Most forms ask for these. Your ticks are saved on this device.</p><form><div id="d-list"></div></form></section>
+</div>
