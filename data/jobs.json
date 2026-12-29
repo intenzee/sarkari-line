@@ -78028,6 +78028,2519 @@
    "opens": null,
    "opensNote": "The notice gives only the last date.",
    "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "rites-gujarat-quality-engineer-2027",
+   "opens": "2026-12-16",
+   "title": "Quality and Material Engineer, QA/QC Expert (Gujarat)",
+   "org": "RITES",
+   "level": "PSU",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-16",
+   "closes": "2027-01-03",
+   "closesTime": "11:00 pm",
+   "apply": "https://www.rites.com/Career",
+   "age": {
+    "max": 62,
+    "on": "2027-01-03"
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "Degree in Civil Engineering",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "eng-civil"
+      ]
+     }
+    ]
+   },
+   "notes": [
+    "The work is in Gujarat and may last 36 months.",
+    "There is no application fee.",
+    "The notice gives no extra years of age for any category."
+   ],
+   "src": {
+    "dates": {
+     "p": 8,
+     "t": "03.01.2027"
+    },
+    "posted": {
+     "p": 10,
+     "t": "16.12.2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "Not exceeding 62 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Degree in Civil Engineering"
+    }
+   },
+   "posts": [
+    {
+     "id": "quality",
+     "name": "Senior Quality cum Material Engineer",
+     "vacancies": 1,
+     "needs": [
+      "You have 15 years of experience after your degree, 10 of them in quality control of water or sewerage work.",
+      "You have done quality checks on at least 5 such projects, and worked on one or more worth ₹500 crore."
+     ],
+     "checks": [
+      "The pay for this post is ₹1,00,000 a month."
+     ],
+     "src": {
+      "extra": {
+       "p": 1,
+       "t": "Total Experience of 15 Years after Graduation"
+      }
+     }
+    },
+    {
+     "id": "qaqc",
+     "name": "QA/QC Expert",
+     "vacancies": 3,
+     "needs": [
+      "You have 12 years of experience, 7 of them in quality control of water or sewerage work.",
+      "You have done quality checks on at least 2 such projects."
+     ],
+     "checks": [
+      "The pay for this post is ₹75,000 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Degree in Civil Engineering Only."
+      },
+      "age": {
+       "p": 2,
+       "t": "Not exceeding 62 years"
+      },
+      "extra": {
+       "p": 2,
+       "t": "Total 12 years of experience required."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "notice": "https://www.rites.com/Upload/Career/Final_Advertiesment_(4)_pdf-2026-Dec-16-15-48-50.pdf",
+   "vacancies": 4
+  },
+  {
+   "id": "rites-waste-water-experts-2027",
+   "opens": "2026-12-29",
+   "title": "Used Water, Standards and Solid Waste Experts (Delhi NCR)",
+   "org": "RITES",
+   "level": "PSU",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-29",
+   "closes": "2027-01-07",
+   "closesTime": "11:00 am",
+   "apply": "https://www.rites.com/Career",
+   "age": {
+    "max": 63,
+    "on": "2027-01-07"
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "B.E., B.Tech or B.Sc. in Civil, Environmental, Public Health or Chemical Engineering, or a master's in a related engineering subject",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "eng-civil",
+       "eng-chem"
+      ],
+      "maybe": [
+       "eng-other",
+       "bsc-env"
+      ]
+     },
+     {
+      "need": "pg",
+      "fields": [],
+      "maybe": [
+       "mtech",
+       "msc-other"
+      ]
+     }
+    ]
+   },
+   "notes": [
+    "The pay is ₹1,20,000 to ₹2,00,000 a month, by your years of experience in this work.",
+    "Papers are checked from 5 to 7 January 2027. Interviews are on 7 and 8 January.",
+    "There is no application fee.",
+    "The notice gives no extra years of age for any category."
+   ],
+   "src": {
+    "dates": {
+     "p": 12,
+     "t": "Last date of submission of online application 07.01.2027 (11:00 AM)"
+    },
+    "posted": {
+     "p": 12,
+     "t": "29.12.2026"
+    },
+    "age": {
+     "p": 2,
+     "t": "Not exceeding 63 years"
+    },
+    "edu": {
+     "p": 3,
+     "t": "BE/B. Tech/BSc in Civil Engineering /Environment Engineering /Public Health Engineering /Chemical Engineering or equivalent"
+    }
+   },
+   "posts": [
+    {
+     "id": "water",
+     "name": "Used Water Expert",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E., B.Tech or B.Sc. in Civil, Environmental, Chemical or Public Health Engineering or Biotechnology, or a master's in a related engineering subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-chem",
+         "bsc-biotech"
+        ],
+        "maybe": [
+         "eng-other",
+         "bsc-env"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "msc-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have at least 5 years of experience in sewage, wastewater or sludge work."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "BE/B.Tech/B. Sc in Civil Engineering / Environmental Engineering / Chemical Engineering / Public Health Engineering / Biotechnology or equivalent"
+      },
+      "extra": {
+       "p": 1,
+       "t": "For minimum 05 years’ experience in Sewage/Wastewater management"
+      }
+     }
+    },
+    {
+     "id": "standards",
+     "name": "Standard and Specification Expert",
+     "vacancies": 1,
+     "needs": [
+      "You have at least 10 years of experience in standards and specifications for sewage, wastewater, sludge or solid waste work."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "BE/B. Tech/B.Sc. in Civil Engineering /Environment Engineering /Public Health Engineering /Chemical Engineering"
+      },
+      "extra": {
+       "p": 2,
+       "t": "For minimum 10 Years’ experience in Standards and Specifications"
+      }
+     }
+    },
+    {
+     "id": "solid",
+     "name": "Solid Waste Expert",
+     "vacancies": 1,
+     "needs": [
+      "You have at least 5 years of experience in solid waste or leachate work."
+     ],
+     "src": {
+      "age": {
+       "p": 3,
+       "t": "Not exceeding 63 years"
+      },
+      "extra": {
+       "p": 3,
+       "t": "For minimum 05 years’ experience in Solid Waste Management"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "notice": "https://www.rites.com/Upload/Career/Final_Advt_pdf-2026-Dec-29-15-49-2.pdf",
+   "vacancies": 3
+  },
+  {
+   "id": "rites-dgm-manager-electrical-2027",
+   "opens": "2026-12-23",
+   "title": "Deputy General Manager and Manager (Electrical)",
+   "org": "RITES",
+   "level": "PSU",
+   "kind": "Regular job",
+   "posted": "2026-12-23",
+   "closes": "2027-01-27",
+   "apply": "https://www.rites.com/Career",
+   "age": {
+    "max": 41,
+    "on": "2027-01-27"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "PwBD": 10,
+    "pwbd": "add",
+    "state": {
+     "JK": 5
+    },
+    "reservedOnly": true
+   },
+   "checks": [
+    "At least 60% marks in the required degree, because the seat is General.",
+    "The seat is General. The notice says category relaxation is for reserved posts, so ask RITES if you need the extra years."
+   ],
+   "notes": [
+    "RITES regular and contract employees get 5 more years.",
+    "The fee is ₹600 plus tax for General and OBC, and ₹300 plus tax for EWS, SC, ST and people with disabilities."
+   ],
+   "edu": {
+    "text": "Full-time degree in Electrical Engineering",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "eng-elec"
+      ],
+      "maybe": [
+       "eng-eee"
+      ]
+     }
+    ]
+   },
+   "posts": [
+    {
+     "id": "dgm",
+     "name": "DGM (Electrical), E&M Expert",
+     "vacancies": 1,
+     "age": {
+      "max": 41,
+      "on": "2027-01-27"
+     },
+     "edu": {
+      "text": "Full-time degree in Electrical Engineering",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-elec"
+        ],
+        "maybe": [
+         "eng-eee"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 11 years of experience after your degree, 8 of them in electrical and mechanical design of road, rail or metro tunnels.",
+      "You have worked 2 years at pay level 11 (₹60,000–1,80,000 in a public company), or your private pay is at least ₹25.90 lakh a year."
+     ],
+     "src": {
+      "extra": {
+       "p": 1,
+       "t": "Minimum post-qualification experience of 11 years"
+      }
+     },
+     "seats": {
+      "UR": 1
+     }
+    },
+    {
+     "id": "manager",
+     "name": "Manager (Electrical), Bridge cum Instrumentation Engineer",
+     "vacancies": 1,
+     "age": {
+      "max": 35,
+      "on": "2027-01-27"
+     },
+     "edu": {
+      "text": "Full-time degree in Electrical & Electronics, Instrumentation & Control, or Electronics & Instrumentation",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-eee",
+         "eng-instr"
+        ],
+        "maybe": [
+         "eng-elec",
+         "eng-ece"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 5 years of experience after your degree, 3 of them in instruments for bridges.",
+      "You have worked 2 years at pay level 7 (₹40,000–1,40,000 in a public company), or your private pay is at least ₹17.45 lakh a year."
+     ],
+     "src": {
+      "age": {
+       "p": 1,
+       "t": "35 Years"
+      },
+      "edu": {
+       "p": 2,
+       "t": "Full time Bachelor’s Degree in Electrical & Electronics / Instrumentation & Control / Electronics & Instrumentation."
+      },
+      "extra": {
+       "p": 2,
+       "t": "Minimum post-qualification experience of 5 years"
+      }
+     },
+     "seats": {
+      "UR": 1
+     }
+    }
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "27.01.2027"
+    },
+    "posted": {
+     "p": 1,
+     "t": "Commencement of submission of online application and online payment of fees 23.12.2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "41 Years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Full time Bachelor's Degree in Electrical Engineering"
+    },
+    "relax": {
+     "p": 4,
+     "t": "OBC-NCL Category: 3 years"
+    }
+   },
+   "checkedOn": "2026-12-30",
+   "notice": "https://www.rites.com/Upload/Career/Final_Advt_of_Mgr,_DGM_UI_Vertical_Elect_RG_54-55_26_pdf-2026-Dec-23-22-59-29.pdf",
+   "vacancies": 2
+  },
+  {
+   "id": "icsil-private-secretary-ndc-2027",
+   "opens": null,
+   "title": "Private Secretary, National Dental Commission (Delhi)",
+   "org": "ICSIL (Delhi government company)",
+   "level": "State",
+   "state": "DL",
+   "kind": "Contract (through ICSIL)",
+   "posted": "2026-12-24",
+   "closes": "2027-01-04",
+   "closesTime": "12:30 pm",
+   "closesNote": "This is a walk-in interview at ICSIL, Okhla Phase III, New Delhi, from 10:30 am. Register on the ICSIL website and pay its fee at least one day before.",
+   "apply": "https://www.icsil.in",
+   "age": {
+    "min": 21,
+    "max": 55,
+    "on": "2027-01-04"
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "Degree in any subject",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": "any"
+     }
+    ]
+   },
+   "checks": [
+    "You have registered on the ICSIL website and paid the one-time fee of ₹590. Bring the proof."
+   ],
+   "notes": [
+    "The pay is ₹50,000 a month, with the provident fund share included.",
+    "3 years in a government office is preferred, not required.",
+    "You must deposit 15 days' salary within the first 2 months. It is returned when you leave.",
+    "The notice does not say on which day age is counted. We used the interview day."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Date: 04/01/2027 (Monday) Time: 10:30 AM to 12:30 PM"
+    },
+    "posted": {
+     "p": 1,
+     "t": "24/12/2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "21 Years and above but not more than 55 years."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Graduate and above"
+    }
+   },
+   "posts": [
+    {
+     "id": "ps",
+     "name": "Private Secretary",
+     "vacancies": 3
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opensNote": "The notice gives only the last date.",
+   "notice": "https://icsil.in/sites/default/files/2026-12/NDC%20(PS-Walk-In).pdf",
+   "vacancies": 3
+  },
+  {
+   "id": "nrida-experts-consultants-2027",
+   "opens": null,
+   "title": "Expert or Consultant (rural roads)",
+   "org": "National Rural Infrastructure Development Agency (NRIDA), New Delhi",
+   "level": "Central",
+   "kind": "Contract (1 year, can be extended)",
+   "vacancies": 2,
+   "closes": "2027-01-03",
+   "closesNote": "The notice says 30 days from the Employment News. The NRIDA website gives this date. Send the form by email.",
+   "apply": "https://nrida.dord.gov.in/vacancies",
+   "age": {
+    "max": 55,
+    "on": "2027-01-03"
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "Degree in any subject",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": "any"
+     }
+    ]
+   },
+   "notes": [
+    "A postgraduate degree in commerce, business administration or humanities is preferred.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "The last date of receipt of application in NRIDA will be from the 30 days of the advertisement in the Employment News."
+    },
+    "age": {
+     "p": 2,
+     "t": "The maximum age of the candidate at the time of engagement shall be 55 years."
+    },
+    "edu": {
+     "p": 2,
+     "t": "The candidate must possess a Graduate degree."
+    }
+   },
+   "posts": [
+    {
+     "id": "private",
+     "name": "For people from the private sector",
+     "needs": [
+      "You have at least 20 years of experience in road construction.",
+      "Your salary was at least ₹20 lakh in each of the last two financial years, and about ₹2,32,000 a month."
+     ],
+     "checks": [
+      "The pay is your last salary plus 20%, or ₹2,70,000 a month, whichever is lower."
+     ],
+     "src": {
+      "extra": {
+       "p": 2,
+       "t": "The candidate must have at least 20 years of extensive and relevant professional experience in the road construction sector"
+      }
+     }
+    },
+    {
+     "id": "retired",
+     "name": "For retired government officers",
+     "age": {
+      "unstated": "The notice gives no age figure for retired officers. It says the central government’s rules apply, so please ask."
+     },
+     "needs": [
+      "You are a retired officer of the central or a state government, a public company or an autonomous body, at the rank of Director or above.",
+      "You have at least 5 years of experience in government road schemes."
+     ],
+     "src": {
+      "age": {
+       "p": 2,
+       "t": "As per the applicable guidelines issued by the Department of Expenditure"
+      },
+      "edu": {
+       "p": 2,
+       "t": "The candidate should be a Graduate."
+      },
+      "extra": {
+       "p": 2,
+       "t": "who has held a position not below the rank of Director"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opensNote": "The notice gives only the last date.",
+   "notice": "https://nrida.dord.gov.in/sites/default/files/vacancy/Advt.%20No.%20092026.pdf"
+  },
+  {
+   "id": "icmr-champ-scientist-c-2027",
+   "opens": null,
+   "title": "Scientist-C (Medical and Non-Medical), Keylong and New Delhi",
+   "org": "Indian Council of Medical Research (ICMR), New Delhi",
+   "level": "Central",
+   "kind": "Regular job",
+   "closes": "2027-01-04",
+   "closesTime": "5:30 pm",
+   "apply": "https://recruitment.icmr.org.in",
+   "age": {
+    "max": 40,
+    "on": "2027-01-04"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "edu": {
+    "text": "Master's degree in a subject related to biomedical sciences, or Pharm.D.",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": [],
+      "maybe": [
+       "msc-other",
+       "msc-marine",
+       "other"
+      ]
+     },
+     {
+      "need": "degree",
+      "fields": [],
+      "maybe": [
+       "pharmacy"
+      ],
+      "needs": [
+       "Your degree is a Pharm.D."
+      ]
+     }
+    ]
+   },
+   "needs": [
+    "You have 4 years of research experience in biomedical sciences. A Ph.D. counts as 4 years, and an MD or MS as 3 years."
+   ],
+   "checks": [
+    "The job can be moved to any place in India."
+   ],
+   "notes": [
+    "The pay is level 11 (₹67,700 to ₹2,08,700).",
+    "The fee is ₹1,500. SC, ST, EWS, women and people with disabilities pay nothing."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "LAST DATE FOR RECEIPT OF APPLICATIONS: 04.01.2027 (till 5:30 PM)"
+    },
+    "age": {
+     "p": 3,
+     "t": "40 years"
+    },
+    "relax": {
+     "p": 3,
+     "t": "In addition to the existing Government of India instructions on age relaxation"
+    },
+    "edu": {
+     "p": 2,
+     "t": "Masters from a recognised University in a subject related to Biomedical Sciences OR Pharm-D degree recognised by UGC/PCI"
+    },
+    "extra": {
+     "p": 2,
+     "t": "PhD will be considered as 4 years’ experience"
+    }
+   },
+   "posts": [
+    {
+     "id": "medical",
+     "name": "Scientist-C (Medical), Keylong",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBBS",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "mbbs"
+        ],
+        "needs": [
+         "Your degree is an MBBS, not a BDS or AYUSH degree."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "MBBS or equivalent degree recognised by MCI/NMC"
+      }
+     }
+    },
+    {
+     "id": "keylong",
+     "name": "Scientist-C (Non-Medical), Keylong",
+     "vacancies": 1
+    },
+    {
+     "id": "idrone",
+     "name": "Scientist-C (Non-Medical), i-DRONE, New Delhi",
+     "vacancies": 1
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opensNote": "The notice gives only the last date.",
+   "notice": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
+   "vacancies": 3
+  },
+  {
+   "id": "nhsrc-graphic-designer-2027",
+   "opens": null,
+   "title": "Consultant (Graphic Designer)",
+   "org": "National Health Systems Resource Centre (NHSRC), New Delhi",
+   "level": "Central",
+   "kind": "Contract (up to 31 March 2029)",
+   "closes": "2027-01-05",
+   "apply": "https://nhsrcindia.org",
+   "age": {
+    "max": 45,
+    "on": "2027-01-05"
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "Regular bachelor's degree in Graphic Design, Visual Communication, Multimedia, Animation or similar, and a master's in Graphic Design or Mass Communication",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": [],
+      "maybe": [
+       "ma-other",
+       "other"
+      ]
+     }
+    ]
+   },
+   "needs": [
+    "Your bachelor's degree is in Graphic Design, Visual Communication, Multimedia Design, Animation or similar.",
+    "You have at least 2 years of experience in graphic design, layout, animation and branding.",
+    "You can use Photoshop, Illustrator, InDesign, After Effects, Premiere Pro, Canva and Figma."
+   ],
+   "notes": [
+    "The pay is ₹60,000 to ₹1,20,000 a month.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "dates": {
+     "p": 3,
+     "t": "Last date for receiving applications is 5th January 2027."
+    },
+    "age": {
+     "p": 2,
+     "t": "Age Limit: 45 Years and below (maximum age will be counted from the last date for receiving the applications)."
+    },
+    "edu": {
+     "p": 2,
+     "t": "along with a Master’s Degree in Graphic Design or Mass Communication from a recognised University/Institute."
+    },
+    "extra": {
+     "p": 2,
+     "t": "At least 2 years of work experience in graphic design"
+    }
+   },
+   "posts": [
+    {
+     "id": "gd",
+     "name": "Consultant (Graphic Designer)",
+     "vacancies": 2
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opensNote": "The notice gives only the last date.",
+   "notice": "https://recruitment.nhsrcindia.org/web/content/3024482?download=true",
+   "vacancies": 2
+  },
+  {
+   "id": "npc-finance-143-2026",
+   "opens": null,
+   "title": "Senior Professional and Account Executive (Finance)",
+   "org": "National Productivity Council, New Delhi",
+   "level": "Central",
+   "kind": "Contract (1 year)",
+   "posted": "2026-12-23",
+   "closes": "2027-01-05",
+   "closesTime": "3:00 pm",
+   "closesNote": "Send the form and papers by email. Write the post code in the subject line.",
+   "apply": "https://npcindia.gov.in/",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "M.Com. or MBA (Finance)",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": [
+       "mcom",
+       "mba-fin"
+      ]
+     }
+    ]
+   },
+   "notes": [
+    "The work is at the head office in Delhi.",
+    "The pay can be lower than the figure shown. It depends on your selection marks."
+   ],
+   "src": {
+    "dates": {
+     "p": 4,
+     "t": "on or before 05.01.2027 by 03:00 PM"
+    },
+    "posted": {
+     "p": 1,
+     "t": "23.12.2026"
+    },
+    "age": {
+     "p": 5,
+     "t": "Self-attested copy of proof of date of birth to be enclosed"
+    },
+    "edu": {
+     "p": 2,
+     "t": "Qualification: M.Com./MBA (Finance)."
+    }
+   },
+   "posts": [
+    {
+     "id": "sp01",
+     "name": "Senior Professional (SP/01)",
+     "vacancies": 1,
+     "needs": [
+      "You have at least 4 years of experience in this kind of work.",
+      "You know Tally, advanced Excel, and TDS and GST returns."
+     ],
+     "checks": [
+      "The pay for this post is ₹62,000 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "M.Com./MBA (Finance)."
+      },
+      "extra": {
+       "p": 1,
+       "t": "Minimum 04 years of experience in a similar profile."
+      }
+     }
+    },
+    {
+     "id": "ae02",
+     "name": "Account Executive (AE/02)",
+     "vacancies": 2,
+     "needs": [
+      "You have at least 5 years of experience in this kind of work."
+     ],
+     "checks": [
+      "The pay for this post is ₹55,000 a month."
+     ],
+     "src": {
+      "extra": {
+       "p": 2,
+       "t": "Minimum 05 years of experience in a similar profile."
+      }
+     }
+    },
+    {
+     "id": "ae03",
+     "name": "Account Executive (AE/03)",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.Com.",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bcom"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have at least 3 years of experience in this kind of work."
+     ],
+     "checks": [
+      "The pay for this post is ₹42,000 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 3,
+       "t": "Qualification: B.Com."
+      },
+      "extra": {
+       "p": 3,
+       "t": "Minimum 03 years of experience in a similar profile."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opensNote": "The notice gives only the last date.",
+   "notice": "https://npcindia.gov.in/api/v1/careers/files/career_20261223115405_b078c5365bf44a299f50e74516c22670.pdf",
+   "vacancies": 4
+  },
+  {
+   "id": "neigrihms-oral-health-project-2027",
+   "opens": "2027-01-05",
+   "title": "Project Research Scientist and Project Technical Support (oral health project)",
+   "org": "NEIGRIHMS, Shillong",
+   "level": "Central",
+   "state": "ML",
+   "kind": "Temporary (project work)",
+   "closes": "2027-01-05",
+   "closesTime": "10:30 am",
+   "closesNote": "This is a walk-in interview in the Department of Community Medicine, NEIGRIHMS, Shillong. Registration is from 9:00 to 10:30 am.",
+   "apply": "https://www.neigrihms.gov.in",
+   "age": {
+    "max": 35,
+    "on": "2027-01-05"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "edu": {
+    "text": "Postgraduate degree in social sciences",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": [
+       "ma-sociology",
+       "econ"
+      ],
+      "maybe": [
+       "msw",
+       "ma-other"
+      ]
+     }
+    ]
+   },
+   "checks": [
+    "You can travel a lot in the villages and towns of East Khasi Hills."
+   ],
+   "notes": [
+    "The work is for 6 months and can be extended.",
+    "The notice does not say on which day age is counted. We used the interview day."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "will be held on the 5th January 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Not exceeding 35 years of age"
+    },
+    "relax": {
+     "p": 2,
+     "t": "Age relaxation as per ICMR guidelines"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Post graduate degree in social sciences including the integrated PG degree."
+    }
+   },
+   "posts": [
+    {
+     "id": "medical",
+     "name": "Project Research Scientist-I (Medical)",
+     "vacancies": 1,
+     "edu": {
+      "text": "MDS in Public Health Dentistry, or BDS and MPH",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "other"
+        ],
+        "degreeFields": [
+         "mbbs"
+        ],
+        "needs": [
+         "You have an MDS in Public Health Dentistry, or both a BDS and an MPH."
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You are registered with the Dental Council of India or the National Dental Commission.",
+      "You have experience in a dental public health project."
+     ],
+     "checks": [
+      "The pay for this post is ₹73,700 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "MDS Public Health Dentistry / BDS + MPH"
+      },
+      "extra": {
+       "p": 1,
+       "t": "Registered with DCI/NDC"
+      }
+     }
+    },
+    {
+     "id": "nonmedical",
+     "name": "Project Research Scientist-I (Non-Medical)",
+     "vacancies": 1,
+     "checks": [
+      "The pay for this post is ₹61,600 a month."
+     ]
+    },
+    {
+     "id": "support",
+     "name": "Project Technical Support-III",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree in social or life science with 3 years of experience, or a postgraduate degree in a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-sociology",
+         "msw"
+        ],
+        "maybe": [
+         "econ",
+         "ma-other",
+         "msc-other",
+         "msc-marine"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "ba-social",
+         "ba-econ",
+         "bsw",
+         "bsc-bio",
+         "bsc-biotech"
+        ],
+        "maybe": [
+         "ba"
+        ],
+        "needs": [
+         "You have 3 years of experience after your degree."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "The pay for this post is ₹30,800 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Three-year Graduate in social science or life science + three years’ post qualification experience or PG in relevant subject/ field"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "notice": "https://neigrihms.gov.in/Latest%20News/Other/2026/Recruitment%20of%20project%20staff%20(on%20Contractual%20Basis)%20under%20ICMR%20Project%20Walk-in%20interview%20to%20be%20held%20on%205th%20January%202027%20at%20NEIGRIHMS%20Shillong.pdf",
+   "vacancies": 3
+  },
+  {
+   "id": "south-garo-hills-lady-supervisor-2027",
+   "opens": "2026-12-07",
+   "title": "Lady Supervisor",
+   "org": "District Selection Committee, South Garo Hills, Baghmara",
+   "level": "State",
+   "state": "ML",
+   "kind": "Regular job",
+   "posted": "2026-12-03",
+   "closes": "2027-01-06",
+   "apply": "https://rpa.meghalaya.gov.in",
+   "age": {
+    "min": 18,
+    "max": 32,
+    "on": "2026-01-01"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "unclear": true
+   },
+   "edu": {
+    "text": "Degree in Social Work, Home Science or a related field",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "bsw",
+       "bsc-home"
+      ],
+      "maybe": [
+       "ba-social",
+       "ba"
+      ]
+     }
+    ]
+   },
+   "needs": [
+    "You belong to the Garo, Khasi or Jaintia tribe. All 3 seats are reserved for them."
+   ],
+   "checks": [
+    "Permanent residents of South Garo Hills are preferred."
+   ],
+   "notes": [
+    "The fee is ₹100, and ₹50 for SC and ST. People with disabilities pay nothing.",
+    "People already in regular government service have no upper age limit. They need a no objection certificate.",
+    "For people with disabilities, the notice points to a state order for the age limit but prints no figure."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "On-line Applications will be received up to 6th January, 2027"
+    },
+    "posted": {
+     "p": 1,
+     "t": "the 3rd December, 2026."
+    },
+    "age": {
+     "p": 1,
+     "t": "18-32 years as on 01-01-2026."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Upper age limit is relaxable by 5 yrs over the upper age limit of 32 years in case of SC/ST candidates."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Graduate in Social Work, Home Science or Related Field."
+    },
+    "gender": {
+     "p": 1,
+     "t": "Lady Supervisor"
+    },
+    "seats": {
+     "p": 1,
+     "t": "Garo/K&J"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Garo/K&J"
+    }
+   },
+   "posts": [
+    {
+     "id": "ls",
+     "name": "Lady Supervisor",
+     "vacancies": 3,
+     "gender": [
+      "F"
+     ],
+     "seats": {
+      "ST": 3
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "notice": "https://cdn.s3waas.gov.in/s3a67f096809415ca1c9f112d96d27689b/uploads/2026/12/17963692669075.pdf",
+   "vacancies": 3
+  },
+  {
+   "id": "iari-genetics-pigeonpea-yp-2027",
+   "opens": null,
+   "title": "Young Professional I and II (pigeonpea project)",
+   "org": "ICAR – Indian Agricultural Research Institute, New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Temporary (project work)",
+   "closes": "2027-01-06",
+   "closesNote": "Send the form and papers by email. Shortlisted people get an online interview on 11 January 2027.",
+   "apply": "https://www.iari.res.in",
+   "age": {
+    "min": 21,
+    "max": 45,
+    "on": "2027-01-06"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "women": 5,
+    "womenMax": true,
+    "unclear": true
+   },
+   "edu": {
+    "text": "Postgraduate degree in Genetics, Plant Breeding, Life Sciences, Biotechnology or Molecular Biology",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": [],
+      "maybe": [
+       "msc-agri",
+       "msc-other",
+       "msc-marine"
+      ]
+     }
+    ]
+   },
+   "notes": [
+    "The work is for 1 year or until the project ends.",
+    "The notice does not say on which day age is counted. We used the last date."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "latest by 06/01/2027"
+    },
+    "age": {
+     "p": 2,
+     "t": "Age Limit for Young Professional category: 21-45 Years"
+    },
+    "relax": {
+     "p": 2,
+     "t": "age relaxation of five years for SC/ST & women and three years for OBC"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Postgraduate degree in Genetics/Plant Breeding/ Genetics & Plant Breeding/ Life sciences/ Biotechnology/Molecular Biology and Biotechnology."
+    }
+   },
+   "posts": [
+    {
+     "id": "yp2",
+     "name": "Young Professional-II",
+     "vacancies": 1,
+     "checks": [
+      "The pay for this post is ₹42,000 a month."
+     ]
+    },
+    {
+     "id": "yp1",
+     "name": "Young Professional-I",
+     "vacancies": 3,
+     "edu": {
+      "text": "Degree in a related subject, or a diploma in agricultural science, engineering or technology",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-agri"
+        ],
+        "maybe": [
+         "bsc-bio",
+         "bsc-biotech",
+         "eng-agri",
+         "eng-other"
+        ]
+       },
+       {
+        "need": "diploma",
+        "fields": [],
+        "maybe": [
+         "agri"
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "The pay for this post is ₹30,000 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Graduates in relevant subjects or Diploma holden in relevant Agricultural Sciences*/ Engineering/Technology."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opensNote": "The notice gives only the last date.",
+   "notice": "https://iari.res.in/files/jobs/Kumar_durgesh_18122026.pdf",
+   "vacancies": 4
+  },
+  {
+   "id": "diat-pune-ra-srf-38-2026",
+   "opens": null,
+   "title": "Research Associate and Senior Research Fellow (fibre laser project)",
+   "org": "Defence Institute of Advanced Technology (DIAT), Pune",
+   "level": "Central",
+   "state": "MH",
+   "kind": "Temporary (up to 2 years)",
+   "closes": "2027-01-06",
+   "closesNote": "Send the form and papers by email as one PDF file.",
+   "apply": "https://diat.ac.in",
+   "age": {
+    "max": 35,
+    "on": "2027-01-06"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "women": 5,
+    "womenMax": true,
+    "PwBD": 5,
+    "pwbd": "max"
+   },
+   "edu": {
+    "text": "Ph.D. in Physics, Electronics, Optics or Photonics, or a master's with 3 years of research and 2 journal papers",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": [],
+      "maybe": [
+       "msc-other",
+       "mtech"
+      ]
+     }
+    ]
+   },
+   "needs": [
+    "You have done project work in optics, nonlinear optics or fibre optics."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "on or before 6th January, 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Not to exceed 35 Years."
+    },
+    "relax": {
+     "p": 2,
+     "t": "Upper age limit is relaxable up to 05 years for SC/ST, Women & PwBD and 03 years for OBC (NCL) candidates."
+    },
+    "edu": {
+     "p": 1,
+     "t": "PhD or equivalent degree OR 03 years of research, teaching, or design and development experience"
+    },
+    "extra": {
+     "p": 1,
+     "t": "with project experience in optics and/or nonlinear optics and/or fiber optics."
+    }
+   },
+   "posts": [
+    {
+     "id": "ra",
+     "name": "Research Associate",
+     "vacancies": 1,
+     "needs": [
+      "You have a Ph.D., or 3 years of research, teaching or design work after your master's and at least 2 papers in SCI journals."
+     ],
+     "checks": [
+      "The pay for this post is ₹61,000 a month plus house rent. People with one SCI paper may be taken at ₹58,000."
+     ]
+    },
+    {
+     "id": "srf",
+     "name": "Senior Research Fellow",
+     "vacancies": 1,
+     "age": {
+      "max": 30,
+      "on": "2027-01-06"
+     },
+     "edu": {
+      "text": "First-class M.Sc. or B.E./B.Tech with NET or GATE, or first-class M.E./M.Tech, in Physics, Electronics, Optics or Photonics",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "mtech"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "eng-ece",
+         "eng-eee",
+         "eng-elec",
+         "eng-instr",
+         "eng-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 2 years of experience in this field after your degree."
+     ],
+     "checks": [
+      "You have a first division. With an M.Sc. or B.E./B.Tech you also need NET or GATE.",
+      "The pay for this post is ₹42,000 a month plus house rent, or ₹33,000 without NET or GATE."
+     ],
+     "src": {
+      "age": {
+       "p": 2,
+       "t": "Not to exceed 30 Years."
+      },
+      "edu": {
+       "p": 2,
+       "t": "Post Graduate degree in First Division in basic sciences with NET/GATE qualification"
+      },
+      "extra": {
+       "p": 2,
+       "t": "2 years of experience in the relevant field, after post-graduation"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opensNote": "The notice gives only the last date.",
+   "notice": "https://diat.ac.in/wp-content/uploads/2026/12/Advt-No.38-2026-RA-SRF-DIAT.pdf",
+   "vacancies": 2
+  },
+  {
+   "id": "digital-university-kerala-ai-developer-2027",
+   "opens": "2027-01-06",
+   "title": "Junior AI Developer",
+   "org": "Digital University Kerala, Thiruvananthapuram",
+   "level": "State",
+   "state": "KL",
+   "kind": "Contract (6 months, can be extended)",
+   "posted": "2026-12-17",
+   "closes": "2027-01-06",
+   "closesTime": "11:00 am",
+   "closesNote": "This is a walk-in interview at the Digital University campus, Technocity, Mangalapuram, Thiruvananthapuram, from 10:00 to 11:00 am.",
+   "apply": "https://duk.ac.in",
+   "age": {
+    "max": 30,
+    "on": "2027-01-06"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3
+   },
+   "edu": {
+    "text": "B.E., B.Tech, M.Tech or M.Sc. in Computer Science, IT or Data Science, or MCA",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "eng-cs"
+      ]
+     },
+     {
+      "need": "pg",
+      "fields": [
+       "mca"
+      ],
+      "maybe": [
+       "mtech",
+       "msc-other"
+      ]
+     }
+    ]
+   },
+   "checks": [
+    "The notice asks for 0 to 1 year of experience in building AI models. If you have more, ask first."
+   ],
+   "notes": [
+    "The pay is ₹20,000 to ₹25,000 a month, by experience.",
+    "There is a programming test and an interview."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "The walk-in-interview shall be conducted from 10:00 AM to 11.00 AM on 06th January 2027"
+    },
+    "posted": {
+     "p": 1,
+     "t": "Dated 17.12.2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "Should not exceed 30 years as on the last date fixed for the submission of application"
+    },
+    "relax": {
+     "p": 2,
+     "t": "5 years for candidates belonging to SC/ ST and 3 years for OBC candidates."
+    },
+    "edu": {
+     "p": 1,
+     "t": "B.Tech / BE / M.Tech / MSc in Information Technology / Computer Science / Data Science / MCA"
+    }
+   },
+   "posts": [
+    {
+     "id": "jaid",
+     "name": "Junior AI Developer",
+     "vacancies": 2
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "notice": "https://duk.ac.in/data/2026/12/Walkin-interview-Notification-KUDSIT-557-PAE-GOV-2026.pdf",
+   "vacancies": 2
+  },
+  {
+   "id": "sribs-kerala-scientists-2026",
+   "opens": null,
+   "title": "Junior Scientist and Principal Scientist",
+   "org": "Srinivasa Ramanujan Institute for Basic Sciences (SRIBS), Kottayam",
+   "level": "State",
+   "state": "KL",
+   "kind": "Regular job",
+   "posted": "2026-12-03",
+   "closes": "2027-01-07",
+   "closesTime": "5:30 pm",
+   "closesNote": "Apply with the Google form on the SRIBS website.",
+   "apply": "https://www.sribs.res.in",
+   "age": {
+    "max": 35,
+    "on": "2026-12-03"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3
+   },
+   "edu": {
+    "text": "Ph.D. in Computational Science or Scientific Computing",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": [],
+      "maybe": [
+       "msc-other",
+       "mca",
+       "mtech",
+       "maths"
+      ]
+     }
+    ]
+   },
+   "checks": [
+    "Send a separate form for each post."
+   ],
+   "notes": [
+    "The pay is level 10 (₹56,100 to ₹1,77,500) for Junior Scientist and level 13 (₹1,23,100 to ₹2,15,900) for Principal Scientist.",
+    "People who applied for Junior Scientist in 2025 are still counted, and can update their details."
+   ],
+   "src": {
+    "dates": {
+     "p": 4,
+     "t": "on or before 07-01-2027 (5:30 p.m. IST)"
+    },
+    "posted": {
+     "p": 1,
+     "t": "03.12.2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "35 years"
+    },
+    "relax": {
+     "p": 3,
+     "t": "The upper age limit shall be relaxed by 05 years for Scheduled Caste [SC]/ Scheduled Tribe [ST] and 03 years for Other Backward Class [OBC]"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Ph. D. in Theoretical and Computational Science / Scientific Computing"
+    }
+   },
+   "posts": [
+    {
+     "id": "chemistry",
+     "name": "Junior Scientist (Chemistry)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. in Theoretical and Computational Science or Scientific Computing, with work in Chemistry",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "mca",
+         "mtech",
+         "maths"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have a Ph.D. in this field, and your thesis and papers are in Chemistry."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Ph. D. in Theoretical and Computational Science / Scientific Computing"
+      },
+      "age": {
+       "p": 1,
+       "t": "35 years"
+      },
+      "extra": {
+       "p": 1,
+       "t": "evidenced by thesis work & publications"
+      }
+     }
+    },
+    {
+     "id": "physics",
+     "name": "Junior Scientist (Physics)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. in Theoretical and Computational Science or Scientific Computing, with work in Physics",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "mca",
+         "mtech",
+         "maths"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have a Ph.D. in this field, and your thesis and papers are in Physics."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Ph. D. in Theoretical and Computational Science / Scientific Computing"
+      },
+      "age": {
+       "p": 2,
+       "t": "35 years"
+      },
+      "extra": {
+       "p": 2,
+       "t": "evidenced by thesis work & publications"
+      }
+     }
+    },
+    {
+     "id": "maths",
+     "name": "Junior Scientist (Mathematics)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. in Mathematics",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "maths",
+         "stats"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have a Ph.D. in Mathematics, with papers."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Ph. D. in Mathematics"
+      },
+      "age": {
+       "p": 2,
+       "t": "35 years"
+      },
+      "extra": {
+       "p": 2,
+       "t": "evidenced by thesis work & publications"
+      }
+     }
+    },
+    {
+     "id": "principal",
+     "name": "Principal Scientist (Chemistry, Physics or Biology)",
+     "vacancies": 1,
+     "age": {
+      "max": 45,
+      "on": "2026-12-03"
+     },
+     "edu": {
+      "text": "Ph.D. in Computational Science or Scientific Computing, with work in Physics, Chemistry or Biology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "mca",
+         "mtech",
+         "maths",
+         "msc-marine"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have a Ph.D. in this field and at least 7 years of research after it.",
+      "You have led your own research projects."
+     ],
+     "src": {
+      "age": {
+       "p": 3,
+       "t": "45 years"
+      },
+      "edu": {
+       "p": 3,
+       "t": "Ph. D. in Computational Science / Scientific computing"
+      },
+      "extra": {
+       "p": 3,
+       "t": "Minimum 7 years of post- Ph. D. research experience"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opensNote": "The notice gives only the last date.",
+   "notice": "https://kscste.kerala.gov.in/storage/2026/12/SRIBS_JSPS_Notif26.pdf",
+   "vacancies": 4
+  },
+  {
+   "id": "cmet-pune-project-associate-ltcc-2027",
+   "opens": "2027-01-07",
+   "title": "Project Associate-I (LTCC facility)",
+   "org": "C-MET, Pune",
+   "level": "Central",
+   "state": "MH",
+   "kind": "Temporary (4 months, up to 8)",
+   "closes": "2027-01-07",
+   "closesTime": "10:00 am",
+   "closesNote": "This is a walk-in interview at C-MET, Panchawati, Pashan Road, Pune. Registration is from 9:00 to 10:00 am.",
+   "apply": "https://www.cmet.gov.in",
+   "age": {
+    "max": 50,
+    "on": "2027-01-07"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "edu": {
+    "text": "M.Sc. in Physics, Electronic Science or Chemistry, or B.E./B.Tech in Mechanical, Electronics or Chemical Engineering",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "eng-mech",
+       "eng-ece",
+       "eng-chem"
+      ]
+     },
+     {
+      "need": "pg",
+      "fields": [],
+      "maybe": [
+       "msc-other"
+      ]
+     }
+    ]
+   },
+   "notes": [
+    "The pay is ₹31,000 a month plus 30% house rent.",
+    "The fee is ₹50. SC, ST and women pay nothing.",
+    "1 seat is General and 1 is for OBC."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Between 09.00 Hrs. to 10.00 Hrs on 07.01.2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Not exceeding 50 years, as on 07.01.2027."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age relaxation as per GOI norms."
+    },
+    "edu": {
+     "p": 1,
+     "t": "M. Sc. in Physics/Electronic Science/Chemistry or BE/BTech in Mechanical/Electronics/ chemical engineering."
+    },
+    "seats": {
+     "p": 1,
+     "t": "02 No. (1UR & 1 OBC)"
+    }
+   },
+   "posts": [
+    {
+     "id": "pa",
+     "name": "Project Associate-I",
+     "vacancies": 2,
+     "seats": {
+      "UR": 1,
+      "OBC": 1
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "notice": "https://cmet.gov.in/sites/default/files/jobs/Walk-In-Interview%20Website-CMET%20PUNE-LTCC.pdf",
+   "vacancies": 2
+  },
+  {
+   "id": "iari-nematology-yp1-2027",
+   "opens": "2027-01-08",
+   "title": "Young Professional-I (guava wilt project)",
+   "org": "ICAR – Indian Agricultural Research Institute, New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Temporary (1 year, up to September 2029)",
+   "closes": "2027-01-08",
+   "closesTime": "10:00 am",
+   "closesNote": "This is a walk-in interview in Room No. 306, Division of Nematology, IARI, New Delhi.",
+   "apply": "https://iari.res.in/bms/announcements/jobs.php",
+   "age": {
+    "max": 45,
+    "on": "2027-01-08"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "women": 5,
+    "womenMax": true,
+    "unclear": true
+   },
+   "edu": {
+    "text": "Degree in Agriculture, Biotechnology, Horticulture, Crop Protection, Botany, Zoology or a related subject",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "bsc-agri",
+       "bsc-bio",
+       "bsc-biotech"
+      ],
+      "maybe": [
+       "bsc-env",
+       "eng-agri"
+      ]
+     }
+    ]
+   },
+   "notes": [
+    "The pay is ₹30,000 a month."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "The walk-in interview will be held on 8th January 2027 at 10:00 am in Room No. 306, Division of Nematology."
+    },
+    "age": {
+     "p": 1,
+     "t": "Age Limit: 45 years maximum"
+    },
+    "relax": {
+     "p": 1,
+     "t": "5 years relaxation for SC/ST/Women candidates, 3 years to OBC candidates as per ICAR rules"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Bachelor’s degree in Agriculture/ Biotechnology/ Horticulture/ Crop Protection/ Botany/ Zoology, or any closely related discipline of Agriculture or life sciences."
+    }
+   },
+   "posts": [
+    {
+     "id": "yp1",
+     "name": "Young Professional-I",
+     "vacancies": 4
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "notice": "https://iari.res.in/files/jobs/Nematology_YPI_16122026.pdf",
+   "vacancies": 4
+  },
+  {
+   "id": "burdwan-university-pharmacist-engineer-2027",
+   "opens": "2027-01-08",
+   "title": "Pharmacist and Civil Engineer",
+   "org": "University of Burdwan",
+   "level": "State",
+   "state": "WB",
+   "kind": "Contract",
+   "posted": "2026-12-23",
+   "closes": "2027-01-08",
+   "closesTime": "12:00 noon",
+   "closesNote": "This is a walk-in interview in the Vice-Chancellor's office, Rajbati, Burdwan. Bring two filled forms.",
+   "apply": "https://www.buruniv.ac.in",
+   "age": {
+    "max": 50,
+    "on": "2026-12-23"
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "B.E./B.Tech in Civil Engineering",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "eng-civil"
+      ]
+     }
+    ]
+   },
+   "needs": [
+    "You have 3 years of experience in government work, or 5 years in the private sector."
+   ],
+   "notes": [
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "on 08th January, 2027(Friday) at 12:00 noon"
+    },
+    "posted": {
+     "p": 1,
+     "t": "23.12.2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "Maximum age limit: 50 years, (Calculated as on the date of advertisement)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "B.E. /B.Tech. or equivalent degree in Civil Engineering from a reputed Institution."
+    },
+    "extra": {
+     "p": 1,
+     "t": "3 years’ experience in Govt. or 5 years’ experience in reputed private farm."
+    }
+   },
+   "posts": [
+    {
+     "id": "pharmacist",
+     "name": "Pharmacist, University Health Centre",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.Pharm.",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "pharmacy"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You are an “A” category pharmacist in the West Bengal Pharmacy Council.",
+      "You have experience in running a medical store."
+     ],
+     "checks": [
+      "The pay for this post is ₹25,000 a month."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Bachelor’s Degree in Pharmacy (B.Pharm) from a recognized institution"
+      },
+      "extra": {
+       "p": 1,
+       "t": "category Pharmacist under the WestBengal Pharmacy Council"
+      }
+     }
+    },
+    {
+     "id": "civil",
+     "name": "Civil Engineer",
+     "vacancies": 1,
+     "checks": [
+      "The pay for this post is ₹40,000 a month."
+     ]
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "notice": "https://www.buruniv.ac.in/Notices/20261058_REG.pdf",
+   "vacancies": 2
+  },
+  {
+   "id": "iiit-ranchi-cure-pathy-2026",
+   "opens": null,
+   "title": "Senior Project Associate and Scientific Administrative Assistant",
+   "org": "IIIT Ranchi",
+   "level": "Central",
+   "state": "JH",
+   "kind": "Temporary (project work)",
+   "posted": "2026-12-14",
+   "closes": "2027-01-08",
+   "closesTime": "5:00 pm",
+   "closesNote": "The last date was extended from 28 December. Fill the online form and also send your CV and papers by email.",
+   "apply": "https://iiitranchi.ac.in",
+   "age": {
+    "max": 40,
+    "on": "2027-01-08"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "edu": {
+    "text": "B.E./B.Tech in Computer Science, IT, Electronics or a related branch, or a master's in Computer Science, IT, Data Science or a related subject",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "eng-cs",
+       "eng-ece"
+      ],
+      "maybe": [
+       "eng-other",
+       "eng-eee"
+      ]
+     },
+     {
+      "need": "pg",
+      "fields": [
+       "mca"
+      ],
+      "maybe": [
+       "mtech",
+       "stats",
+       "maths",
+       "msc-other"
+      ]
+     }
+    ]
+   },
+   "notes": [
+    "The work is for 1 year or until this part of the project ends, and can be extended.",
+    "Shortlisted people get an online interview on 11 January 2027.",
+    "The notice does not say on which day age is counted. We used the last date."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Last date for submission of applications 08 January 2027 (Friday), 05:00 PM",
+     "u": "https://iiitranchi.ac.in/docs/updates/Cure_Pathy_Corrigendum_281226.pdf"
+    },
+    "posted": {
+     "p": 1,
+     "t": "14-12-2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "40 years"
+    },
+    "relax": {
+     "p": 3,
+     "t": "Age relaxation for reserved category candidates shall be as per Government of India / Institute / project norms, wherever applicable."
+    },
+    "edu": {
+     "p": 2,
+     "t": "A bachelor’s degree in Engineering / Technology in Computer Science, Information Technology, Software Engineering, Electronics and Communication, or an allied area from a recognized university, with four years of experience"
+    }
+   },
+   "posts": [
+    {
+     "id": "ai",
+     "name": "Senior Project Associate (AI and Machine Learning)",
+     "vacancies": 1,
+     "needs": [
+      "You have 4 years of research and development experience, or a Ph.D. in this area."
+     ],
+     "checks": [
+      "The pay for this post is ₹42,000 a month plus house rent."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "A bachelor’s degree in Engineering / Technology in Computer Science, Information Technology, Electronics and Communication, Data Science, Artificial Intelligence, Biomedical Engineering, or an allied area from a recognized university"
+      },
+      "extra": {
+       "p": 1,
+       "t": "four years of experience in Research and Development"
+      }
+     }
+    },
+    {
+     "id": "app",
+     "name": "Senior Project Associate (app development)",
+     "vacancies": 1,
+     "needs": [
+      "You have 4 years of research and development experience, or a Ph.D. in this area."
+     ],
+     "checks": [
+      "The pay for this post is ₹42,000 a month plus house rent."
+     ],
+     "src": {
+      "extra": {
+       "p": 2,
+       "t": "four years of experience in Research and Development"
+      }
+     }
+    },
+    {
+     "id": "assistant",
+     "name": "Scientific Administrative Assistant",
+     "vacancies": 1,
+     "age": {
+      "max": 50,
+      "on": "2027-01-08"
+     },
+     "edu": {
+      "text": "Degree in any subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     },
+     "checks": [
+      "The pay for this post is ₹18,000 a month plus house rent.",
+      "People from a health field with computer experience, or with an MCA, are preferred."
+     ],
+     "src": {
+      "age": {
+       "p": 1,
+       "t": "50 years"
+      },
+      "edu": {
+       "p": 3,
+       "t": "A graduate degree in any discipline from a recognized university"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opensNote": "The notice gives only the last date.",
+   "notice": "https://iiitranchi.ac.in/docs/updates/R141226221244.pdf",
+   "vacancies": 3,
+   "extraNotice": "https://iiitranchi.ac.in/docs/updates/Cure_Pathy_Corrigendum_281226.pdf"
+  },
+  {
+   "level": "Central",
+   "state": "DL",
+   "org": "Central Council for Research in Homoeopathy (CCRH), New Delhi",
+   "relax": {
+    "none": true
+   },
+   "posted": "2026-12-23",
+   "apply": "https://ccrhindia.ayush.gov.in/",
+   "notice": "https://ccrhindia.ayush.gov.in/sites/default/files/2026-12/Adv%20189%20202627%20dt.%2023.12.2026.pdf",
+   "closesTime": "10:30 am",
+   "checks": [
+    "You can use MS Office, the internet and email."
+   ],
+   "id": "ccrh-media-consultant-2027",
+   "title": "Consultant (Public Relations and Social Media)",
+   "kind": "Walk-in interview",
+   "vacancies": 6,
+   "opens": "2027-01-11",
+   "closes": "2027-01-11",
+   "closesNote": "This is a walk-in interview at 61-65 Institutional Area, Janakpuri, New Delhi. Report between 9:30 and 10:30 am with the filled form and original papers.",
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 23.12.2026"
+    },
+    "dates": {
+     "p": 4,
+     "t": "11.1.2027 … 09:30 a.m. to 10:30 a.m."
+    },
+    "age": {
+     "p": 4,
+     "t": "Not exceeding 50 years as on the date of interview."
+    },
+    "edu": {
+     "p": 4,
+     "t": "Post-Graduation in Public Relations / Journalism/ Mass Communication / related field"
+    }
+   },
+   "notes": [
+    "Senior Consultant: ₹90,000 a month. Junior Consultant: ₹60,000 a month.",
+    "The contract is for 3 years, with a review every year.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "posts": [
+    {
+     "id": "sr-pr",
+     "name": "Senior Consultant (Public Relations)",
+     "vacancies": 1,
+     "age": {
+      "max": 50,
+      "on": "2027-01-11"
+     },
+     "edu": {
+      "text": "Postgraduate degree in Public Relations, Journalism, Mass Communication or a related subject; or a degree in these with 2 more years of experience",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other",
+         "mba-mktg",
+         "ma-english",
+         "ma-hindi",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "journalism"
+        ],
+        "maybe": [
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have more than 10 years of experience in this field after your qualification. With only a bachelor's degree, you need 2 more years."
+     ]
+    },
+    {
+     "id": "sr-social",
+     "name": "Senior Consultant (Social Media)",
+     "vacancies": 1,
+     "age": {
+      "max": 50,
+      "on": "2027-01-11"
+     },
+     "edu": {
+      "text": "Postgraduate degree in Media, Journalism, Mass Communication or a related subject; or a degree in these with 2 more years of experience",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other",
+         "mba-mktg",
+         "ma-english",
+         "ma-hindi",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "journalism"
+        ],
+        "maybe": [
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have more than 10 years of experience in this field after your qualification. With only a bachelor's degree, you need 2 more years."
+     ],
+     "src": {
+      "age": {
+       "p": 5,
+       "t": "Not exceeding 50 years as on the date of interview."
+      },
+      "edu": {
+       "p": 5,
+       "t": "Post-Graduation in Media / Journalism/ Mass Communication / related field"
+      }
+     }
+    },
+    {
+     "id": "jr-pr",
+     "name": "Junior Consultant (Public Relations)",
+     "vacancies": 2,
+     "age": {
+      "max": 45,
+      "on": "2027-01-11"
+     },
+     "edu": {
+      "text": "Postgraduate degree in Public Relations, Journalism, Mass Communication or a related subject; or a degree in these with 2 more years of experience",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other",
+         "mba-mktg",
+         "ma-english",
+         "ma-hindi",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "journalism"
+        ],
+        "maybe": [
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have at least 5 years of experience in this field after your qualification. With only a bachelor's degree, you need 2 more years."
+     ],
+     "src": {
+      "age": {
+       "p": 6,
+       "t": "Not exceeding 45 years as on the date of interview."
+      },
+      "edu": {
+       "p": 6,
+       "t": "Post-Graduation in Public Relations / Journalism/ Mass Communication / related field"
+      }
+     }
+    },
+    {
+     "id": "jr-social",
+     "name": "Junior Consultant (Social Media)",
+     "vacancies": 2,
+     "age": {
+      "max": 45,
+      "on": "2027-01-11"
+     },
+     "edu": {
+      "text": "Postgraduate degree in Media, Journalism, Mass Communication or a related subject; or a degree in these with 2 more years of experience",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other",
+         "mba-mktg",
+         "ma-english",
+         "ma-hindi",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "journalism"
+        ],
+        "maybe": [
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have at least 5 years of experience in this field after your qualification. With only a bachelor's degree, you need 2 more years."
+     ],
+     "src": {
+      "age": {
+       "p": 7,
+       "t": "Not exceeding 45 years as on the date of interview."
+      },
+      "edu": {
+       "p": 7,
+       "t": "Post-Graduation in Media / Journalism/ Mass Communication / related field"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "level": "Central",
+   "state": "DL",
+   "org": "Central Council for Research in Homoeopathy (CCRH), New Delhi",
+   "relax": {
+    "none": true
+   },
+   "posted": "2026-12-23",
+   "apply": "https://ccrhindia.ayush.gov.in/",
+   "notice": "https://ccrhindia.ayush.gov.in/sites/default/files/2026-12/Adv%20189%20202627%20dt.%2023.12.2026.pdf",
+   "closesTime": "10:30 am",
+   "checks": [
+    "You can use MS Office, the internet and email."
+   ],
+   "id": "ccrh-journal-editor-2027",
+   "title": "Journal Editor (Indian Journal of Research in Homoeopathy)",
+   "kind": "Walk-in interview",
+   "vacancies": 4,
+   "opens": "2027-01-12",
+   "closes": "2027-01-12",
+   "closesNote": "This is a walk-in interview at 61-65 Institutional Area, Janakpuri, New Delhi. Report between 9:30 and 10:30 am with the filled form and original papers.",
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 23.12.2026"
+    },
+    "dates": {
+     "p": 8,
+     "t": "12.1.2027 … 09:30 a.m. to 10:30 a.m"
+    },
+    "age": {
+     "p": 8,
+     "t": "Not exceeding 50 years as on the date of interview."
+    },
+    "edu": {
+     "p": 8,
+     "t": "Postgraduate in Homoeopathy … Graduate in Homoeopathy with additional experience of 02 years"
+    }
+   },
+   "needs": [
+    "You have worked on a homoeopathy or biomedical journal, and you write very good English."
+   ],
+   "notes": [
+    "Handling Editor: ₹90,000 a month. Other editors: ₹60,000 a month.",
+    "The contract is for 3 years, with a review every year.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "posts": [
+    {
+     "id": "handling",
+     "name": "Senior Consultant: Handling Editor",
+     "vacancies": 1,
+     "age": {
+      "max": 50,
+      "on": "2027-01-12"
+     },
+     "edu": {
+      "text": "Postgraduate degree in Homoeopathy, or BHMS with 2 more years of experience",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "other",
+         "msc-other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "mbbs"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have more than 10 years of experience after your qualification. With only a bachelor's degree, you need 2 more years."
+     ]
+    },
+    {
+     "id": "technical",
+     "name": "Consultant: Technical Editor",
+     "vacancies": 2,
+     "age": {
+      "max": 45,
+      "on": "2027-01-12"
+     },
+     "edu": {
+      "text": "Postgraduate degree in Homoeopathy, or BHMS with 2 more years of experience",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "other",
+         "msc-other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "mbbs"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have at least 5 years of experience after your qualification. With only a bachelor's degree, you need 2 more years."
+     ],
+     "src": {
+      "age": {
+       "p": 9,
+       "t": "Not exceeding 45 years as on the date of interview."
+      },
+      "edu": {
+       "p": 9,
+       "t": "Postgraduate in Homoeopathy … Graduate in Homoeopathy with additional experience of 02 years"
+      }
+     }
+    },
+    {
+     "id": "language",
+     "name": "Consultant: Language Editor",
+     "vacancies": 1,
+     "age": {
+      "max": 45,
+      "on": "2027-01-12"
+     },
+     "edu": {
+      "text": "Postgraduate degree in English or Mass Communication, or a degree in these with 2 more years of experience",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-english"
+        ],
+        "maybe": [
+         "ma-other",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "journalism"
+        ],
+        "maybe": [
+         "ba",
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have at least 5 years of experience after your qualification. With only a bachelor's degree, you need 2 more years."
+     ],
+     "src": {
+      "age": {
+       "p": 10,
+       "t": "Not exceeding 45 years as on the date of interview."
+      },
+      "edu": {
+       "p": 10,
+       "t": "Postgraduation in English / Mass Communication … Graduate in English / Mass Communication with additional experience of 02 years"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
   }
  ]
 }
