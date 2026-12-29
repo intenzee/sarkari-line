@@ -70183,6 +70183,2085 @@
    ],
    "opensNote": "The notice gives only the last date.",
    "vacancies": 4
+  },
+  {
+   "id": "dio-idex-consultants-2027",
+   "title": "Program Director, Program Executive and other consultants (iDEX)",
+   "org": "Defence Innovation Organisation, New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (3 years, up to 5 years)",
+   "vacancies": 13,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-29",
+   "closes": "2027-02-05",
+   "closesTime": "5:00 pm",
+   "closesNote": "Apply only online, in the Career section of the iDEX website.",
+   "apply": "https://idex.gov.in/career",
+   "notice": "https://idex.gov.in/uploads/executive/1798544820_706e9b64d9c507759eb2.pdf",
+   "relax": {
+    "none": true
+   },
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date:29.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "apply under Career section up to 05:00 PM on 05th February 2027 or before"
+    },
+    "age": {
+     "p": 3,
+     "t": "Candidates should be below 30 years of age as on 05th February 2027"
+    },
+    "edu": {
+     "p": 4,
+     "t": "Bachelor’s Degree in Engineering/ Technology or Master’s Degree in Science with 4 (four) years of post-qualification experience in the relevant field."
+    }
+   },
+   "age": {
+    "max": 30,
+    "on": "2027-02-05",
+    "notCompleted": true
+   },
+   "notes": [
+    "The notice gives no extra years of age for any category.",
+    "The office is in New Delhi. You may be sent to other places for work.",
+    "You cannot do any other paid work or business while in this job."
+   ],
+   "posts": [
+    {
+     "id": "pe",
+     "name": "Program Executive, Project Management (₹80,000 to ₹1,20,000 a month)",
+     "vacancies": 6,
+     "edu": {
+      "text": "M.E./M.Tech with 2 years of experience, or B.E./B.Tech or M.Sc. with 4 years",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mtech"
+        ],
+        "needs": [
+         "You have 2 years of experience in this kind of work.",
+         "Your experience is in one of the fields the notice lists, such as project, grant or product management, start-ups, consulting or IT."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ],
+        "needs": [
+         "You have 4 years of experience in this kind of work.",
+         "Your experience is in one of the fields the notice lists, such as project, grant or product management, start-ups, consulting or IT."
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "msc-agri",
+         "msc-geology",
+         "msc-marine",
+         "msc-other"
+        ],
+        "maybe": [
+         "maths",
+         "stats",
+         "mca",
+         "econ"
+        ],
+        "needs": [
+         "You have 4 years of experience in this kind of work.",
+         "Your experience is in one of the fields the notice lists, such as project, grant or product management, start-ups, consulting or IT."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "pd",
+     "name": "Program Director, Project Management (₹1,80,000 to ₹2,40,000 a month)",
+     "vacancies": 2,
+     "age": {
+      "max": 50,
+      "on": "2027-02-05",
+      "notCompleted": true
+     },
+     "edu": {
+      "text": "M.E./M.Tech with 10 years of experience, or B.E./B.Tech or M.Sc. with 12 years",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mtech"
+        ],
+        "needs": [
+         "You have 10 years of experience in this kind of work.",
+         "Your experience is in one of the fields the notice lists, such as project, grant or product management, start-ups, consulting or IT."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ],
+        "needs": [
+         "You have 12 years of experience in this kind of work.",
+         "Your experience is in one of the fields the notice lists, such as project, grant or product management, start-ups, consulting or IT."
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "msc-agri",
+         "msc-geology",
+         "msc-marine",
+         "msc-other"
+        ],
+        "maybe": [
+         "maths",
+         "stats",
+         "mca",
+         "econ"
+        ],
+        "needs": [
+         "You have 12 years of experience in this kind of work.",
+         "Your experience is in one of the fields the notice lists, such as project, grant or product management, start-ups, consulting or IT."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "age": {
+       "p": 3,
+       "t": "below 50 years of age as on 05th February 2027"
+      },
+      "edu": {
+       "p": 4,
+       "t": "Bachelor’s Degree in Engineering/ Technology or Master’s Degree in Science with 12 (twelve) years of post- qualification experience in the relevant field."
+      }
+     }
+    },
+    {
+     "id": "dpe",
+     "name": "Deputy Program Executive, Project Management (₹40,000 to ₹80,000 a month)",
+     "vacancies": 2,
+     "age": {
+      "max": 26,
+      "on": "2027-02-05",
+      "notCompleted": true
+     },
+     "edu": {
+      "text": "B.E./B.Tech or M.Sc.",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "msc-agri",
+         "msc-geology",
+         "msc-marine",
+         "msc-other"
+        ],
+        "maybe": [
+         "maths",
+         "stats",
+         "mca",
+         "econ",
+         "mtech"
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "One line says experience is not needed for this post. Another line asks for experience in a listed field. Please ask."
+     ],
+     "src": {
+      "age": {
+       "p": 3,
+       "t": "below 26 years of age as on 05th February 2027"
+      },
+      "edu": {
+       "p": 4,
+       "t": "Bachelor’s Degree in Engineering/ Technology or Master’s Degree in Science with or without any post-qualification experience."
+      }
+     }
+    },
+    {
+     "id": "dpd-hr",
+     "name": "Deputy Program Director, HR (₹1,40,000 to ₹1,80,000 a month)",
+     "vacancies": 1,
+     "age": {
+      "max": 40,
+      "on": "2027-02-05",
+      "notCompleted": true
+     },
+     "edu": {
+      "text": "MBA (HR), MSW (HR), M.A. in Personnel Management, or a 2-year PGDM in HR",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-hr"
+        ],
+        "maybe": [
+         "msw",
+         "ma-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 6 years of experience in this kind of work.",
+      "Your experience is in HR work the notice lists, such as hiring, labour codes, EPF and ESIC, or HR policy."
+     ],
+     "src": {
+      "age": {
+       "p": 5,
+       "t": "Candidates should be below 40 years of age as on 05th February 2027"
+      },
+      "edu": {
+       "p": 6,
+       "t": "or Equivalent, from a recognized and reputed institute with 6 years of post- qualification experience in the relevant field"
+      }
+     }
+    },
+    {
+     "id": "pe-hr",
+     "name": "Program Executive, HR (₹80,000 to ₹1,20,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBA (HR), MSW (HR), M.A. in Personnel Management, or a 2-year PGDM in HR",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-hr"
+        ],
+        "maybe": [
+         "msw",
+         "ma-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 2 years of experience in this kind of work.",
+      "Your experience is in HR work the notice lists, such as hiring, labour codes, EPF and ESIC, or HR policy."
+     ],
+     "src": {
+      "age": {
+       "p": 5,
+       "t": "Candidates should be below 30 years of age as on 05th February 2027"
+      },
+      "edu": {
+       "p": 6,
+       "t": "or Equivalent, from a recognized and reputed institute with 2 years of post- qualification experience in the relevant field"
+      }
+     }
+    },
+    {
+     "id": "pe-mktg",
+     "name": "Program Executive, Marketing (₹80,000 to ₹1,20,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBA in Marketing, or a 2-year PGDM in Marketing",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-mktg"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 2 years of experience in marketing, promotion, business development or market research."
+     ],
+     "src": {
+      "age": {
+       "p": 7,
+       "t": "Candidates should be below 30 years of age as on 05th February 2027."
+      },
+      "edu": {
+       "p": 7,
+       "t": "MBA (Marketing) / 2 Year PGDM with specialization in Marketing or Equivalent"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "jalaun-kgbv-9-12-2027",
+   "title": "PGT Teacher, Lab Assistant, Peon and Cook (girls' residential schools, classes 9 to 12, women only)",
+   "org": "District Basic Education Office, Jalaun",
+   "level": "State",
+   "state": "UP",
+   "kind": "Contract (11 months 29 days)",
+   "vacancies": 9,
+   "opens": "2026-12-19",
+   "posted": "2026-12-18",
+   "closes": "2027-01-03",
+   "closesTime": "5:00 pm",
+   "closesNote": "Send the form only by registered post or speed post to the District Basic Education Officer, Orai. Use a separate form for each post.",
+   "apply": "https://jalaun.nic.in",
+   "notice": "https://cdn.s3waas.gov.in/s34c5bde74a8f110656874902f07378009/uploads/2026/12/17978328215513.pdf",
+   "age": {
+    "min": 25,
+    "max": 45,
+    "on": "2026-04-01"
+   },
+   "relax": {
+    "none": true
+   },
+   "gender": [
+    "F"
+   ],
+   "notes": [
+    "The notice gives no extra years of age for any category.",
+    "The form must reach the office by the last date, which is a Sunday. Post it early.",
+    "Put two plain envelopes with your address and ₹42 of stamps inside.",
+    "The peon and the cooks must stay in the school at night."
+   ],
+   "src": {
+    "posted": {
+     "p": 2,
+     "t": "दिनांक- 18/12/2026",
+     "en": "Date: 18/12/2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "अन्तिम तिथि दिनांक 03.01.2027 तक पंजीकृत/स्पीड पोस्ट द्वारा",
+     "en": "By registered or speed post up to the last date, 03.01.2027"
+    },
+    "age": {
+     "p": 7,
+     "t": "01 अप्रैल 2026 को न्यूनतम आयु 25 वर्ष एवं अधिकतम आयु 45 वर्ष होगी",
+     "en": "On 1 April 2026 the lowest age is 25 and the highest age is 45 years"
+    },
+    "gender": {
+     "p": 7,
+     "t": "आवेदन हेतु केवल महिला अभ्यर्थी ही पात्र होंगी",
+     "en": "Only women can apply"
+    },
+    "edu": {
+     "p": 4,
+     "t": "कक्षा 08 उत्तीर्ण हो",
+     "en": "Must have passed class 8"
+    }
+   },
+   "posts": [
+    {
+     "id": "cook",
+     "name": "Cook (₹6,755 a month)",
+     "vacancies": 3,
+     "seats": {
+      "UR": 2,
+      "OBC": 1
+     },
+     "edu": {
+      "text": "8th class pass",
+      "anyOf": [
+       {
+        "need": "8"
+       }
+      ]
+     }
+    },
+    {
+     "id": "peon",
+     "name": "Peon (₹7,505 a month)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "8th class pass",
+      "anyOf": [
+       {
+        "need": "8"
+       }
+      ]
+     }
+    },
+    {
+     "id": "lab",
+     "name": "Lab Assistant (₹7,147 a month)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "12th with Science, or 10th with Science and a laboratory diploma",
+      "anyOf": [
+       {
+        "need": "12",
+        "fields": [
+         "pcm",
+         "pcb"
+        ]
+       },
+       {
+        "need": "10",
+        "needs": [
+         "You had Science in 10th, and have a laboratory diploma."
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 4,
+       "t": "हाईस्कूल विज्ञान वर्ग के साथ लैबोरेटरी में डिप्लोमा अथवा मान्यता प्राप्त बोर्ड से इण्टरमीडिएट -विज्ञान वर्ग के साथ",
+       "en": "High school with science and a diploma in laboratory work, or intermediate with science from a recognised board"
+      }
+     }
+    },
+    {
+     "id": "pgt-hindi",
+     "name": "PGT Hindi (₹22,000 a month)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "M.A. in Hindi, and B.A. with Sanskrit or a Shastri degree",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-hindi"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You had Sanskrit in B.A., or have a Shastri degree from the Sanskrit college or university in Varanasi.",
+      "You are trained as a teacher (B.Ed. or the same)."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "हिन्दी में एम0ए0 तथा संस्कृत के साथ बी0ए0 अथवा शास्त्री परीक्षा",
+       "en": "M.A. in Hindi, and B.A. with Sanskrit or the Shastri examination"
+      }
+     }
+    },
+    {
+     "id": "pgt-bio",
+     "name": "PGT Biology (₹22,000 a month)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "M.Sc. in Botany, Zoology or Life Science, or B.Sc. with a PG Diploma in Biology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-marine"
+        ],
+        "maybe": [
+         "msc-agri",
+         "msc-other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio"
+        ],
+        "maybe": [
+         "bsc-agri",
+         "bsc-biotech"
+        ],
+        "needs": [
+         "You have the PG Diploma in Biology run by the Uttar Pradesh Education Department."
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You are trained as a teacher (B.Ed. or the same)."
+     ],
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "1-वनस्पति विज्ञान अथवा जन्तु विज्ञान में एम0एस0सी",
+       "en": "1. M.Sc. in Botany or Zoology"
+      }
+     }
+    },
+    {
+     "id": "pgt-physics",
+     "name": "PGT Physics (₹22,000 a month)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "M.Sc. in Physics, or B.Sc. with a PG Diploma in Physics",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-physics",
+         "bsc-pcm"
+        ],
+        "needs": [
+         "You have the PG Diploma in Physics run by the Uttar Pradesh Education Department."
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You are trained as a teacher (B.Ed. or the same)."
+     ],
+     "src": {
+      "edu": {
+       "p": 3,
+       "t": "1-एम0एस0सी0 (भौतिक शास्त्र)",
+       "en": "1. M.Sc. (Physics)"
+      }
+     }
+    },
+    {
+     "id": "computer",
+     "name": "Computer Science Teacher (₹22,000 a month)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "B.E./B.Tech or M.Tech in Computer Science, MCA, M.Sc. Computer Science, or another PG degree with a computer course",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mca"
+        ],
+        "maybe": [
+         "mtech"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": "any",
+        "needs": [
+         "You also have a PG Diploma in Computer Application, a DOEACC A Level, or a B.Sc. in which one third of the course was Computer."
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You are trained as a teacher (B.Ed. or the same)."
+     ],
+     "checks": [
+      "A DOEACC B Level is also accepted."
+     ],
+     "src": {
+      "edu": {
+       "p": 3,
+       "t": "1-एमटेक (कम्प्यूटर विज्ञान) अथवा 2-बी0ई0/बी0टेक (कम्प्यूटर विज्ञान)",
+       "en": "1. M.Tech (Computer Science), or 2. B.E./B.Tech (Computer Science)"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "cuk-physical-education-guest-2027",
+   "title": "Guest Faculty, Physical Education (walk-in)",
+   "org": "Central University of Kerala, Kasaragod",
+   "level": "University",
+   "state": "KL",
+   "kind": "Temporary (up to 1 academic year)",
+   "vacancies": 10,
+   "opens": "2027-01-04",
+   "posted": "2026-12-23",
+   "closes": "2027-01-04",
+   "closesTime": "10:00 am",
+   "closesNote": "This is a walk-in interview at Dr Ambedkar Bhawan, Periye campus, Kasaragod. Report between 9:00 and 10:00 am with the filled form, original papers and copies.",
+   "apply": "https://cukerala.ac.in/",
+   "notice": "https://cukerala.ac.in/Uploads/PDFs/258646Physical%20Education.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "The pay is ₹1,500 a lecture, up to ₹50,000 a month.",
+    "The work starts in June 2027, if the teacher education council (NCTE) gives its approval.",
+    "Retired teachers up to 70 years may also come."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "dated, 23rd December, 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Date of Walk-in-Interview :04.01.2027 Reporting time : 9 AM to 10 AM"
+    },
+    "age": {
+     "p": 1,
+     "t": "Retired teachers up to the age of 70 Yrs may also attend"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Post graduate degree in Physical Education, (MPEd./MPE) or relevant subjects with 55% marks or an equivalent grade."
+    },
+    "seats": {
+     "p": 1,
+     "t": "UR-05,SC-02, OBC-03"
+    }
+   },
+   "posts": [
+    {
+     "id": "guest",
+     "name": "Guest Faculty, Physical Education",
+     "vacancies": 10,
+     "seats": {
+      "UR": 5,
+      "SC": 2,
+      "OBC": 3
+     },
+     "edu": {
+      "text": "M.P.Ed. or another PG degree in Physical Education, with 55% marks",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other",
+         "msc-other",
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have passed NET, or have a Ph.D. that the UGC rules accept."
+     ]
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "icmr-tsa-consultants-2027",
+   "title": "Senior Consultant, Consultant and Junior Consultant (fund release cell)",
+   "org": "Indian Council of Medical Research (ICMR), New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (1 year, up to 3 years)",
+   "vacancies": 10,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-22",
+   "closes": "2027-01-06",
+   "closesTime": "5:30 pm",
+   "closesNote": "The filled form and copies must reach the ICMR office at Ansari Nagar, New Delhi by this time.",
+   "apply": "https://www.icmr.gov.in/",
+   "notice": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797934652_advertisement_consultant_pfms-tsa.pdf",
+   "age": {
+    "max": 40,
+    "on": "2027-01-06"
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "PG degree in Management, Public Administration, Finance, Commerce, Computer Science or a related subject, or B.Tech",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": [
+       "mcom",
+       "mba-hr",
+       "mba-fin",
+       "mba-mktg",
+       "mba-other",
+       "mca"
+      ],
+      "maybe": [
+       "ca-cma",
+       "econ",
+       "ma-other",
+       "mtech",
+       "maths",
+       "stats"
+      ]
+     },
+     {
+      "need": "degree",
+      "fields": [],
+      "maybe": [
+       "eng-civil",
+       "eng-mech",
+       "eng-elec",
+       "eng-eee",
+       "eng-ece",
+       "eng-instr",
+       "eng-cs",
+       "eng-chem",
+       "eng-agri",
+       "eng-food",
+       "eng-ship",
+       "eng-textile",
+       "eng-other"
+      ]
+     }
+    ]
+   },
+   "notes": [
+    "The notice gives no extra years of age for any category.",
+    "Knowing the government payment system (PFMS and TSA) and accounts work helps.",
+    "Selected people normally work at ICMR headquarters in New Delhi."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 22nd December 2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before 06.01.2027 by 5:30 PM"
+    },
+    "age": {
+     "p": 1,
+     "t": "Junior Consultant 40 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Master's Degree in Management / Public Administration / Finance & Accounts / Commerce / Computer Science / B. Tech or any other relevant discipline"
+    },
+    "extra": {
+     "p": 1,
+     "t": "minimum of 3 years for Junior Consultant, 5 years for consultant, and 7 years for Senior Consultant"
+    }
+   },
+   "posts": [
+    {
+     "id": "jc",
+     "name": "Junior Consultant (₹60,000 to ₹90,000 a month)",
+     "vacancies": 5,
+     "needs": [
+      "You have 3 years of experience in this kind of work."
+     ]
+    },
+    {
+     "id": "c",
+     "name": "Consultant (₹90,000 to ₹1,20,000 a month)",
+     "vacancies": 3,
+     "age": {
+      "max": 45,
+      "on": "2027-01-06"
+     },
+     "needs": [
+      "You have 5 years of experience in this kind of work."
+     ],
+     "src": {
+      "age": {
+       "p": 1,
+       "t": "Consultant 45 years"
+      }
+     }
+    },
+    {
+     "id": "sc",
+     "name": "Senior Consultant (₹1,20,000 to ₹1,50,000 a month)",
+     "vacancies": 2,
+     "age": {
+      "max": 50,
+      "on": "2027-01-06"
+     },
+     "needs": [
+      "You have 7 years of experience in this kind of work."
+     ],
+     "src": {
+      "age": {
+       "p": 1,
+       "t": "Senior Consultant 50 years"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "thsti-scientists-24-2026",
+   "title": "Scientist E, F, G and H",
+   "org": "BRIC – Translational Health Science and Technology Institute (THSTI), Faridabad",
+   "level": "Central",
+   "state": "HR",
+   "kind": "Regular job",
+   "vacancies": 10,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-11-16",
+   "closes": "2027-01-17",
+   "apply": "https://thsti.res.in/en/Jobs",
+   "notice": "https://recruitment.thsti.in/public/upload/job_pdf/179482350794Final-Web-Advertismemnt-14.11.2026.pdf",
+   "age": {
+    "max": 45,
+    "on": "2027-01-17"
+   },
+   "relax": {
+    "SC": 5,
+    "OBC": 3,
+    "PwBD": 10,
+    "esm": {
+     "type": "flat",
+     "years": 5
+    },
+    "reservedOnly": true
+   },
+   "checks": [
+    "The 5 extra years for ex-servicemen need at least 5 years of military service.",
+    "Upload a concept note of up to 2 pages about your past work and your plan."
+   ],
+   "notes": [
+    "The fee is ₹1,500 for Scientist E and F, and ₹2,000 for G and H. SC, ST, women, disabled people and ex-servicemen pay nothing.",
+    "People in government service can also apply on deputation, with a higher age limit. We show the direct recruitment rules.",
+    "Government staff must apply through their office with a no-objection certificate."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 16 November 2026"
+    },
+    "dates": {
+     "p": 10,
+     "t": "Closing date for submission of online application 17.01.2027"
+    },
+    "age": {
+     "p": 7,
+     "t": "Not exceeding 45 years for Direct Recruitment and 56 years for Deputation"
+    },
+    "relax": {
+     "p": 9,
+     "t": "Age relaxation for SC/OBC will be applicable only to posts reserved for these categories."
+    },
+    "edu": {
+     "p": 7,
+     "t": "or MD in any speciality / MDS/ MVSc from a recognised University"
+    },
+    "seats": {
+     "p": 2,
+     "t": "UR – 3; OBC – 2; SC – 1"
+    }
+   },
+   "posts": [
+    {
+     "id": "e",
+     "name": "Scientist-E (about ₹2,71,000 a month)",
+     "vacancies": 6,
+     "seats": {
+      "UR": 3,
+      "OBC": 2,
+      "SC": 1
+     },
+     "edu": {
+      "text": "Ph.D. in Life Sciences, Biotechnology, Chemistry, Pharmaceutical Sciences or a related subject, or MD, MDS or M.V.Sc.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-marine",
+         "msc-other",
+         "mtech",
+         "other"
+        ],
+        "needs": [
+         "You have a Ph.D. in one of the subjects in the notice (or in Chemical, Biomedical or Pharmaceutical Engineering), or an MD, MDS or M.V.Sc."
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 5 years of experience in a senior post after that degree, in research, a university or industry."
+     ]
+    },
+    {
+     "id": "f",
+     "name": "Scientist-F (about ₹2,88,000 a month)",
+     "vacancies": 2,
+     "seats": {
+      "UR": 2
+     },
+     "age": {
+      "max": 50,
+      "on": "2027-01-17"
+     },
+     "edu": {
+      "text": "Ph.D. in Life Sciences, Biotechnology, Chemistry, Pharmaceutical Sciences or a related subject, or MD, MDS or M.V.Sc.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-marine",
+         "msc-other",
+         "mtech",
+         "other"
+        ],
+        "needs": [
+         "You have a Ph.D. in one of the subjects in the notice (or in Chemical, Biomedical or Pharmaceutical Engineering), or an MD, MDS or M.V.Sc."
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 8 years of experience in a senior post after that degree, in research, a university or industry."
+     ],
+     "src": {
+      "age": {
+       "p": 5,
+       "t": "Not exceeding 50 years for Direct Recruitment and 56 years for Deputation"
+      },
+      "seats": {
+       "p": 5,
+       "t": "Number of posts – 2 (UR)"
+      },
+      "edu": {
+       "p": 5,
+       "t": "Minimum eight (8) years of post-qualification experience"
+      }
+     }
+    },
+    {
+     "id": "g",
+     "name": "Scientist-G, Head of the APEX Centre (about ₹3,17,000 a month)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "age": {
+      "max": 50,
+      "on": "2027-01-17"
+     },
+     "edu": {
+      "text": "Ph.D. in Life Sciences, Biotechnology, Chemistry, Pharmaceutical Sciences or a related subject, or MD, MDS or M.V.Sc.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-marine",
+         "msc-other",
+         "mtech",
+         "other"
+        ],
+        "needs": [
+         "You have a Ph.D. in one of the subjects in the notice (or in Chemical, Biomedical or Pharmaceutical Engineering), or an MD, MDS or M.V.Sc."
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 10 years of experience in a senior post after that degree, in research, a university or industry.",
+      "Your work led to products or technologies that were sold or put to use."
+     ],
+     "src": {
+      "age": {
+       "p": 4,
+       "t": "Not exceeding 50 years for Direct Recruitment and 58 years for Deputation"
+      },
+      "seats": {
+       "p": 4,
+       "t": "Number of posts – 1 (UR)"
+      },
+      "edu": {
+       "p": 4,
+       "t": "Minimum ten (10) years of post-qualification experience"
+      }
+     }
+    },
+    {
+     "id": "h",
+     "name": "Scientist-H, Dean of Clinical Research (about ₹3,99,000 a month)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "age": {
+      "max": 50,
+      "on": "2027-01-17"
+     },
+     "edu": {
+      "text": "MD in any speciality",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "other"
+        ],
+        "needs": [
+         "Your postgraduate degree is an MD."
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 12 years of experience in a senior post after that degree, in research, a university or industry."
+     ],
+     "src": {
+      "age": {
+       "p": 2,
+       "t": "Not exceeding 50 years for Direct Recruitment and 58 years for Deputation"
+      },
+      "seats": {
+       "p": 2,
+       "t": "Number of posts – 1 (UR)"
+      },
+      "edu": {
+       "p": 3,
+       "t": "MD in any speciality from a recognised University or Institute."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "org": "BRIC – Translational Health Science and Technology Institute (THSTI), Faridabad",
+   "level": "Central",
+   "state": "HR",
+   "kind": "Temporary (project work)",
+   "opens": "2027-01-08",
+   "closes": "2027-01-08",
+   "posted": "2026-12-28",
+   "apply": "https://thsti.res.in/en/Jobs",
+   "notice": "https://thsti.res.in/public/upload/news/1798459074img.pdf",
+   "relax": {
+    "none": true
+   },
+   "closesTime": "9:00 am",
+   "closesNote": "This is a walk-in test and interview at THSTI, NCR Biotech Science Cluster, Faridabad on 8 January 2027 at 9:00 am. Late comers are not let in.",
+   "id": "thsti-walkin-jan-08-2027",
+   "title": "Post-Doctoral Associate (walk-in)",
+   "vacancies": 1,
+   "age": {
+    "max": 40,
+    "on": "2027-01-08"
+   },
+   "notes": [
+    "The notice gives no extra years of age for any category.",
+    "The pay is ₹85,000 a month, paid every three months.",
+    "Bring your CV, original papers, one set of copies and a photo ID."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 28th December 2026"
+    },
+    "dates": {
+     "p": 4,
+     "t": "interview: 8th January 2027"
+    },
+    "age": {
+     "p": 4,
+     "t": "40 years"
+    },
+    "edu": {
+     "p": 4,
+     "t": "PhD (awarded) in Bioinformatics or Biotechnology or associated fields from a recognized University with atleast one (1) year of post-qualification research experience in the relevant field."
+    }
+   },
+   "posts": [
+    {
+     "id": "pda",
+     "name": "Post-Doctoral Associate (₹85,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. in Bioinformatics, Biotechnology or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine",
+         "msc-agri",
+         "mca",
+         "mtech",
+         "other"
+        ],
+        "needs": [
+         "You already hold a Ph.D. in Bioinformatics, Biotechnology or a related subject."
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 1 year of research experience after your Ph.D."
+     ]
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "merb-khasi-garo-professor-2027",
+   "title": "Assistant Professor / Lecturer in Khasi and Garo (government colleges)",
+   "org": "Meghalaya Education Recruitment Board, Shillong",
+   "level": "State",
+   "state": "ML",
+   "kind": "Regular job",
+   "vacancies": 9,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-10",
+   "closes": "2027-01-10",
+   "closesTime": "5:00 pm",
+   "closesNote": "Apply only online. The link stops at this time.",
+   "apply": "https://rpa.meghalaya.gov.in",
+   "notice": "https://megeducation.gov.in/edu_dept/notices_and_circulars/2026/KHASI%20&%20GARO%20MERB%20Advertisement.pdf",
+   "age": {
+    "max": 32,
+    "on": "2026-01-01",
+    "altExtra": 30,
+    "doubt": "There is no age limit for people already in Meghalaya Government service who joined within the age limit."
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5
+   },
+   "checks": [
+    "The seat table gives the Khasi posts to Garo people and the Garo posts to Khasi-Jaintia people. This looks unusual, so please ask.",
+    "You have 55% marks in your master’s degree. For SC and ST, 50% is enough."
+   ],
+   "notes": [
+    "The fee is ₹460. SC and ST people who live permanently in Meghalaya pay half.",
+    "People are called for the interview by marks, Ph.D., papers and teaching experience."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated Shillong, the 10th December 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "10th January 2027 at 5.00PM after which the link will be disabled"
+    },
+    "age": {
+     "p": 2,
+     "t": "Upper age limit is 32 years as on 01.01.2026"
+    },
+    "relax": {
+     "p": 2,
+     "t": "with usual relaxation of 5 years for SC/ST candidate"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Master's degree in Khasi/Garo with 55% marks"
+    },
+    "seats": {
+     "p": 1,
+     "t": "List of Post(s) & Reservation Roster as per State Reservation Policy"
+    }
+   },
+   "posts": [
+    {
+     "id": "garo",
+     "name": "Assistant Professor / Lecturer in Garo",
+     "vacancies": 5,
+     "seats": {
+      "ST": 4,
+      "SC": 1
+     },
+     "edu": {
+      "text": "Master’s degree in Garo",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "Your group fits: 4 seats are for Khasi-Jaintia people, and 1 is for other Scheduled Tribes or SC."
+     ]
+    },
+    {
+     "id": "khasi",
+     "name": "Assistant Professor / Lecturer in Khasi",
+     "vacancies": 4,
+     "seats": {
+      "ST": 4
+     },
+     "edu": {
+      "text": "Master’s degree in Khasi",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "Your group fits: all 4 seats are for Garo people."
+     ]
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "mpkv-cotton-project-2027",
+   "title": "Young Professional and Senior Research Fellow (cotton project)",
+   "org": "Mahatma Phule Krishi Vidyapeeth, Rahuri",
+   "level": "University",
+   "state": "MH",
+   "kind": "Contract (up to 31 March 2027)",
+   "vacancies": 8,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-18",
+   "closes": "2027-01-04",
+   "closesNote": "The form must reach the Cotton Breeder, Cotton Improvement Project, Rahuri by this date. Late post is not accepted.",
+   "apply": "https://mpkv.ac.in/",
+   "notice": "https://mpkv.ac.in/Uploads/AKMU/20261218_113332_83f59e549613b151df599d2c7c766b3e.pdf",
+   "age": {
+    "min": 21,
+    "max": 45,
+    "on": "2027-01-04"
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "The notice gives no date for counting age, so we used the last date to apply.",
+    "The notice gives no extra years of age for any category.",
+    "The work is full time at Rahuri, with travel for field trials. It may continue if the project has money."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date- 18/12/26"
+    },
+    "dates": {
+     "p": 1,
+     "t": "on or before 04/01/2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "The minimum age will be 21 years and maximum age 45 years for YP-II, SRF and YPI"
+    },
+    "edu": {
+     "p": 1,
+     "t": "B.Sc. (Agri.) or Diploma in Agriculture with minimum 3 year of field experience"
+    }
+   },
+   "posts": [
+    {
+     "id": "yp1",
+     "name": "Young Professional-I (₹30,000 a month)",
+     "vacancies": 6,
+     "edu": {
+      "text": "B.Sc. Agriculture, or a diploma in Agriculture with 3 years of field experience",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "bsc-agri"
+        ]
+       },
+       {
+        "need": "diploma",
+        "fields": [],
+        "maybe": [
+         "agri",
+         "other"
+        ],
+        "needs": [
+         "You have 3 years of field experience after your diploma."
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "Field work with cotton is preferred."
+     ]
+    },
+    {
+     "id": "yp2",
+     "name": "Young Professional-II (₹42,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.Sc. in Genetics and Plant Breeding, Plant Physiology or Agricultural Biotechnology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "M.Sc. in Genetics and Plant Breeding, Plant Physiology and Agril Biotechnology"
+      }
+     }
+    },
+    {
+     "id": "srf",
+     "name": "Senior Research Fellow (₹37,000 a month plus house rent)",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.Sc. in Entomology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-marine",
+         "msc-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "M.Sc. in Entomology"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "cutn-physical-education-guest-2027",
+   "title": "Guest Faculty, Physical Education and Sports",
+   "org": "Central University of Tamil Nadu, Thiruvarur",
+   "level": "University",
+   "state": "TN",
+   "kind": "Temporary (6 months)",
+   "vacancies": 7,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-21",
+   "closes": "2027-01-08",
+   "closesNote": "Email the signed form and all papers as one PDF to recruitmentteaching@cutn.ac.in.",
+   "apply": "https://cutn.ac.in/",
+   "notice": "https://cutn.ac.in/wp-content/uploads/2026/12/CUTN_Guest_Faculty_Advt_No_03_2026_Dept_of_PE_S_21122026.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "The pay is ₹1,500 a lecture, up to ₹50,000 a month."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 21 -12-2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "on or before 08-01-2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "the qualification for guest faculty shall be at par with the minimum qualification for Assistant Professors"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Post graduate degree in Physical Education (M.P.Ed./M.P.E.) with at least 55% marks"
+    }
+   },
+   "posts": [
+    {
+     "id": "guest",
+     "name": "Guest Faculty, Physical Education and Sports",
+     "vacancies": 7,
+     "edu": {
+      "text": "M.P.Ed. or M.P.E. (PG degree in Physical Education), with 55% marks",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other",
+         "msc-other",
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have passed NET, or have a Ph.D. that the UGC rules accept."
+     ]
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "iit-kharagpur-security-2027",
+   "title": "Assistant Security Officer and Security Inspector",
+   "org": "IIT Kharagpur",
+   "level": "Central",
+   "state": "WB",
+   "kind": "Regular job",
+   "vacancies": 7,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-16",
+   "closes": "2027-01-16",
+   "apply": "https://www.iitkgp.ac.in/",
+   "notice": "https://www.iitkgp.ac.in/assets/uploads/ntp/1797491290_AdvtR_17_2026.pdf",
+   "age": {
+    "max": 30,
+    "on": "2027-01-16"
+   },
+   "relax": {
+    "unclear": true,
+    "unclearWomen": true
+   },
+   "needs": [
+    "You have 3 years of experience in this kind of work.",
+    "You are physically fit and active, as security work needs."
+   ],
+   "checks": [
+    "An ex-serviceman with a gun licence is preferred."
+   ],
+   "notes": [
+    "The fee is ₹500. SC, ST, disabled people and women pay ₹250.",
+    "The institute may also give women a higher age limit.",
+    "Government staff need a no-objection certificate by the written test."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated December 16, 2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "are required to apply online … on or before 16-01-2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Maximum age limit: Not exceeding 30 years."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age relaxation is applicable as per Government of India norms."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Bachelor Degree with minimum 3 years of relevant experience."
+    }
+   },
+   "posts": [
+    {
+     "id": "aso",
+     "name": "Assistant Security Officer Grade-II (₹35,400 to ₹1,12,400)",
+     "vacancies": 4,
+     "seats": {
+      "UR": 2,
+      "OBC": 1,
+      "EWS": 1
+     },
+     "edu": {
+      "text": "Degree in any subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     },
+     "needs": [
+      "You can ride a motorcycle or drive a light vehicle, and handle firearms."
+     ]
+    },
+    {
+     "id": "si",
+     "name": "Security Inspector (₹21,700 to ₹69,100)",
+     "vacancies": 3,
+     "seats": {
+      "UR": 1,
+      "OBC": 1,
+      "EWS": 1
+     },
+     "age": {
+      "max": 25,
+      "on": "2027-01-16"
+     },
+     "edu": {
+      "text": "12th pass",
+      "anyOf": [
+       {
+        "need": "12",
+        "fields": "any"
+       }
+      ]
+     },
+     "src": {
+      "age": {
+       "p": 1,
+       "t": "Maximum age limit: Not exceeding 25 years."
+      },
+      "edu": {
+       "p": 1,
+       "t": "Higher Secondary (10+2) pass with minimum 3 years' experience in relevant field."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "iit-bhubaneswar-rep-2027",
+   "title": "Office Staff, Junior Engineer, Accounts Head and other posts",
+   "org": "IIT Bhubaneswar Research and Entrepreneurship Park",
+   "level": "Central",
+   "state": "OD",
+   "kind": "Contract (1 year)",
+   "vacancies": 6,
+   "opens": "2026-12-24",
+   "closes": "2027-01-04",
+   "closesTime": "midnight",
+   "apply": "https://rep.iitbbs.ac.in/",
+   "notice": "https://rep.iitbbs.ac.in/wp-content/uploads/2026/12/IITBBS_REP_Recruitment_Dec-2026.pdf",
+   "age": {
+    "max": 45,
+    "on": "2027-01-04"
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "The notice gives no date for counting age, so we used the last date to apply.",
+    "The notice gives no extra years of age for any category.",
+    "The form is an online Google form. Its link is in the notice."
+   ],
+   "src": {
+    "dates": {
+     "p": 3,
+     "t": "The opening date for submission of online applications is [24.12.2026] and the closing date is [04.01.2027] (midnight)."
+    },
+    "age": {
+     "p": 1,
+     "t": "Upper age Limit: 45 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "MBA/PGDM/PGDBA/MTech/BTech or postgraduate degree in management"
+    }
+   },
+   "posts": [
+    {
+     "id": "mts",
+     "name": "Multi-Tasking Staff (₹20,000 a month)",
+     "vacancies": 1,
+     "age": {
+      "max": 30,
+      "on": "2027-01-04"
+     },
+     "edu": {
+      "text": "10th pass",
+      "anyOf": [
+       {
+        "need": "10"
+       }
+      ]
+     },
+     "checks": [
+      "New people can apply. Basic computer knowledge helps."
+     ],
+     "src": {
+      "age": {
+       "p": 2,
+       "t": "Upper age Limit: 30 years"
+      },
+      "edu": {
+       "p": 2,
+       "t": "Class 10 pass or equivalent from a recognised board."
+      }
+     }
+    },
+    {
+     "id": "admin",
+     "name": "Accounts and Admin Executive (₹30,000 a month)",
+     "vacancies": 1,
+     "age": {
+      "max": 35,
+      "on": "2027-01-04"
+     },
+     "edu": {
+      "text": "Degree in any subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     },
+     "needs": [
+      "You have 1 year of experience in administration or office work."
+     ],
+     "src": {
+      "age": {
+       "p": 2,
+       "t": "Upper age Limit: 35 years"
+      },
+      "edu": {
+       "p": 2,
+       "t": "Bachelor’s degree in any discipline from a recognised institution."
+      }
+     }
+    },
+    {
+     "id": "je",
+     "name": "Junior Engineer (₹30,000 a month)",
+     "vacancies": 1,
+     "age": {
+      "max": 38,
+      "on": "2027-01-04"
+     },
+     "edu": {
+      "text": "Diploma or B.E./B.Tech in Civil, Mechanical, Electrical or a related branch",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec"
+        ],
+        "maybe": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ]
+       },
+       {
+        "need": "diploma",
+        "fields": [
+         "civil",
+         "mech",
+         "elec"
+        ],
+        "maybe": [
+         "eee",
+         "ece",
+         "instr",
+         "auto",
+         "cs",
+         "chem"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 1 year of technical, site or laboratory experience."
+     ],
+     "src": {
+      "age": {
+       "p": 2,
+       "t": "Upper age Limit: 38 years"
+      },
+      "edu": {
+       "p": 2,
+       "t": "Diploma or B.E./B.Tech in Civil, Mechanical, Electrical or relevant engineering discipline"
+      }
+     }
+    },
+    {
+     "id": "accounts",
+     "name": "Accounts Head (₹45,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "CA Inter, M.Com., MBA (Finance) or a similar PG degree",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mcom",
+         "mba-fin",
+         "ca-cma"
+        ]
+       },
+       {
+        "need": "12",
+        "fields": "any",
+        "needs": [
+         "You have passed CA Inter."
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 5 years of experience in accounts, finance, tax or audit."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "CA Inter or M.Com/MBA (Finance) or equivalent relevant postgraduate qualification."
+      }
+     }
+    },
+    {
+     "id": "programs",
+     "name": "Programs and Operations Head (₹50,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBA, PGDM, M.Tech, B.Tech or a PG degree in management, engineering or public administration",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-hr",
+         "mba-fin",
+         "mba-mktg",
+         "mba-other",
+         "mtech"
+        ],
+        "maybe": [
+         "ma-other",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 5 years of experience in running programmes, operations or start-up support."
+     ]
+    },
+    {
+     "id": "incubation",
+     "name": "Incubation and Partnership Head (₹65,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBA, PGDM, M.Tech, B.Tech or a PG degree in management or engineering",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-hr",
+         "mba-fin",
+         "mba-mktg",
+         "mba-other",
+         "mtech"
+        ],
+        "maybe": [
+         "ma-other",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 5 years of experience in start-up support, industry partnerships or innovation work."
+     ]
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "nfsu-goa-assistant-professor-2027",
+   "title": "Assistant Professor (Forensic Science, Cyber Security, IT and AI)",
+   "org": "National Forensic Sciences University, Goa Campus",
+   "level": "University",
+   "state": "GA",
+   "kind": "Contract (11 months, can be extended)",
+   "vacancies": 5,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-04",
+   "closes": "2027-01-11",
+   "closesNote": "Fill the online form by this date. The interview is on 21 January 2027 at the Goa campus, Ponda. Both dates were moved: the first last date was 30.12.2026.",
+   "apply": "https://www.nfsu.ac.in/career",
+   "notice": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/Advt%20AP%202027.pdf",
+   "extraNotice": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/Corrigendum%20date%20change.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "The pay is ₹90,000 a month with a Ph.D. If no such person is found, people with NET may get ₹75,000, and others with a master’s degree ₹68,000.",
+    "The number of posts can change."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 04/12/2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "the last date for submission of online applications has also been extended up to 11.01.2027 (Monday)",
+     "u": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/Corrigendum%20date%20change.pdf"
+    },
+    "age": {
+     "p": 3,
+     "t": "The Experience and Essential Qualification will be reckoned as on date of walk-in-interview."
+    },
+    "edu": {
+     "p": 2,
+     "t": "Ph.D. in relevant/allied discipline with first class in preceding degree"
+    }
+   },
+   "posts": [
+    {
+     "id": "ap",
+     "name": "Assistant Professor (contract)",
+     "vacancies": 5,
+     "edu": {
+      "text": "Ph.D. or a first class master’s degree in Forensic Science, Computer Science, Cyber Security, AI or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "mca",
+         "mtech",
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have first class or 60% marks in your master’s degree. A Ph.D. comes first, then NET."
+     ]
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "igntu-tribal-study-staff-2027",
+   "title": "Research Assistant and Field Investigator (study of tribal groups)",
+   "org": "Indira Gandhi National Tribal University, Amarkantak",
+   "level": "University",
+   "state": "MP",
+   "kind": "Temporary (project work)",
+   "vacancies": 5,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "posted": "2026-12-11",
+   "closes": "2027-01-06",
+   "closesTime": "5:00 pm",
+   "closesNote": "Email the form, CV and papers as one PDF to charles.varghese@igntu.ac.in. Use a separate form for each post.",
+   "apply": "https://www.igntu.ac.in/",
+   "notice": "https://portal.igntu.ac.in/upload/notices/Recruitment_Notice/461cc641-6428-4a5d-872e-260507b51708.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "You have 55% marks in your PG degree. SC, ST, OBC and disabled people get some relief in marks.",
+    "You can travel a lot and stay in remote tribal areas of Madhya Pradesh."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 11 /12 /2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "The last date for receipt of applications is 06 January 2027 (5:00 PM)."
+    },
+    "age": {
+     "p": 2,
+     "t": "Mere fulfilment of the eligibility criteria does not entitle a candidate to be called for the interview."
+    },
+    "edu": {
+     "p": 2,
+     "t": "Post-Graduate degree in Sociology / Social Work / Anthropology /Demography/ other Social Sciences / Humanities / Media Studies / Tribal Studies or a related discipline"
+    }
+   },
+   "posts": [
+    {
+     "id": "fi",
+     "name": "Field Investigator (₹20,000 a month, 3 months)",
+     "vacancies": 3,
+     "edu": {
+      "text": "PG degree in Sociology, Social Work, Anthropology, another social science, Humanities or Media Studies",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-sociology",
+         "msw"
+        ],
+        "maybe": [
+         "ma-other",
+         "econ",
+         "ma-hindi",
+         "ma-english",
+         "msc-other",
+         "other"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "ra",
+     "name": "Research Assistant (₹37,000 a month, 6 to 10 months)",
+     "vacancies": 2,
+     "edu": {
+      "text": "PG degree in Sociology, Social Work, Anthropology, another social science, Humanities or Media Studies",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-sociology",
+         "msw"
+        ],
+        "maybe": [
+         "ma-other",
+         "econ",
+         "ma-hindi",
+         "ma-english",
+         "msc-other",
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You also have a Ph.D., M.Phil., UGC-NET or JRF."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "minimum of 55% marks (or equivalent grade), AND Ph.D. / M.Phil. / UGC-NET / JRF in a relevant subject."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
   }
  ]
 }
