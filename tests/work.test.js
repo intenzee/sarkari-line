@@ -41,3 +41,8 @@ test("the main kind of work is the one with the most seats", () => {
   const posts = [{ name: "Peon", vacancies: 3 }, { name: "Constable", vacancies: 90 }];
   assert.equal(mainWork({ title: "Several posts", posts }), "police");
 });
+
+test("less common post names land in a sensible group", () => {
+  for (const [name, id] of [["Anganwadi Worker", "social"], ["Hindi Translator", "officer"], ["Research Associate I", "science"], ["Multi Tasking Staff", "helper"], ["Deputy Commandant (Pilot)", "police"], ["Contract Radiologist", "doctor"], ["Personal Assistant", "clerk"]]) assert.ok(workOf(job(name)).includes(id), name);
+  assert.ok(!workOf(job("Medical Physicist")).includes("doctor"));
+});
