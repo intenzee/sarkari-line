@@ -125848,6 +125848,1776 @@
    "checkedOn": "2026-12-30",
    "opens": null,
    "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "jipmer-karaikal-capable-pts3-2027",
+   "title": "Project Technical Support III, medical teaching study (Karaikal)",
+   "org": "JIPMER, Puducherry",
+   "level": "Central",
+   "state": "PY",
+   "kind": "Contract (up to 31 December 2027, can be extended)",
+   "posted": "2026-12-16",
+   "closes": "2027-01-04",
+   "closesTime": "5:00 pm",
+   "closesNote": "Email the filled form, CV and papers as one PDF to niraipathicmr@gmail.com.",
+   "apply": "https://jipmer.edu.in",
+   "age": {
+    "max": 35,
+    "on": "2027-01-04"
+   },
+   "language": {
+    "name": "Tamil",
+    "states": [
+     "TN",
+     "PY"
+    ],
+    "text": "You can speak and write Tamil and English for work."
+   },
+   "notes": [
+    "The pay is ₹30,800 a month.",
+    "There is a written test, a skill test and an interview.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 16.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "The last date for sending complete applications by email up to 5 pm on 04.01.2027."
+    },
+    "age": {
+     "p": 2,
+     "t": "Maximum Age Limit: 35 years (as on last date of receipt of applications)"
+    },
+    "edu": {
+     "p": 2,
+     "t": "Three-year graduate degree in a relevant subject/field (e.g., Life Sciences, Public Health, Statistics, Social Sciences or related discipline) with three years of post-qualification experience in a relevant field"
+    },
+    "language": {
+     "p": 2,
+     "t": "Working proficiency in English and Tamil"
+    },
+    "extra": {
+     "p": 2,
+     "t": "Four-year graduate degree in Engineering / Information Technology / Computer Science or an equivalent relevant discipline"
+    }
+   },
+   "notice": "https://jipmer.edu.in/sites/default/files/PTSIII_adv_ICMR_JIPM%20Karaikal_Dr%20Niraimathi.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Technical Support III",
+     "vacancies": 1,
+     "edu": {
+      "text": "Postgraduate degree in Public Health, Statistics, Data Science, Computer Science, Life Sciences or a related subject, or a 4-year engineering or IT degree, or a 3-year degree in a related subject with 3 years of experience",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "stats",
+         "mca"
+        ],
+        "maybe": [
+         "msc-other",
+         "msc-marine",
+         "msw",
+         "ma-sociology",
+         "mtech",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs"
+        ],
+        "maybe": [
+         "eng-ece",
+         "eng-eee",
+         "eng-instr",
+         "eng-other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio",
+         "bsc-stats",
+         "bsc-biotech"
+        ],
+        "maybe": [
+         "ba-social",
+         "bsw",
+         "bca",
+         "nursing",
+         "bsc-home",
+         "ba-econ"
+        ],
+        "needs": [
+         "You have 3 years of experience in research, data or project work after your degree."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "jipmer-india-ems-pts3-2027",
+   "title": "Project Technical Support III, emergency care study",
+   "org": "JIPMER, Puducherry",
+   "level": "Central",
+   "state": "PY",
+   "kind": "Contract (6 months, up to 1 year 3 months)",
+   "posted": "2026-12-21",
+   "closes": "2027-01-05",
+   "closesTime": "4:30 pm",
+   "closesNote": "Email the filled form, CV and papers as one PDF to indiaemsrecruitmentpondicherry@gmail.com.",
+   "apply": "https://jipmer.edu.in",
+   "age": {
+    "max": 35,
+    "on": "2027-01-05"
+   },
+   "language": {
+    "name": "Tamil",
+    "states": [
+     "TN",
+     "PY"
+    ],
+    "text": "You can speak, read and write Tamil and English well."
+   },
+   "needs": [
+    "You have a two-wheeler and a valid driving licence."
+   ],
+   "notes": [
+    "The pay is ₹33,600 a month.",
+    "There is a written test and an interview.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 21/12/2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "The last date for sending complete applications by email up to 4:30 PM on 05/01/2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "Maximum Age Limit: Up to 35 years (as on last date of receipt of applications)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "MPH (Master’s in Public Health)"
+    },
+    "language": {
+     "p": 1,
+     "t": "Good command over Tamil and English- Speaking, Reading and Writing."
+    },
+    "extra": {
+     "p": 1,
+     "t": "Two-wheeler with Valid Driving License is mandatory."
+    }
+   },
+   "notice": "https://jipmer.edu.in/sites/default/files/PTS-III_Advertisement.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Technical Support III",
+     "vacancies": 1,
+     "edu": {
+      "text": "MPH (Master of Public Health)",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "other"
+        ],
+        "needs": [
+         "Your postgraduate degree is an MPH."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "none": true
+   },
+   "id": "panjab-university-gym-trainer-2027",
+   "title": "Gym Trainer for men (walk-in)",
+   "org": "Panjab University, Chandigarh",
+   "level": "University",
+   "state": "CH",
+   "kind": "Contract (89 days, can be extended)",
+   "posted": "2026-12-09",
+   "closes": "2027-01-04",
+   "closesTime": "9:30 am",
+   "closesNote": "Report at the Directorate of Sports, Panjab University, Sector 14 by this time. The interview starts at 11:30 am.",
+   "apply": "https://jobs.puchd.ac.in/",
+   "age": {
+    "unstated": "The notice only says age is as per Panjab University rules, so please ask before you go."
+   },
+   "checks": [
+    "The notice says “01 for Men”. Please ask if women can also apply."
+   ],
+   "notes": [
+    "The pay is ₹31,982 a month.",
+    "You work 8 hours a day, 6 days a week.",
+    "Bring your application, original papers and one set of copies."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 09/12/26"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Walk-in-interview will be held on 04.01.2027 at 11:30 AM"
+    },
+    "age": {
+     "p": 1,
+     "t": "As per Panjab University rules."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Having Graduation from any recognized University;"
+    },
+    "extra": {
+     "p": 1,
+     "t": "One year Diploma from NIS in the game of Weight Lifting."
+    }
+   },
+   "notice": "https://jobs.puchd.ac.in/includes/jobs/2026/20261210090433-20261209164420-scan20261209164109.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Gym Trainer",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree in any subject with national level lifting and gym experience, or a one-year NIS diploma in weightlifting",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "You played weightlifting, powerlifting or best physique at junior national level or above, and have 3 years of experience as a gym trainer. Or you have a one-year NIS diploma in weightlifting."
+        ]
+       },
+       {
+        "need": "diploma",
+        "fields": [],
+        "maybe": [
+         "other"
+        ],
+        "needs": [
+         "Your diploma is the one-year NIS diploma in weightlifting."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "unclear": true
+   },
+   "id": "iari-lemon-pummelo-yp2-2027",
+   "title": "Young Professional-II, lemon and pummelo project (walk-in)",
+   "org": "ICAR – Indian Agricultural Research Institute, New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Temporary (project work)",
+   "closes": "2027-01-04",
+   "closesTime": "9:30 am",
+   "closesNote": "Report at the Division of Fruits and Horticultural Technology, IARI, Pusa Campus, New Delhi. Nobody is interviewed after 10:30 am.",
+   "apply": "https://iari.res.in/",
+   "age": {
+    "max": 35,
+    "F": {
+     "max": 40
+    },
+    "on": "2027-01-04"
+   },
+   "checks": [
+    "The notice does not say on which day age is counted. We used the interview day.",
+    "Email only the filled bio-data form to rmsharma345@gmail.com before the interview day."
+   ],
+   "notes": [
+    "The pay is ₹42,000 a month.",
+    "If you have a job, bring a no objection certificate from your employer.",
+    "The contract is up to 31 March 2027 and can be extended."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "The interview will be held physically on 04.01.2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Maximum 35 years for men and 40 years for women"
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age relaxation for SC/ST/ OBC as per Govt. of India/ICAR rules"
+    },
+    "edu": {
+     "p": 1,
+     "t": "M. Sc. with Fruit Science/ Horticulture (with specialization in fruit crops)."
+    }
+   },
+   "notice": "https://iari.res.in/files/jobs/YP_II_Fruits_Horticultural_Technology_15122026.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Young Professional-II",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.Sc. in Fruit Science, or in Horticulture with fruit crops",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-agri"
+        ],
+        "maybe": [
+         "msc-other"
+        ],
+        "needs": [
+         "Your M.Sc. is in Fruit Science, or in Horticulture with fruit crops."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "unclear": true
+   },
+   "id": "iim-raipur-gynaecologist-2027",
+   "title": "Gynaecologist (part-time)",
+   "org": "IIM Raipur",
+   "level": "Central",
+   "state": "CG",
+   "posted": "2026-12-15",
+   "closes": "2027-01-04",
+   "closesTime": "11:59 pm",
+   "apply": "https://iimraipur.ac.in/non-faculty-positions/",
+   "kind": "Part-time contract (2 years, can be extended)",
+   "age": {
+    "max": 45,
+    "on": "2027-01-04"
+   },
+   "needs": [
+    "At least 55% marks in this degree.",
+    "You are registered with the National Medical Commission or a State Medical Council.",
+    "You have 5 years of clinical experience after this degree."
+   ],
+   "notes": [
+    "The pay is ₹5,500 a visit, for 2 visits a week of 1 hour each."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 15.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before 04 January 2027, up to 11:59 pm"
+    },
+    "age": {
+     "p": 1,
+     "t": "Not exceeding 45 years as on the closing date for receipt of applications."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age is relaxable for SC / ST / OBC / PwBD candidates as per Government of India rules"
+    },
+    "edu": {
+     "p": 1,
+     "t": "MBBS with MD/MS/DNB/DGO in Obstetrics & Gynaecology recognised by MCI/NMC"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Minimum 55% marks in the qualifying degree."
+    }
+   },
+   "notice": "https://iimraipur.ac.in/wp-content/uploads/2026/12/Advertisement_Gynaecologist.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Gynaecologist (part-time)",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBBS with MD, MS, DNB or DGO in Obstetrics and Gynaecology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "other"
+        ],
+        "needs": [
+         "Your postgraduate medical degree or DGO is in Obstetrics and Gynaecology."
+        ],
+        "degreeFields": [
+         "mbbs"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "unclear": true
+   },
+   "id": "iim-raipur-psychological-counsellor-2027",
+   "title": "Psychological Counsellor (part-time)",
+   "org": "IIM Raipur",
+   "level": "Central",
+   "state": "CG",
+   "posted": "2026-12-15",
+   "closes": "2027-01-04",
+   "closesTime": "11:59 pm",
+   "apply": "https://iimraipur.ac.in/non-faculty-positions/",
+   "kind": "Part-time contract (2 years, can be extended)",
+   "age": {
+    "max": 40,
+    "on": "2027-01-04"
+   },
+   "needs": [
+    "First class in the master's degree or M.Phil. This is not asked of people with a Ph.D.",
+    "You have 2 years of counselling experience after this degree, with groups and with single people."
+   ],
+   "notes": [
+    "The pay is ₹3,000 a visit, for 4 days a week of 2 hours each."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 15.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before 04 January 2027, up to 11:59 pm"
+    },
+    "age": {
+     "p": 1,
+     "t": "Not exceeding 40 years as on the closing date for receipt of applications."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age is relaxable for SC / ST / OBC / PwBD candidates as per Government of India rules"
+    },
+    "edu": {
+     "p": 1,
+     "t": "M.A./M.Sc. in Psychology/Clinical Psychology with 1st Class"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Minimum two years of relevant post-qualification experience"
+    }
+   },
+   "notice": "https://iimraipur.ac.in/wp-content/uploads/2026/12/Advertisement_Psychological_Counsellor.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Psychological Counsellor (part-time)",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.A. or M.Sc., M.Phil. or Ph.D. in Psychology or Clinical Psychology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other",
+         "msc-other"
+        ],
+        "needs": [
+         "Your degree is in Psychology or Clinical Psychology."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "unclear": true
+   },
+   "id": "iim-raipur-staff-nurse-2027",
+   "title": "Staff Nurse",
+   "org": "IIM Raipur",
+   "level": "Central",
+   "state": "CG",
+   "posted": "2026-12-15",
+   "closes": "2027-01-04",
+   "closesTime": "11:59 pm",
+   "apply": "https://iimraipur.ac.in/non-faculty-positions/",
+   "kind": "Contract (2 years, can be extended)",
+   "age": {
+    "max": 30,
+    "on": "2027-01-04"
+   },
+   "needs": [
+    "You are registered with a nursing council.",
+    "You have 3 years of experience in a recognised hospital after this course."
+   ],
+   "notes": [
+    "The pay is ₹25,000 a month.",
+    "The work is from 9:00 am to 5:30 pm at the campus medical centre.",
+    "Ex-servicemen and EWS candidates also get extra years as per rules."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 15.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before 04 January 2027, up to 11:59 pm"
+    },
+    "age": {
+     "p": 1,
+     "t": "Not exceeding 30 years as on the closing date for receipt of applications."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age relaxation shall be applicable as per Government of India rules in force for SC / ST / OBC / PwD / Ex-Servicemen / EWS candidates"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Pass in the examination conducted by the Nursing Council with a three-year course in General Nursing and Midwifery; OR Bachelor of Science (B.Sc.) in Nursing"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Minimum three years of post-qualification experience"
+    }
+   },
+   "notice": "https://iimraipur.ac.in/wp-content/uploads/2026/12/Advertisement_Staff_Nurse.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Staff Nurse",
+     "vacancies": 1,
+     "edu": {
+      "text": "12th pass with a 3-year GNM course, or B.Sc. Nursing",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "nursing"
+        ],
+        "needs": [
+         "Your course is the 3-year GNM course, and you passed 12th."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "nursing"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "none": true
+   },
+   "id": "cci-delhi-it-consultant-2027",
+   "title": "Consultant, Information Technology (walk-in)",
+   "org": "Cement Corporation of India (CCI)",
+   "level": "PSU",
+   "state": "DL",
+   "kind": "Contract (1 year, up to 4 years)",
+   "closes": "2027-01-04",
+   "closesTime": "12:00 noon",
+   "closesNote": "This is a walk-in interview at Core-V, SCOPE Complex, 7 Lodhi Road, New Delhi 110003. Reach by 10:00 am. Nobody is let in after 12:00 noon.",
+   "apply": "https://www.cciltd.in/",
+   "age": {
+    "max": 45,
+    "on": "2027-01-04",
+    "notCompleted": true
+   },
+   "needs": [
+    "You have 5 years of experience in the IT or software industry after this degree.",
+    "Your degree was full time."
+   ],
+   "notes": [
+    "The pay is decided by talks and can grow by 5% a year.",
+    "No age relaxation is mentioned for any category.",
+    "Bring your resume, original certificates and one signed copy of each."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Candidates reporting after 12:00 Noon on 04.01.2027 (Monday) will not be entertained"
+    },
+    "age": {
+     "p": 1,
+     "t": "Candidate must be less than 45 years of age as on the date of interview."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Full time Engineering (B.E./B. Tech.) Degree in any one of the following: 1) Computer Science 2) Information Technology"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Minimum 05 years of post- qualification experience in IT/software industry."
+    }
+   },
+   "notice": "https://www.cciltd.in/UserFiles/files/Advertisement%20-%20Consultant%20(IT)(1).pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Consultant (Information Technology)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Full-time B.E./B.Tech in Computer Science or Information Technology",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "npc-delhi-senior-professional-142-2026",
+   "title": "Senior Professional (surveys and studies)",
+   "org": "National Productivity Council, New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (1 year)",
+   "posted": "2026-12-21",
+   "closes": "2027-01-04",
+   "closesTime": "3:00 pm",
+   "closesNote": "Email the filled form, signed copies and a photo to npc036902@gmail.com. Write the post code IE/01 in the subject.",
+   "apply": "https://npcindia.gov.in/",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "You have 3 years of experience in research, evaluation studies and field surveys.",
+    "You can use computers well."
+   ],
+   "checks": [
+    "The notice asks for a strong academic record but gives no minimum marks."
+   ],
+   "notes": [
+    "The pay is ₹48,000 to ₹70,000 a month, based on experience.",
+    "You must bring your own laptop."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated 21.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before 04/01/2027 by 3:00 pm"
+    },
+    "age": {
+     "p": 1,
+     "t": "Eligibility Criteria"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Postgraduate degree from a government-recognized University/Institution with a strong academic record."
+    },
+    "extra": {
+     "p": 1,
+     "t": "3-5 years minimum experience in conducting research, evaluation study and field survey / data collection."
+    }
+   },
+   "notice": "https://npcindia.gov.in/api/v1/careers/files/career_20261221121311_99dacdc342ef479fafdc9b5073620c3f.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Senior Professional",
+     "vacancies": 1,
+     "edu": {
+      "text": "Postgraduate degree in any subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any"
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "none": true
+   },
+   "id": "angrau-pulivendula-medical-officer-2027",
+   "title": "Medical Officer, part-time (walk-in)",
+   "org": "Agricultural College, Pulivendula (ANGRAU)",
+   "level": "University",
+   "state": "AP",
+   "kind": "Contract (11 months)",
+   "posted": "2026-12-23",
+   "closes": "2027-01-04",
+   "closesTime": "10:30 am",
+   "closesNote": "The interview is at the Agricultural College, APCARL Building, Pulivendula.",
+   "apply": "https://angrau.ac.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "The notice names only MBBS. Please ask about medical council registration."
+   ],
+   "notes": [
+    "The pay is ₹25,000 a month.",
+    "Bring your bio-data, a photo, original papers and one set of copies."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 23.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "04.01.2027, 10.30 AM"
+    },
+    "age": {
+     "p": 1,
+     "t": "Part time Medical Officer"
+    },
+    "edu": {
+     "p": 1,
+     "t": "MBBS"
+    }
+   },
+   "notice": "https://angrau.ac.in/UPLOADS/CareersPDFs/PTMO_AG_PVDL.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Part-time Medical Officer",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBBS",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "mbbs"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "assam-university-iks-english-associate-2027",
+   "title": "Project Associate, Sanskrit and English literature project",
+   "org": "Assam University, Silchar",
+   "level": "University",
+   "state": "AS",
+   "kind": "Contract (7 months, up to 12 months)",
+   "posted": "2026-12-22",
+   "closes": "2027-01-04",
+   "closesNote": "Email your CV, a photo and scanned papers to anindya.syam.choudhury@aus.ac.in.",
+   "apply": "https://www.aus.ac.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "At least 55% marks in this degree. The notice allows relief as per government rules.",
+    "You have NET, NESET or a Ph.D. in the subject.",
+    "You know English, Sanskrit and Sanskrit poetics, Indology and comparative literature, and MS Office."
+   ],
+   "notes": [
+    "The pay is ₹38,000 a month."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 22.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "no later than January 4, 2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "Essential Qualification:"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Postgraduate in any Humanities discipline with a minimum of 55% marks (relaxable as per GoI rules) with NET/NESET/PhD in the relevant subject"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Knowledge of English, Sanskrit and Sanskrit Poetics, Indology and Comparative Literature"
+    }
+   },
+   "notice": "https://www.aus.ac.in/wp-content/uploads/2026/12/Advertisement.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Associate",
+     "vacancies": 1,
+     "edu": {
+      "text": "Postgraduate degree in any humanities subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-english",
+         "ma-hindi"
+        ],
+        "maybe": [
+         "ma-other",
+         "ma-sociology"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "iit-kanpur-project-executive-officer-251-2026",
+   "title": "Project Executive Officer (media and social media)",
+   "org": "IIT Kanpur",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (1 year, can be extended)",
+   "closes": "2027-01-04",
+   "closesNote": "Email your resume and certificates to hr@c3ihub.iitk.ac.in. Write the post name and advertisement number in the subject.",
+   "apply": "https://www.iitk.ac.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "checks": [
+    "The notice says 3 to 5 years of media or content work is desired."
+   ],
+   "notes": [
+    "The pay scale is ₹50,400 to ₹1,26,000 a month.",
+    "The work is in Delhi NCR."
+   ],
+   "src": {
+    "dates": {
+     "p": 7,
+     "t": "by, 04 Jan 2027."
+    },
+    "age": {
+     "p": 3,
+     "t": "Eligibility"
+    },
+    "edu": {
+     "p": 3,
+     "t": "Bachelor’s/Master’s degree in Journalism, Mass Communication, Public Relations, Digital Media, or relevant disciplines."
+    }
+   },
+   "notice": "https://www.iitk.ac.in/dord/project/dir-peo-24-12-26.html",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Executive Officer",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree or master's in Journalism, Mass Communication, Public Relations, Digital Media or a related subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "journalism"
+        ],
+        "maybe": [
+         "ba",
+         "bba"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other",
+         "mba-mktg",
+         "other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "SC": 5,
+    "ST": 5
+   },
+   "id": "angrau-naira-lady-physical-director-2027",
+   "title": "Lady Physical Director (walk-in)",
+   "org": "Agricultural College, Naira (ANGRAU)",
+   "level": "University",
+   "state": "AP",
+   "kind": "Contract (11 months)",
+   "closes": "2027-01-05",
+   "closesTime": "9:30 am",
+   "closesNote": "Register at the Associate Dean's office, Agricultural College, Naira 532185, Srikakulam before this time. The interview is at 10:30 am.",
+   "apply": "https://angrau.ac.in",
+   "age": {
+    "max": 40,
+    "on": "2027-01-05",
+    "doubt": "The notice also prints a limit of 35 for men, but the post is Lady Physical Director. It does not say on which day age is counted."
+   },
+   "needs": [
+    "You are a woman. The post is named Lady Physical Director.",
+    "First class in your bachelor's degree, which was 4 or 5 years long. The notice lists NET for people with 3-year degrees in basic sciences, so please ask if your degree was 3 years.",
+    "You have 2 years of teaching or research experience."
+   ],
+   "notes": [
+    "The pay is ₹38,000 a month, or ₹43,000 with a Ph.D.",
+    "The job ends early if a regular person is appointed.",
+    "Bring the filled form, original papers and one set of copies."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "10.30 AM on Dt.05.01.2027 (Tuesday)"
+    },
+    "age": {
+     "p": 1,
+     "t": "40 years for Women (45 years for SC/ST candidates)"
+    },
+    "relax": {
+     "p": 1,
+     "t": "40 years for Women (45 years for SC/ST candidates)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Master’s Degree in relevant subject."
+    },
+    "extra": {
+     "p": 1,
+     "t": "2 years of teaching/research experience."
+    }
+   },
+   "notice": "https://angrau.ac.in/UPLOADS/CareersPDFs/LadyPD_Naira.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Lady Physical Director",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master's degree in Physical Education",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "other",
+         "ma-other"
+        ],
+        "needs": [
+         "Your master's degree is in Physical Education (M.P.Ed.)."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "none": true
+   },
+   "id": "vjti-electronics-adhoc-faculty-2027",
+   "title": "Ad-hoc Faculty for diploma courses, electronics and computer (walk-in)",
+   "org": "VJTI, Mumbai",
+   "level": "State",
+   "state": "MH",
+   "kind": "Temporary (5 months)",
+   "posted": "2026-12-28",
+   "closes": "2027-01-05",
+   "closesTime": "10:30 am",
+   "closesNote": "Report at the Electrical Engineering HoD office, 1st floor, VJTI, Matunga East, Mumbai 400019.",
+   "apply": "https://vjti.ac.in/",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "checks": [
+    "The notice does not say how many posts there are, or the minimum marks."
+   ],
+   "notes": [
+    "The pay a month is ₹45,000 to ₹55,000 with a B.Tech, ₹55,000 to ₹65,000 with a master's, and ₹70,000 to ₹80,000 with a Ph.D.",
+    "Bring the filled form, your CV and all original papers."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date:28th December, 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "05.01.2027 Tuesday 10.30 am"
+    },
+    "age": {
+     "p": 1,
+     "t": "Qualified Candidates will be interviewed by Department level Committee at Electrical Engg. department."
+    },
+    "edu": {
+     "p": 1,
+     "t": "M.A./ M.Sc./ M.E./ M. Tech Ad-hoc Faculty"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Electronics Engineering, EXTC, Computer"
+    }
+   },
+   "notice": "https://vjti.ac.in/wp-content/uploads/2026/12/Walk-In-Interview-Adhoc__Advt.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Ad-hoc Faculty",
+     "edu": {
+      "text": "B.Tech, M.Sc., M.E./M.Tech or Ph.D. in electronics, telecommunication, computer or a related subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-ece",
+         "eng-cs"
+        ],
+        "maybe": [
+         "eng-eee",
+         "eng-instr",
+         "eng-elec"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "mca",
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "unclear": true
+   },
+   "id": "rri-science-communicator-27-2026",
+   "title": "Science Communicator (social media)",
+   "org": "Raman Research Institute, Bengaluru",
+   "level": "Central",
+   "state": "KA",
+   "kind": "Contract (1 year, up to 5 years)",
+   "posted": "2026-12-04",
+   "closes": "2027-01-05",
+   "closesNote": "Fill the online form and upload every paper the notice lists. A form with a missing paper is not counted.",
+   "apply": "https://safal2.rri.res.in/",
+   "age": {
+    "max": 35,
+    "on": "2027-01-05"
+   },
+   "needs": [
+    "You have experience in science communication and outreach.",
+    "You have 2 years of experience in running social media for an institution or organisation."
+   ],
+   "notes": [
+    "The pay is ₹70,000 a month and grows by 5% a year.",
+    "You must upload a statement of purpose and name two people who can recommend you."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "dt. 4-12-2026"
+    },
+    "dates": {
+     "p": 3,
+     "t": "The last date for receipt of applications is 5 January 2027."
+    },
+    "age": {
+     "p": 3,
+     "t": "The upper age limit is 35 years, as on the last date for closing of applications."
+    },
+    "relax": {
+     "p": 3,
+     "t": "Age relaxation will be applicable as per Govt., of India rules for the candidates belonging to SC/ST/OBC/PWD categories."
+    },
+    "edu": {
+     "p": 2,
+     "t": "Master’s degree in Physical Sciences and related fields with experience in science communication and science outreach."
+    },
+    "extra": {
+     "p": 2,
+     "t": "Minimum 2 years of experience in social media management"
+    }
+   },
+   "notice": "https://www.rri.res.in/sites/default/files/other-openings/Advt_27_2026.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Science Communicator (social media)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master's degree in Physical Sciences or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-geology",
+         "maths",
+         "mtech"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "nhsrc-secretarial-executive-it-2027",
+   "title": "Secretarial Executive (IT Division)",
+   "org": "National Health Systems Resource Centre (NHSRC), New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (up to 31 March 2029)",
+   "closes": "2027-01-05",
+   "apply": "https://nhsrcindia.org",
+   "age": {
+    "max": 40,
+    "on": "2027-01-05",
+    "doubt": "Age is counted on the day they receive your form, so apply before you cross the limit."
+   },
+   "needs": [
+    "Your degree was a regular course.",
+    "You have 3 years of secretarial or office experience after your degree.",
+    "You write and speak English and Hindi very well, and use MS Office well."
+   ],
+   "notes": [
+    "The pay is ₹40,000 to ₹70,000 a month.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "dates": {
+     "p": 5,
+     "t": "Last date for receiving applications is 5th January 2027"
+    },
+    "age": {
+     "p": 5,
+     "t": "Up to 40 Years (as on the date of receiving the application)"
+    },
+    "edu": {
+     "p": 4,
+     "t": "Bachelor’s degree (Regular Course) in Business Administration, Management, Commerce, or a closely related field."
+    },
+    "extra": {
+     "p": 4,
+     "t": "Minimum 3 years of secretarial or administrative experience"
+    }
+   },
+   "notice": "https://recruitment.nhsrcindia.org/web/content/3024461?download=true",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Secretarial Executive",
+     "vacancies": 1,
+     "edu": {
+      "text": "Regular degree in Business Administration, Management, Commerce or a closely related subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bba",
+         "bcom"
+        ],
+        "maybe": [
+         "ba-econ",
+         "other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "nhsrc-administrative-officer-nvhcp-2027",
+   "title": "Consultant (Administrative Officer), hepatitis programme",
+   "org": "National Health Systems Resource Centre (NHSRC), New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract",
+   "closes": "2027-01-05",
+   "apply": "https://nhsrcindia.org",
+   "age": {
+    "max": 60,
+    "on": "2027-01-05",
+    "notCompleted": true,
+    "doubt": "The notice does not say on which date age is counted."
+   },
+   "needs": [
+    "You have 5 years of experience in accounts."
+   ],
+   "checks": [
+    "Experience in the government sector is preferred."
+   ],
+   "notes": [
+    "The pay is ₹60,000 to ₹1,20,000 a month.",
+    "Retired government staff with any degree and 15 years in accounts and budget can also apply, up to age 65.",
+    "If there is a written test, you need 70% marks to pass it."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "The last date for receiving applications is 05-January-2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "Below 60 years."
+    },
+    "edu": {
+     "p": 1,
+     "t": "M.Com/MBA (Finance) with five years’ experience in accounts preferably in Govt. Sector"
+    },
+    "extra": {
+     "p": 1,
+     "t": "In the case of Retired Govt Servant should be Graduates with 15 years’ experience in Accounts & Budget."
+    }
+   },
+   "notice": "https://recruitment.nhsrcindia.org/web/content/3027072?download=true",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Consultant (Administrative Officer)",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.Com. or MBA in Finance",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mcom",
+         "mba-fin"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "unclear": true
+   },
+   "id": "aiims-bhubaneswar-climate-pts2-2027",
+   "title": "Project Technical Support II, climate and teenage mental health study (walk-in)",
+   "org": "AIIMS Bhubaneswar",
+   "level": "Central",
+   "state": "OD",
+   "kind": "Contract (11 months, can be extended)",
+   "posted": "2026-12-18",
+   "closes": "2027-01-05",
+   "closesTime": "9:00 am",
+   "closesNote": "Register at the College of Nursing, AIIMS Bhubaneswar by this time with the filled form. The notice calls this date tentative, so check before you travel.",
+   "apply": "https://aiimsbhubaneswar.nic.in/",
+   "age": {
+    "max": 30,
+    "on": "2027-01-05"
+   },
+   "needs": [
+    "You have 2 years of experience in life sciences after your degree.",
+    "You are not already in a regular government job. The notice says such people cannot apply."
+   ],
+   "checks": [
+    "Fluent English, Hindi and the local language are preferred."
+   ],
+   "notes": [
+    "The pay is ₹20,000 a month plus HRA.",
+    "One line of the notice says 11 months, another says the first contract is normally 6 months."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "18.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "The Tentative date for the walk-in interview is 05/01/2027, 09:30 AM onwards."
+    },
+    "age": {
+     "p": 2,
+     "t": "Cut-off date for the age limit will be the date of the Walk-In-Interview i.e. date of interview."
+    },
+    "relax": {
+     "p": 2,
+     "t": "Age relaxation is admissible in respect of SC/STOBC/PWD candidates as per the government rules."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Three-year graduate degree in Life sciences subject/ field + two years of experience in Life sciences subjects"
+    },
+    "extra": {
+     "p": 3,
+     "t": "Candidates already in regular time scale service under any Government Department/Organization are not eligible to apply."
+    }
+   },
+   "notice": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2026/12/pts-2.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Technical Support II",
+     "vacancies": 1,
+     "edu": {
+      "text": "Three-year degree in a life science subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio",
+         "bsc-biotech"
+        ],
+        "maybe": [
+         "nursing",
+         "bsc-home",
+         "bsc-env",
+         "pharmacy",
+         "other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": "2026-12-22",
+   "relax": {
+    "none": true
+   },
+   "id": "medak-road-safety-coordinator-2027",
+   "title": "District Road Safety Coordinator",
+   "org": "District Transport Office, Medak",
+   "level": "State",
+   "state": "TG",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-21",
+   "closes": "2027-01-05",
+   "closesTime": "5:00 pm",
+   "closesNote": "Give or post the filled form and signed copies to the District Transport Office, Pillikotyal, Medak 502110.",
+   "apply": "https://medak.telangana.gov.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "domicile": {
+    "states": [
+     "TG"
+    ],
+    "mode": "required",
+    "text": "Only local people of Medak district can apply."
+   },
+   "needs": [
+    "You are a local person of Medak district. School papers from class 1 to 7, or a 7-year residence certificate, are the proof."
+   ],
+   "notes": [
+    "The pay is ₹40,000 a month.",
+    "Selection is by marks in studies (80), year of passing (10) and interview (10)."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 21/12/2026"
+    },
+    "dates": {
+     "p": 3,
+     "t": "Last Date for Receipt of Applications: 05/01/2027 (up to 5:00 PM)."
+    },
+    "age": {
+     "p": 1,
+     "t": "Post Particulars & Eligibility Criteria"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Graduate in Civil Engineering or Mechanical Engineering (B.E. / B.Tech) from a reputed college/university"
+    },
+    "domicile": {
+     "p": 1,
+     "t": "Must be a local candidate of Medak District"
+    }
+   },
+   "notice": "https://cdn.s3waas.gov.in/s32a38a4a9316c49e5a833517c45d31070/uploads/2026/12/17978510516585.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "District Road Safety Coordinator",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree in Civil or Mechanical Engineering",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "iit-dharwad-concrete-jrf-2027",
+   "title": "Junior or Senior Research Fellow, radiation-proof concrete project",
+   "org": "IIT Dharwad",
+   "level": "Central",
+   "state": "KA",
+   "kind": "Temporary (project work)",
+   "closes": "2027-01-05",
+   "closesNote": "Fill the Google Form given in the notice.",
+   "apply": "https://forms.gle/p3xpBwGNEPbsjZwb8",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "checks": [
+    "The notice asks for a good academic record but gives no minimum marks.",
+    "The notice does not mention NET or GATE. Please ask if you need one."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month for two years, then ₹42,000."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "05 January 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Eligibility"
+    },
+    "edu": {
+     "p": 1,
+     "t": "B.E./B.Tech. or M.E./M.Tech. in Civil Engineering."
+    }
+   },
+   "notice": "https://www.iitdh.ac.in/sites/default/files/2026-12/image.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Junior Research Fellow or Senior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E./B.Tech or M.E./M.Tech in Civil Engineering",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "iit-dharwad-isro-magnet-associate-2027",
+   "title": "Project Associate, ISRO superconducting magnet project",
+   "org": "IIT Dharwad",
+   "level": "Central",
+   "state": "KA",
+   "kind": "Temporary (1 year, project work)",
+   "posted": "2026-12-23",
+   "closes": "2027-01-05",
+   "closesNote": "Fill the Google Form given in the notice.",
+   "apply": "https://forms.gle/GgD8UR1XjSCeJHp7A",
+   "age": {
+    "max": 35,
+    "on": "2027-01-05",
+    "doubt": "Age is counted on the selection day, which is not fixed yet. We used the last date for applying."
+   },
+   "needs": [
+    "The notice says you “may also need” a valid GATE score. Please ask if you have none."
+   ],
+   "notes": [
+    "The notice does not give the pay amount.",
+    "The interview is online.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 23/12/2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "Last date to submit the application form: 05/01/2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "Not exceeding 35 years as on the date of selection process."
+    },
+    "edu": {
+     "p": 1,
+     "t": "B. Tech/M. Tech degree in Electrical Engineering or Mechanical Engineering, or a related stream from an accredited institution."
+    },
+    "extra": {
+     "p": 1,
+     "t": "Candidates may also need a valid GATE score as an additional requirement."
+    }
+   },
+   "notice": "https://www.iitdh.ac.in/sites/default/files/2026-12/Specific_Add_ISRO_RES_SRB%20%281%29.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Associate",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.Tech or M.Tech in Electrical or Mechanical Engineering, or a related branch",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-elec",
+         "eng-mech"
+        ],
+        "maybe": [
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-other"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "id": "iitd-ird-353-2026",
+   "title": "Senior Research Fellow, hearing devices project (walk-in)",
+   "org": "IIT Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (project up to 31 May 2027)",
+   "posted": "2026-12-18",
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "closes": "2027-01-04",
+   "closesTime": "10:00 am",
+   "closesNote": "The interview is in Room 603, Academic Complex East, IIT Delhi, Hauz Khas.",
+   "apply": "https://ird.iitd.ac.in/rec",
+   "notice": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797836566902_3ema48j-b9291ebd.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "First class in M.Tech. SC and ST candidates may get 5% relaxation in marks.",
+    "You have passed NET or GATE. This may be relaxed if you studied at a centrally funded technical institute with a CGPA above 8.",
+    "You know biomechanics, gait analysis and body signals such as ECG, EMG and EEG."
+   ],
+   "checks": [
+    "Skill in medical device design, sensors, CAD and 3D printing is preferred."
+   ],
+   "notes": [
+    "The pay is ₹42,000 a month plus 30% HRA.",
+    "Bring the filled form IRD/REC-4, a photo and original papers."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated:18/12/2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Walk In Test / Date of Interview … 04/01/2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Candidates of Indian nationality are invited to appear for the Walk-in test / interview for project appointments under the following project."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Candidate should have an 1st class M.Tech in Biomedical Engineering with knowledge of biomechanics, gait analysis, and physiological biosignal acquisition and processing (ECG, EMG, EEG)."
+    },
+    "extra": {
+     "p": 1,
+     "t": "NET/GATE qualified candidates only."
+    }
+   },
+   "posts": [
+    {
+     "id": "srf",
+     "name": "Senior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.Tech in Biomedical Engineering",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "vacancies": 1
   }
  ]
 }
