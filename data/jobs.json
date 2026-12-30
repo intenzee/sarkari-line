@@ -114158,6 +114158,2922 @@
     }
    ],
    "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "iari-pulse-seed-jrf-2027",
+   "title": "Junior Research Fellow, pulse seed coating project",
+   "org": "ICAR – Indian Agricultural Research Institute (IARI), Division of Seed Science and Technology, New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (for the project)",
+   "posted": "2026-12-15",
+   "closes": "2027-01-08",
+   "closesNote": "Email the filled form and papers as one PDF to vishwanath_yal@yahoo.com.",
+   "apply": "https://www.iari.res.in",
+   "notice": "https://iari.res.in/files/jobs/JRF_SST_Pulse_mission_16122026.pdf",
+   "age": {
+    "min": 21,
+    "max": 35,
+    "on": "2027-01-08",
+    "altOn": [
+     "2027-01-31"
+    ],
+    "doubt": "Age is counted on the interview day, which is not fixed yet. We used the last date for applying."
+   },
+   "relax": {
+    "unclear": true,
+    "unclearWomen": true
+   },
+   "needs": [
+    "At least 55% marks in the master's degree.",
+    "You have passed NET (ICAR, CSIR or UGC) or an equal national JRF exam."
+   ],
+   "checks": [
+    "If a relative works at ICAR or IARI, you must declare it in the form."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month plus 27% HRA.",
+    "The interview is in person in New Delhi. The date comes by email."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 15/12/2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "The application may be sent in a single PDF file by 8th January 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Age limit: 21 - 35 years, as on date of interview"
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age relaxation for SC/ST/ OBC/PWD/Women candidates and other exempted categories as per ICAR /GOI guidelines"
+    },
+    "edu": {
+     "p": 1,
+     "t": "in Microbiology, Biotechnology, Seed Science and Technology, Agriculture, Botany, Plant Physiology or relevant basic science"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Candidates who have secured at least 55% marks in master’s degree"
+    }
+   },
+   "posts": [
+    {
+     "id": "jrf",
+     "name": "Junior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master's degree in Microbiology, Biotechnology, Seed Science, Agriculture, Botany, Plant Physiology or a related basic science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-agri"
+        ],
+        "maybe": [
+         "msc-other",
+         "mtech",
+         "msc-marine"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": "2026-12-21",
+   "id": "kerala-hc-junior-technical-officer-08-2026",
+   "title": "Junior Technical Officer (IT)",
+   "org": "High Court of Kerala",
+   "level": "State",
+   "state": "KL",
+   "kind": "Direct recruitment",
+   "posted": "2026-12-21",
+   "closes": "2027-01-08",
+   "closesNote": "Apply only on the High Court's recruitment portal. If you pay the fee by bank challan, you can pay from 12 to 19 January 2027.",
+   "apply": "https://hckrecruitment.keralacourts.in",
+   "notice": "https://hckrecruitment.keralacourts.in/hckrecruitment/Recruitment/viewFile?token=NDIx",
+   "age": {
+    "min": 18,
+    "max": 41,
+    "on": "2026-01-01",
+    "notCompleted": true,
+    "bornFrom": "1985-01-02",
+    "bornTo": "2008-01-01"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "PwBD": 10,
+    "pwbd": "max",
+    "cap": 50,
+    "esm": {
+     "type": "service",
+     "plus": 5,
+     "cap": 50
+    },
+    "widow": "Widows get 5 more years, up to the age of 50."
+   },
+   "needs": [
+    "You have 5 years of experience in delivering IT projects, with 3 years of leading software teams.",
+    "Your degree was full time and regular.",
+    "You have worked in business analysis and in building web applications."
+   ],
+   "checks": [
+    "If your degree is from outside Kerala, you must upload a recognition certificate from a university in Kerala."
+   ],
+   "notes": [
+    "The pay scale is ₹63,700 to ₹1,23,700.",
+    "The fee is ₹1,000. SC, ST and unemployed disabled people do not pay.",
+    "People who are blind, have low vision, or are deaf or hard of hearing get up to 15 more years, but nobody can be over 50.",
+    "Selection is by interview. If more than 50 people apply, a shortlist is made first."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated : 21/12/2026"
+    },
+    "dates": {
+     "p": 7,
+     "t": "Date of closure of filing of online application and remittance of application fee through online mode 08.01.2027"
+    },
+    "age": {
+     "p": 2,
+     "t": "Candidates born between 02/01/1985 and 01/01/2008 (both days inclusive) are eligible to apply."
+    },
+    "relax": {
+     "p": 2,
+     "t": "Candidates belonging to Scheduled Castes/Scheduled Tribes born between 02/01/1980 and 01/01/2008"
+    },
+    "edu": {
+     "p": 1,
+     "t": "MCA/B.E/B.Tech in CS/IT/Electronics (Full time regular)"
+    },
+    "extra": {
+     "p": 1,
+     "t": "5+ years in IT project delivery with 3+ years leading and managing software project teams"
+    }
+   },
+   "posts": [
+    {
+     "id": "jto",
+     "name": "Junior Technical Officer",
+     "vacancies": 1,
+     "edu": {
+      "text": "MCA, or B.E./B.Tech in Computer Science, IT or Electronics",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs",
+         "eng-ece"
+        ],
+        "maybe": [
+         "eng-eee",
+         "eng-instr"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mca"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": "2026-12-28",
+   "id": "nirmal-road-safety-coordinator-2027",
+   "title": "District Road Safety Coordinator",
+   "org": "District Collector's Office, Nirmal",
+   "level": "State",
+   "state": "TG",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-21",
+   "closes": "2027-01-08",
+   "closesTime": "5:00 pm",
+   "closesNote": "Your form and attested copies must reach the District Collector, Integrated District Offices Complex, Nirmal 504106 by this time.",
+   "apply": "https://nirmal.telangana.gov.in/",
+   "notice": "https://cdn.s3waas.gov.in/s313f9896df61279c928f19721878fac41/uploads/2026/12/17979205908001.pdf",
+   "age": {
+    "max": 40,
+    "on": "2026-12-21"
+   },
+   "relax": {
+    "none": true
+   },
+   "domicile": {
+    "states": [
+     "TG"
+    ],
+    "mode": "required",
+    "text": "Only local people of Nirmal district can apply."
+   },
+   "needs": [
+    "You are a local person of Nirmal district."
+   ],
+   "checks": [
+    "The notice asks for a good academic record."
+   ],
+   "notes": [
+    "The pay is ₹40,000 a month.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date:21-12-2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "from 28.12.2026 to 08.01.2027 (up to 5:00 PM)"
+    },
+    "age": {
+     "p": 1,
+     "t": "The candidate shall not be more than 40 years of age as on the date of the issue of this notification."
+    },
+    "edu": {
+     "p": 1,
+     "t": "The candidate shall possess a Degree in Civil or Mechanical Engineering"
+    },
+    "domicile": {
+     "p": 1,
+     "t": "The candidate shall be a local youth of Nirmal District."
+    },
+    "extra": {
+     "p": 1,
+     "t": "The candidate shall be a local youth of Nirmal District."
+    }
+   },
+   "posts": [
+    {
+     "id": "drsc",
+     "name": "District Road Safety Coordinator",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree in Civil or Mechanical Engineering",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "calicut-university-driver-2027",
+   "title": "Driver cum Office Attendant (light vehicle)",
+   "org": "University of Calicut, Malappuram",
+   "level": "University",
+   "state": "KL",
+   "kind": "Contract",
+   "posted": "2026-12-24",
+   "closes": "2027-01-08",
+   "closesNote": "Apply on the university website. Then post the printout and signed copies to the Registrar within 5 working days after the last date.",
+   "dateDoubt": "The notice says 15 days from publishing and prints no last date. We counted 15 days from 24 December 2026, so apply early.",
+   "apply": "https://www.uoc.ac.in/index.php/vacancies-careers",
+   "notice": "https://docs.uoc.ac.in/website/vacancies/2026-12-24%2015:16:22_vac2192.pdf",
+   "age": {
+    "max": 40,
+    "on": "2026-01-01"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "needs": [
+    "You have a light motor vehicle driving licence.",
+    "You have 5 years of work experience."
+   ],
+   "notes": [
+    "The pay is ₹22,130 a month.",
+    "The notice does not say how many posts there are.",
+    "If you applied under the notice of 30.12.2025, you need not apply again."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "24.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "ഓൺലൈനായി അപേക്ഷിക്കാനുള്ള അവസാന തിയ്യതി: വിജ്ഞാപനം പുറപ്പെടുവിച്ച തീയതി മുതൽ 15 ദിവസം വരെ.",
+     "en": "Last date to apply online: up to 15 days from the date the notification was issued."
+    },
+    "age": {
+     "p": 1,
+     "t": "01.01.2026-ന് 40 വയസ്സ് കവിയരുത്.",
+     "en": "Must not be over 40 years on 01.01.2026."
+    },
+    "relax": {
+     "p": 1,
+     "t": "ഉയർന്ന പ്രായപരിധിയിൽ ചട്ടപ്രകാരമുള്ള ഇളവ് അനുവദിക്കുന്നതാണ്",
+     "en": "(For SC, ST and OBC candidates) relaxation in the upper age limit will be given as per rules."
+    },
+    "edu": {
+     "p": 1,
+     "t": "വിദ്യാഭ്യാസ യോഗ്യത: ഏഴാം ക്ലാസ് പാസായിരിക്കണം",
+     "en": "Education: must have passed the seventh class."
+    },
+    "extra": {
+     "p": 1,
+     "t": "ലൈറ്റ് മോട്ടോർ വെഹിക്കിൾ ഡ്രൈവിംഗ് ലൈസൻസ്.",
+     "en": "Light motor vehicle driving licence."
+    }
+   },
+   "posts": [
+    {
+     "id": "driver",
+     "name": "Driver cum Office Attendant",
+     "edu": {
+      "text": "7th class pass",
+      "anyOf": [
+       {
+        "need": "8"
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date."
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "iiit-nagpur-pair-pa-05-2026",
+   "title": "Project Associate-I, brain signal AI project",
+   "org": "IIIT Nagpur",
+   "level": "Central",
+   "state": "MH",
+   "kind": "Contract (12 months, can be extended with the project)",
+   "posted": "2026-12-24",
+   "closes": "2027-01-08",
+   "closesTime": "5:00 pm",
+   "closesNote": "Email the filled form and papers as one PDF to recruitment@iiitn.ac.in.",
+   "apply": "https://www.iiitn.ac.in",
+   "notice": "https://drive.google.com/file/d/1bL4_-G9t-L27zlB-0pMzkOU8_6BBdoAO/view?usp=sharing",
+   "age": {
+    "unstated": "The notice gives no age figure. It says the rules follow a research funding body (ANRF) order. Please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "First class degree with 60% marks. SC, ST and disabled people get 5% relief.",
+    "You have passed GATE, NET or another national exam of a central body. The notice also prints a lower pay for people without one, so please ask if you have none."
+   ],
+   "checks": [
+    "Knowing MATLAB or Python, and signal processing, helps."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month plus 20% HRA with a national exam, or ₹30,000 plus 20% HRA without.",
+    "The institute's own page links to this notice on Google Drive."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 24.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "latest by 08th January 2027 up to 5 PM"
+    },
+    "age": {
+     "p": 2,
+     "t": "Age, qualifications, and experience will be calculated as of the application receipt date."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Four Years BE/B.Tech. Graduate in Electronics or Computer Science or Allied Branches / Disciplines."
+    },
+    "extra": {
+     "p": 1,
+     "t": "Qualified in any of the following National eligibility test/exam"
+    }
+   },
+   "posts": [
+    {
+     "id": "pa1",
+     "name": "Project Associate-I",
+     "vacancies": 1,
+     "edu": {
+      "text": "4-year B.E./B.Tech in Electronics, Computer Science or an allied branch",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-ece",
+         "eng-cs"
+        ],
+        "maybe": [
+         "eng-eee",
+         "eng-instr",
+         "eng-elec",
+         "eng-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "aiims-delhi-health-workforce-consultant-2027",
+   "title": "Senior Consultant (Medical), health workforce project",
+   "org": "AIIMS New Delhi, Centre for Community Medicine",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Temporary (12 months, project work)",
+   "posted": "2026-12-24",
+   "closes": "2027-01-09",
+   "closesNote": "Fill the Google Form given in the notice.",
+   "apply": "https://www.aiims.edu",
+   "notice": "https://www.aiims.edu/images/pdf/recruitment/advertisement/CCM%20Sr.%20Consultant-24-12-26.pdf",
+   "age": {
+    "max": 70,
+    "on": "2027-01-09",
+    "altOn": [
+     "2026-12-24"
+    ],
+    "doubt": "The notice does not say on which date age is counted."
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "People with 2 published papers and health system work at state or central level are preferred."
+   ],
+   "notes": [
+    "The pay is ₹2,50,000 a month.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "24th December 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "by 9th January 2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "70 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "MBBS/BDS/MPH with at least 10 years experience"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Professionals with MD (Community Medicine) with 5 years experience"
+    }
+   },
+   "posts": [
+    {
+     "id": "sc",
+     "name": "Senior Consultant (Medical)",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBBS, BDS, MPH or MD (Community Medicine)",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "mbbs"
+        ],
+        "needs": [
+         "You have 10 years of experience, or 5 years if you have an MD in Community Medicine."
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "other"
+        ],
+        "needs": [
+         "You have 10 years of experience, or 5 years if you have an MD in Community Medicine."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "jipmer-lung-ai-scientist-rec3-2026",
+   "title": "Project Research Scientist-I (Medical), lung cancer AI project",
+   "org": "JIPMER, Puducherry",
+   "level": "Central",
+   "state": "PY",
+   "kind": "Contract (about 4 years, with the project)",
+   "posted": "2026-12-12",
+   "closes": "2027-01-10",
+   "closesTime": "5:00 pm",
+   "closesNote": "Email the filled form, CV and papers as one PDF to car.ai.jipmer@gmail.com.",
+   "apply": "https://jipmer.edu.in",
+   "notice": "https://jipmer.edu.in/sites/default/files/Project_Research_Scientist-I(Medical)_Advertisement_AI-CAR.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-10"
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "One year of research work after internship, and skills in statistics or AI, are preferred."
+   ],
+   "notes": [
+    "The pay is ₹80,400 a month, house rent included.",
+    "No age relaxation is mentioned for any category.",
+    "There is a written test, an interview or both."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 12.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before 10.01.2027, 5:00 PM"
+    },
+    "age": {
+     "p": 2,
+     "t": "Maximum Age Limit: 35 years (as on last date of receipt of applications)"
+    },
+    "edu": {
+     "p": 2,
+     "t": "MBBS/BDS Degree qualification."
+    }
+   },
+   "posts": [
+    {
+     "id": "prs1",
+     "name": "Project Research Scientist-I (Medical)",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBBS or BDS",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "mbbs"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "ils-bhubaneswar-45-2026",
+   "title": "Senior Project Associate, children's rare disease project",
+   "org": "BRIC – Institute of Life Sciences, Bhubaneswar",
+   "level": "Central",
+   "state": "OD",
+   "kind": "Temporary (project work)",
+   "posted": "2026-12-21",
+   "closes": "2027-01-10",
+   "closesNote": "Apply online through the link on the institute website.",
+   "apply": "https://www.ils.res.in/",
+   "notice": "https://www.ils.res.in/wp-content/uploads/2026/12/Advt-no-45-2026.pdf",
+   "age": {
+    "max": 40,
+    "on": "2027-01-10",
+    "notCompleted": true
+   },
+   "relax": {
+    "unclear": true
+   },
+   "checks": [
+    "Experience in genomics or gene sequencing is preferred."
+   ],
+   "notes": [
+    "The pay is ₹42,000 a month plus 16% HRA.",
+    "The shortlist comes on the website on 13 January 2027."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 21.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last date of receipt of application…01 10.01.2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "The candidate should be below 40 years of age as on 10.01.2027."
+    },
+    "relax": {
+     "p": 1,
+     "t": "An age relaxation will be given as per Govt. of India rules."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Master's Degree with 1st class in Life Sciences or Computational Biology / Bachelor's degree in Medicine"
+    },
+    "extra": {
+     "p": 1,
+     "t": "four years’ experience in Research and Development"
+    }
+   },
+   "posts": [
+    {
+     "id": "spa",
+     "name": "Senior Project Associate",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master's degree in Life Sciences or Computational Biology, or a medical degree, or a Ph.D. in science, engineering or pharmacy, or MD/MS",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine",
+         "msc-agri",
+         "mtech",
+         "mca"
+        ],
+        "needs": [
+         "You have a first class master's degree and 4 years of research work, or you have a Ph.D., MD or MS."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "mbbs"
+        ],
+        "needs": [
+         "You have 4 years of research and development experience."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "nbrc-manesar-19-2026",
+   "title": "Project Research Scientist-II (Non-Medical), brain tumour project",
+   "org": "BRIC – National Brain Research Centre, Manesar",
+   "level": "Central",
+   "state": "HR",
+   "kind": "Contract (22 months)",
+   "posted": "2026-12-23",
+   "closes": "2027-01-10",
+   "closesNote": "Your form must reach the Administrative Officer (Academics), National Brain Research Centre, NH-8, Manesar, Gurugram 122052 by post by this day.",
+   "apply": "https://www.nbrc.ac.in",
+   "notice": "https://www.nbrc.ac.in/storage/CareerDocument/Career_17980207966b2b9ebca3841.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-10"
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have a Ph.D. in science and published research papers."
+   ],
+   "checks": [
+    "One line of the notice says Scientist-I. The rest of it, and the form, say Scientist-II.",
+    "Experience in cell culture and microscopy is preferred."
+   ],
+   "notes": [
+    "The pay is ₹56,000 a month plus HRA.",
+    "The fee is ₹200.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated:23.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "latest by 10th January, 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Maximum 35 years (as on the last date of receipt of application)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "The applicants should hold a Ph.D. in Science, with research interests in Biotechnology and Life Sciences"
+    }
+   },
+   "posts": [
+    {
+     "id": "prs2",
+     "name": "Project Research Scientist-II (Non-Medical)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. in Science, with research interest in Biotechnology and Life Sciences",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine",
+         "msc-agri"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "inst-mohali-gold-cluster-jrf-2027",
+   "title": "Junior Research Fellow, quantum bio-sensing project",
+   "org": "Institute of Nano Science and Technology (INST), Mohali",
+   "level": "Central",
+   "state": "PB",
+   "kind": "Contract (1 year, up to 3 years)",
+   "posted": "2026-12-24",
+   "closes": "2027-01-10",
+   "closesNote": "Email the form or CV with papers as one PDF to suvankar.chakraverty@inst.ac.in.",
+   "apply": "https://inst.ac.in",
+   "notice": "https://inst.ac.in/userpics/1737_1798112518.pdf",
+   "age": {
+    "max": 28,
+    "on": "2027-01-10"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "needs": [
+    "First class in the postgraduate degree.",
+    "You have passed a national exam such as NET, GATE, GPAT or JEST."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month plus HRA.",
+    "You can attend the interview online or in person."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "24.12.2026"
+    },
+    "dates": {
+     "p": 3,
+     "t": "Last date of receipt of application: 10.01.2027"
+    },
+    "age": {
+     "p": 3,
+     "t": "Must not be over 28 years as of 10.01.2027"
+    },
+    "relax": {
+     "p": 3,
+     "t": "which is relaxable for specific reserved categories as per the rules of the Government of India"
+    },
+    "edu": {
+     "p": 3,
+     "t": "First Class Post Graduate Degree, including the integrated PG Degrees (Physics/Chemistry/Physical Chemistry)"
+    },
+    "extra": {
+     "p": 3,
+     "t": "also qualified in national level eligibility tests (e.g. NET/GATE/GPAT/JEST)"
+    }
+   },
+   "posts": [
+    {
+     "id": "jrf",
+     "name": "Junior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "Postgraduate degree in Physics, Chemistry or Physical Chemistry (integrated degrees count)",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "iiser-bhopal-eecs-postdoc-34-2026",
+   "title": "Institute Post-Doctoral Fellow, Electrical Engineering and Computer Science",
+   "org": "IISER Bhopal",
+   "level": "Central",
+   "state": "MP",
+   "kind": "Contract (6 months)",
+   "posted": "2026-12-29",
+   "closes": "2027-01-10",
+   "closesNote": "Email the form, CV, list of papers and a research plan to office_eecs@iiserb.ac.in.",
+   "apply": "https://www.iiserb.ac.in",
+   "notice": "https://www.iiserb.ac.in/assets_external/dofa/29_Dec_2026_17_16_41_Advertisement_for_the_post_of_Institute_Post-Doctoral_Fellow_ASM_EECS.pdf",
+   "age": {
+    "unstated": "There is no fixed age limit. People below 35 on the last date get preference."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have a Ph.D. in one of these subjects, or you have submitted your thesis.",
+    "Your research was on materials and their use in electronic devices."
+   ],
+   "checks": [
+    "You must have a medical insurance policy of at least ₹2 lakh during the job."
+   ],
+   "notes": [
+    "The pay is ₹80,000 a month plus HRA, or ₹50,000 plus HRA until the Ph.D. is awarded."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: December 29, 2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before January 10, 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Preference will be given to candidates below 35 years of age as on the last date of submission of application."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Ph.D. in Materials Science/Engineering, Physics, Chemistry, Electrical/Electronics Engineering with a focus on Materials Research"
+    }
+   },
+   "posts": [
+    {
+     "id": "ipdf",
+     "name": "Institute Post-Doctoral Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. in Materials Science or Engineering, Physics, Chemistry, or Electrical or Electronics Engineering",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "iit-jammu-memory-test-jrf-a74-2026",
+   "title": "Junior Research Fellow, chip memory testing project",
+   "org": "IIT Jammu",
+   "level": "Central",
+   "state": "JK",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-28",
+   "closes": "2027-01-11",
+   "closesNote": "Fill the form and upload your papers on the IIT Jammu portal.",
+   "apply": "https://apply.iitjammu.ac.in/#/home",
+   "notice": "https://iitjammu.ac.in/Advertisements/Contract/2026/IITJMURCRP-100369A-74.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have 60% marks in this degree. SC, ST and disabled people with an M.E./M.Tech get 5% relief.",
+    "You have passed CSIR-UGC NET, GATE or another national exam of a central body."
+   ],
+   "checks": [
+    "Experience in digital chip design and testing is preferred.",
+    "M.E./M.Tech students waiting for results can also apply."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month plus 20% HRA.",
+    "ISRO pays for this project."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date:28.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "The last date for receiving the duly filled-in application is 11.01.2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "Minimum Qualification and Criteria"
+    },
+    "edu": {
+     "p": 1,
+     "t": "M.E./M.Tech./MS(R) or equivalent degree in CSE/ECE/EE/Microelectronics/VLSI Design and allied subjects with 60% marks or equivalent."
+    },
+    "extra": {
+     "p": 1,
+     "t": "Qualified in any of the following National eligibility tests/exams"
+    }
+   },
+   "posts": [
+    {
+     "id": "jrf",
+     "name": "Junior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.E./M.Tech, B.E./B.Tech or M.Sc. in Computer Science, Electronics, Electrical, Microelectronics, VLSI Design or an allied subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs",
+         "eng-ece",
+         "eng-elec"
+        ],
+        "maybe": [
+         "eng-eee",
+         "eng-instr",
+         "eng-other"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "mca",
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "iit-jammu-battery-jrf-a70-2026",
+   "title": "Junior Research Fellow, solid-state battery project",
+   "org": "IIT Jammu",
+   "level": "Central",
+   "state": "JK",
+   "kind": "Contract (12 months, up to 24 months)",
+   "posted": "2026-12-15",
+   "closes": "2027-01-15",
+   "closesNote": "Fill the form and upload your papers on the IIT Jammu portal.",
+   "apply": "https://apply.iitjammu.ac.in/#/home",
+   "notice": "https://iitjammu.ac.in/Advertisements/Contract/2026/IITJRP-10040026-27A-70.pdf",
+   "age": {
+    "max": 28,
+    "on": "2027-01-15",
+    "altOn": [
+     "2026-12-30"
+    ],
+    "doubt": "Age is counted on the day you apply, so apply before you cross the limit."
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 5,
+    "women": 5,
+    "womenMax": true,
+    "PwBD": 5,
+    "pwbd": "max"
+   },
+   "needs": [
+    "At least 55% marks in this degree.",
+    "You have passed NET (JRF or LS) or GATE."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month.",
+    "There may be a written test, an interview or both."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "15/12/2026"
+    },
+    "dates": {
+     "p": 3,
+     "t": "The last date for receiving the duly filled-in application is 15 Jan 2027."
+    },
+    "age": {
+     "p": 2,
+     "t": "28 years as on the date of application."
+    },
+    "relax": {
+     "p": 2,
+     "t": "relaxable up to 5 years in the case of candidates belonging to Scheduled Castes/Scheduled Tribes/OBC, women and physically handicapped candidates"
+    },
+    "edu": {
+     "p": 1,
+     "t": "M.S./M.Sc./B.E./B.Tech. or equivalent degree in Chemistry, Physics, Materials Science and Engineering, Metallurgical Engineering, Chemical Engineering, or related disciplines"
+    },
+    "extra": {
+     "p": 1,
+     "t": "with a minimum of 55% marks and qualification in NET-LS/NET- JRF/GATE"
+    }
+   },
+   "posts": [
+    {
+     "id": "jrf",
+     "name": "Junior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.Sc., M.S., B.E. or B.Tech in Chemistry, Physics, Materials Science, Metallurgy, Chemical Engineering or a related subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-chem"
+        ],
+        "maybe": [
+         "eng-other",
+         "eng-mech"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "mtech"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "iit-jammu-document-ai-jrf-a73-2026",
+   "title": "Junior Research Fellow, document checking AI project",
+   "org": "IIT Jammu",
+   "level": "Central",
+   "state": "JK",
+   "kind": "Contract (12 months, up to 36 months)",
+   "posted": "2026-12-24",
+   "closes": "2027-01-16",
+   "closesNote": "Fill the form on the IIT Jammu portal. You must also upload the signed CSIR Form-G, or your form is not counted.",
+   "apply": "https://apply.iitjammu.ac.in/#/home",
+   "notice": "https://www.iitjammu.ac.in/Advertisements/Contract/2026/IITJMURP-100405A-73.pdf",
+   "age": {
+    "max": 28,
+    "on": "2027-01-16"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 5,
+    "women": 5,
+    "womenMax": true,
+    "PwBD": 5,
+    "pwbd": "max"
+   },
+   "needs": [
+    "At least 55% marks in this degree.",
+    "You have passed NET (JRF or LS) or GATE."
+   ],
+   "notes": [
+    "The pay follows the CSIR rate for research fellows. The notice gives no amount.",
+    "There may be a written test, an interview or both."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "24.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before 16/01/2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "28 years as on the closing date of application."
+    },
+    "relax": {
+     "p": 1,
+     "t": "relaxable by up to 5 years for candidates belonging to Scheduled Castes/Scheduled Tribes/OBC, women and persons with disabilities, as applicable"
+    },
+    "edu": {
+     "p": 1,
+     "t": "B.S. (four-year programme)/Integrated B.S.-M.S./M.S./M.Sc./B.E./B.Tech. or an equivalent degree in Electronics and Communication"
+    },
+    "extra": {
+     "p": 1,
+     "t": "with a minimum of 55% marks and qualification in NET-LS/NET-JRF/GATE"
+    }
+   },
+   "posts": [
+    {
+     "id": "jrf",
+     "name": "Junior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E./B.Tech, 4-year B.S., M.S. or M.Sc. in Electronics, Computer Science, AI, IT or a related subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs",
+         "eng-ece"
+        ],
+        "maybe": [
+         "eng-instr",
+         "eng-eee",
+         "eng-other"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mca",
+         "msc-other",
+         "mtech"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "svnit-security-officer-2519-2026",
+   "title": "Security Officer",
+   "org": "SVNIT Surat",
+   "level": "Central",
+   "state": "GJ",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-11",
+   "closes": "2027-01-11",
+   "closesNote": "Your signed form and papers must reach the Deputy Registrar (Establishment), SVNIT, Ichchhanath, Dumas Road, Surat 395007 by speed post by this day.",
+   "dateDoubt": "The notice gives 11 January 2027 as the last date, but the words for the envelope say 4 January 2027. Send it by 4 January to be safe.",
+   "apply": "https://www.svnit.ac.in",
+   "notice": "https://www.svnit.ac.in/Data/jobs/2026/December/Notification%20Security%20Officer-%202026.pdf",
+   "age": {
+    "unstated": "The limit is not strict. The notice prefers people below 60, or below 65 for ex-servicemen, on 11 January 2027."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have 15 years of experience in the Army, central paramilitary forces, or a government or government education body."
+   ],
+   "checks": [
+    "People who served in the Army, paramilitary or other uniformed forces are preferred.",
+    "You must live on the campus and come at any hour when needed."
+   ],
+   "notes": [
+    "The pay is ₹36,000 a month."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "December 11, 2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "The last date of receipt of applications is January 11, 2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "Preferably Below 60 years as on last date of application."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Bachelor’s Degree from a recognized University/ Institute with Minimum 15 years’ experience"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Army/Central Paramilitary Forces in Govt. Organization/Government Educational Institutions."
+    }
+   },
+   "posts": [
+    {
+     "id": "so",
+     "name": "Security Officer",
+     "vacancies": 1,
+     "edu": {
+      "text": "Graduate in any subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "dhanamanjuri-deputy-registrar-02-2026",
+   "title": "Deputy Registrar",
+   "org": "Dhanamanjuri University, Imphal",
+   "level": "University",
+   "state": "MN",
+   "kind": "Regular job",
+   "posted": "2026-12-11",
+   "closes": "2027-01-11",
+   "closesTime": "4:30 pm",
+   "closesNote": "Your form, papers and fee proof must reach the Registrar, Dhanamanjuri University, Thangmeiband, Imphal 795001 by this time.",
+   "apply": "https://www.dmu.ac.in",
+   "notice": "https://dmu.ac.in/storage/pdfs/fQCAResSmIqWP1DUe0LTNCbd11Kok21H2HdzsFXx.pdf",
+   "age": {
+    "max": 50,
+    "on": "2027-01-11",
+    "altOn": [
+     "2026-12-11"
+    ],
+    "doubt": "The notice does not say on which date age is counted."
+   },
+   "relax": {
+    "unclear": true,
+    "stateOnly": "MN"
+   },
+   "domicile": {
+    "states": [
+     "MN"
+    ],
+    "mode": "confirm",
+    "text": "You must be a permanent resident of Manipur, or have a parent or ancestor who is one."
+   },
+   "language": {
+    "name": "Manipuri",
+    "states": [
+     "MN"
+    ],
+    "text": "You can speak Manipuri or a tribal language of Manipur."
+   },
+   "needs": [
+    "At least 55% marks in the master's degree.",
+    "You have 5 years of experience as Assistant Registrar or in an equal post at Pay Level 10 or above."
+   ],
+   "notes": [
+    "The pay is Level 12.",
+    "The fee is ₹2,000 for General, ₹1,600 for OBC, and ₹1,000 for SC, ST and disabled people.",
+    "If you have a government job, apply through your office."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Imphal, the 11th December, 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "should reach on or before 4:30 pm on 11th January, 2027"
+    },
+    "age": {
+     "p": 3,
+     "t": "The prescribed age limit is 50 years."
+    },
+    "relax": {
+     "p": 4,
+     "t": "Relaxation for SC, ST and OBC candidates will be given according to the norms of the Government of Manipur"
+    },
+    "edu": {
+     "p": 3,
+     "t": "Master’s Degree with at least 55% of the marks or an equivalent grade"
+    },
+    "extra": {
+     "p": 3,
+     "t": "Five years of experience as Assistant Registrar or in an equivalent post in the Pay Level 10 and above."
+    },
+    "domicile": {
+     "p": 5,
+     "t": "permanent resident of Manipur provided that a candidate whose parent or any of his/her ancestors in his/her direct lineage are permanent resident of the State"
+    },
+    "seats": {
+     "p": 1,
+     "t": "To be filled by the following category…UR"
+    }
+   },
+   "posts": [
+    {
+     "id": "dr",
+     "name": "Deputy Registrar",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "Master's degree in any subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any"
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": "2026-12-22",
+   "id": "bank-of-baroda-bstl-ceo-23-2026",
+   "title": "Managing Director and CEO, Baroda Sun Technologies",
+   "org": "Bank of Baroda",
+   "level": "Bank",
+   "state": "MH",
+   "kind": "Contract (3 years, can be extended by 2)",
+   "closes": "2027-01-11",
+   "closesNote": "Apply online on the bank's careers page.",
+   "apply": "https://www.bankofbaroda.bank.in/Career.htm",
+   "notice": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Advertisement-MDCEO-BSTL-21-21.pdf",
+   "extraNotice": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Details-of-the-position-21-21.pdf",
+   "age": {
+    "max": 55,
+    "on": "2026-12-01"
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have 20 years of experience in bank IT, payment, cyber security or financial network work.",
+    "In the last 5 years, you spent 2 years at board level, or 3 years one level below it, in a financial company."
+   ],
+   "checks": [
+    "An MBA and work with startups are preferred."
+   ],
+   "notes": [
+    "There is no fee.",
+    "The office is in Mumbai. The pay is fixed after the interview."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Last date for Submission of Application: 11.01.2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Maximum 55 years as on cut-off date",
+     "u": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Details-of-the-position-21-21.pdf"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Mandatory: Engineering Graduate or MCA or Postgraduate in Science",
+     "u": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Details-of-the-position-21-21.pdf"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Minimum 20 years of experience in relevant areas",
+     "u": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Details-of-the-position-21-21.pdf"
+    },
+    "seats": {
+     "p": 1,
+     "t": "MD & CEO – Baroda Sun Technologies Limited UR Total Click Here 1 1"
+    }
+   },
+   "posts": [
+    {
+     "id": "ceo",
+     "name": "Managing Director and CEO",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "Engineering degree, MCA, or a postgraduate degree in Science",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "mca",
+         "msc-other",
+         "msc-geology",
+         "msc-marine",
+         "msc-agri"
+        ],
+        "maybe": [
+         "maths",
+         "stats",
+         "mtech"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "durg-university-assistant-librarian-21-2026",
+   "title": "Assistant Librarian",
+   "org": "Hemchand Yadav Vishwavidyalaya, Durg",
+   "level": "University",
+   "state": "CG",
+   "kind": "Contract",
+   "posted": "2026-12-23",
+   "closes": "2027-01-11",
+   "closesNote": "Your form must reach the Registrar, Hemchand Yadav Vishwavidyalaya, Raipur Naka, Durg 491001 by speed post by this day.",
+   "apply": "https://www.durguniversity.ac.in",
+   "notice": "https://d16rxdsdysn1nu.cloudfront.net/ums/hyu-durg/2026/notices/1798189169_assitant.pdf",
+   "age": {
+    "max": 65,
+    "on": "2027-01-11",
+    "altOn": [
+     "2026-12-23"
+    ],
+    "doubt": "The notice does not say on which date age is counted."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "First class degree with at least 55% marks in library science, in both the bachelor's and the master's.",
+    "You have passed NET, SLET or SET, or have a Ph.D. One line of the notice asks for both, so please ask if you have only one.",
+    "You have 3 years of experience in a library of a university or government institution."
+   ],
+   "checks": [
+    "You know how to computerise a library."
+   ],
+   "notes": [
+    "The pay is ₹50,000 a month.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 2,
+     "t": "Durg, Date : 23/12/2026"
+    },
+    "dates": {
+     "p": 4,
+     "t": "The last date for submission of applications is - 11/01/2027"
+    },
+    "age": {
+     "p": 3,
+     "t": "Maximum age for the candidates will be sixty five years."
+    },
+    "edu": {
+     "p": 2,
+     "t": "A Master’s Degree in Library Science, Information Science or Documentation Science or an equivalent professional degree, with at least 55% marks"
+    },
+    "extra": {
+     "p": 2,
+     "t": "with addition of three years of experience in relevant field in a university or State/Central Govt. Department/Institutions, NET/SLET/SET and Ph.D."
+    }
+   },
+   "posts": [
+    {
+     "id": "al",
+     "name": "Assistant Librarian",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master's degree in Library, Information or Documentation Science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "library"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "npc-bengaluru-consultant-04-2026",
+   "title": "Consultant, manpower and process studies",
+   "org": "National Productivity Council, Bengaluru",
+   "level": "Central",
+   "state": "KA",
+   "kind": "Contract (3 months)",
+   "posted": "2026-12-28",
+   "closes": "2027-01-11",
+   "closesTime": "3:00 pm",
+   "closesNote": "Email the filled form, papers and a photo to bangalore@npcindia.gov.in. Write the post code BN/C/01 in the subject.",
+   "apply": "https://www.npcindia.gov.in",
+   "notice": "https://npcindia.gov.in/api/v1/careers/files/career_20261228102935_0b0713e2134e46ebb78d442a45392e99.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have over 6 years of experience in manpower studies, competency mapping, process improvement or lean work."
+   ],
+   "checks": [
+    "You must have your own laptop."
+   ],
+   "notes": [
+    "The pay is ₹75,000 a month.",
+    "You arrange your own stay in Bengaluru."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 28.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before 11/01/2027 by 03:00 PM"
+    },
+    "age": {
+     "p": 1,
+     "t": "Eligibility Criteria"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Engineering Graduate from a recognized University/Institute."
+    },
+    "extra": {
+     "p": 1,
+     "t": "6 plus years of relevant post-qualification experience"
+    }
+   },
+   "posts": [
+    {
+     "id": "con",
+     "name": "Consultant",
+     "vacancies": 1,
+     "edu": {
+      "text": "Engineering degree in any branch",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "khadc-law-officer-2027",
+   "title": "Law Officer",
+   "org": "Khasi Hills Autonomous District Council, Shillong",
+   "level": "State",
+   "state": "ML",
+   "kind": "The notice does not say if it is permanent",
+   "posted": "2026-11-12",
+   "closes": "2027-01-11",
+   "closesNote": "Give the form in office hours at Room 317, KHADC, Shillong. The first last date was 15 December 2026, and a correction notice extended it.",
+   "apply": "https://khadc.nic.in/",
+   "notice": "https://khadc.nic.in/acts_rules_regulations_bills/Notification_update/Law_Officer.pdf",
+   "extraNotice": "https://khadc.nic.in/acts_rules_regulations_bills/Notification_update/Corigendum_Post%20Law_Officer.pdf",
+   "age": {
+    "min": 25,
+    "max": 37,
+    "on": "2026-07-01"
+   },
+   "relax": {
+    "none": true
+   },
+   "domicile": {
+    "states": [
+     "ML"
+    ],
+    "mode": "required",
+    "text": "Only people of a Scheduled Tribe of Meghalaya can apply."
+   },
+   "needs": [
+    "You can speak, read and write Khasi.",
+    "You have passed the All India Bar Examination.",
+    "You have 7 years of court practice as an advocate. A judicial officer can count the years in that post too."
+   ],
+   "notes": [
+    "The pay scale is ₹55,500 to ₹1,16,200 a month, plus allowances.",
+    "The fee is a bank draft of ₹500.",
+    "There are two written papers and an interview."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: Shillong, the 12th November, 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "“The last date for submission of Application Forms shall be 11th January, 2027 (Monday) during office hours.",
+     "u": "https://khadc.nic.in/acts_rules_regulations_bills/Notification_update/Corigendum_Post%20Law_Officer.pdf"
+    },
+    "age": {
+     "p": 1,
+     "t": "A candidate should not be less than 25 years and not more than 37 years of age as on 01.07.2026."
+    },
+    "edu": {
+     "p": 1,
+     "t": "The candidate should be a Law Graduate from any recognised institution/university"
+    },
+    "domicile": {
+     "p": 1,
+     "t": "belonging to the Scheduled Tribe Community of the State of Meghalaya"
+    },
+    "seats": {
+     "p": 1,
+     "t": "belonging to the Scheduled Tribe Community of the State of Meghalaya"
+    },
+    "extra": {
+     "p": 1,
+     "t": "should have cleared the All India Bar Examination (AIBE) with a minimum of seven (7) years practical experience as Advocate practising in a Court of Law."
+    }
+   },
+   "posts": [
+    {
+     "id": "law",
+     "name": "Law Officer",
+     "vacancies": 1,
+     "seats": {
+      "ST": 1
+     },
+     "edu": {
+      "text": "Law degree",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "law"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "iari-rice-disease-yp2-2027",
+   "title": "Young Professional-II, rice disease project (walk-in)",
+   "org": "ICAR – Indian Agricultural Research Institute (IARI), Division of Plant Pathology, New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (for the project)",
+   "opensNote": "There is no form to send before the walk-in interview.",
+   "closes": "2027-01-12",
+   "closesNote": "This is the walk-in day. Reach the Division of Plant Pathology, ICAR-IARI, New Delhi by 9:30 am. People who come late are marked absent.",
+   "apply": "https://www.iari.res.in",
+   "notice": "https://iari.res.in/files/jobs/YP_II_Plant_Pathology_17122026.pdf",
+   "age": {
+    "min": 21,
+    "max": 45,
+    "on": "2027-01-12"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "PwBD": 10,
+    "pwbd": "unclear"
+   },
+   "checks": [
+    "The notice does not say on which date your age is counted. We used the interview date.",
+    "Research work in plant disease and molecular methods is preferred."
+   ],
+   "notes": [
+    "The pay is ₹42,000 a month.",
+    "Bring two copies of the filled form, two photos, original papers and one set of self-attested copies."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "The eligible candidates may appear for the walk-in-interview on 12th January, 2027 at 9.30 AM"
+    },
+    "age": {
+     "p": 2,
+     "t": "Age limit: Minimum – 21 year and maximum 45 years."
+    },
+    "relax": {
+     "p": 2,
+     "t": "Relaxation in upper age limit to SC/ST (5 years), OBC (3 years), PWD (10 years)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Master’s degree in Plant Pathology / Biotechnology/ Molecular Biology/ Plant Protection or Botany with specialization in Plant Pathology / any relevant discipline of life sciences"
+    }
+   },
+   "posts": [
+    {
+     "id": "yp2",
+     "name": "Young Professional-II",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master's degree in Plant Pathology, Biotechnology, Molecular Biology, Plant Protection, Botany (Plant Pathology) or a related life science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other",
+         "msc-marine",
+         "mtech"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "cpcri-kayamkulam-field-assistant-2027",
+   "title": "Field Assistant, coconut weight project (walk-in)",
+   "org": "ICAR-CPCRI Regional Station, Kayamkulam",
+   "level": "Central",
+   "state": "KL",
+   "kind": "Contract (1 year)",
+   "posted": "2026-12-23",
+   "opensNote": "There is no form to send before the walk-in interview.",
+   "closes": "2027-01-12",
+   "closesNote": "This is the walk-in day. Reach ICAR-CPCRI Regional Station, Krishnapuram, Kayamkulam by 9:00 am. People who come late are not allowed in.",
+   "apply": "https://cpcri.gov.in/",
+   "notice": "https://cpcri.gov.in/filemgr/webfs/vacancy/Field_Assistant12012027.pdf",
+   "age": {
+    "max": 30,
+    "F": {
+     "max": 35
+    },
+    "on": "2027-01-12"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "checks": [
+    "Work experience in this field is preferred."
+   ],
+   "notes": [
+    "The pay is ₹15,000 a month.",
+    "There is a written test. Only those who pass it are interviewed.",
+    "Bring your bio-data, original papers and copies."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 23.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "to be held on 12.01.2027 at 9.30 a.m"
+    },
+    "age": {
+     "p": 1,
+     "t": "30 years for men & 35 years for women as on the date of interview"
+    },
+    "relax": {
+     "p": 1,
+     "t": "(Relaxable to SC/ST/OBC candidates) as per rules"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Diploma in Agriculture / BSc (Life Sciences)"
+    }
+   },
+   "posts": [
+    {
+     "id": "fa",
+     "name": "Field Assistant",
+     "vacancies": 1,
+     "edu": {
+      "text": "Diploma in Agriculture, or B.Sc. in a life science",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [],
+        "maybe": [
+         "agri"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio",
+         "bsc-biotech"
+        ],
+        "maybe": [
+         "bsc-agri",
+         "bsc-env",
+         "bfsc",
+         "bsc-home"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "aiims-kalyani-eosinophilia-pts3-2027",
+   "title": "Project Technical Support III, parasite infection study",
+   "org": "AIIMS Kalyani",
+   "level": "Central",
+   "state": "WB",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-28",
+   "closes": "2027-01-12",
+   "closesTime": "5:00 pm",
+   "closesNote": "Do both: email the form and papers to drnonika@gmail.com, and fill the Google Form in the notice.",
+   "dateDoubt": "The notice says 15 days from publishing and prints no last date. We counted 15 days from 28 December 2026, so apply early.",
+   "apply": "https://aiimskalyani.edu.in/",
+   "notice": "https://aiimskalyani.edu.in/aiimsapi/uploads/documents/general/recruitment_notification_pjt_tech_suppt_3_icmr_eosinophilia_project_microbiology_dept_aiims_kalyani__20261228_131002_848852f6.pdf",
+   "age": {
+    "max": 30,
+    "on": "2027-01-12",
+    "altOn": [
+     "2026-12-28"
+    ],
+    "doubt": "The notice does not say on which date age is counted."
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "Lab skills such as PCR, gel electrophoresis and staining are preferred."
+   ],
+   "notes": [
+    "The pay is ₹28,000 a month plus 30% HRA.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date:28.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last date: 15 days from the publication of the advertisement (till 5 PM of the Day 15)."
+    },
+    "age": {
+     "p": 1,
+     "t": "30 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "with first class + three years experiences or PG in relevant subjects."
+    },
+    "extra": {
+     "p": 1,
+     "t": "with first class + three years experiences or PG in relevant subjects."
+    }
+   },
+   "posts": [
+    {
+     "id": "pts3",
+     "name": "Project Technical Support III",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree or postgraduate degree in Microbiology, Zoology, Molecular Biology, Biochemistry or Biotechnology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "msc-marine",
+         "mtech"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-biotech"
+        ],
+        "maybe": [
+         "bsc-bio"
+        ],
+        "needs": [
+         "You have a first class degree and 3 years of experience."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "icmr-precise-scientist-3-2027",
+   "title": "Project Research Scientist-III (Medical), newborn care project",
+   "org": "Indian Council of Medical Research (ICMR), New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-28",
+   "closes": "2027-01-12",
+   "closesNote": "Fill the Google Form given in the notice.",
+   "dateDoubt": "The notice says 15 days from the advertisement and prints no last date. We counted 15 days from 28 December 2026, so apply early.",
+   "apply": "https://www.icmr.gov.in",
+   "notice": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798455165_advertisementprs_iiimedical-english.pdf",
+   "age": {
+    "max": 45,
+    "on": "2027-01-12"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "needs": [
+    "You have 3 years of experience after these degrees."
+   ],
+   "checks": [
+    "People in a regular government job cannot apply.",
+    "An MD in Pediatrics or Community Medicine, or a master's degree in public health, is preferred."
+   ],
+   "notes": [
+    "The pay is ₹93,000 a month plus HRA.",
+    "You cannot register for a Ph.D. while in this job."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 28.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "(Within 15 days from the date of advertisement)"
+    },
+    "age": {
+     "p": 1,
+     "t": "45 Years"
+    },
+    "relax": {
+     "p": 2,
+     "t": "Age relaxation will be as per the guidelines of ICMR."
+    },
+    "edu": {
+     "p": 1,
+     "t": "MBBS / BDS (+) Post Graduate Degree MD / MDS / MPH, including the integrated PG degrees with three years’ post qualification experience."
+    },
+    "extra": {
+     "p": 1,
+     "t": "MBBS / BDS (+) MPH or PhD with three years’ post qualification experience."
+    }
+   },
+   "posts": [
+    {
+     "id": "prs3",
+     "name": "Project Research Scientist-III (Medical)",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBBS or BDS, with an MD, MDS, MPH or Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "other"
+        ],
+        "degreeFields": [
+         "mbbs"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": "2026-12-24",
+   "id": "bsnl-chief-technology-officer-2027",
+   "title": "Chief Technology Officer",
+   "org": "Bharat Sanchar Nigam Limited (BSNL), New Delhi",
+   "level": "PSU",
+   "state": "DL",
+   "kind": "Contract (3 years, up to 5 years)",
+   "posted": "2026-12-18",
+   "closes": "2027-01-13",
+   "closesNote": "Send the signed form by post or by hand to the PGM (Recruitment), BSNL, Room 225, Eastern Court, Janpath, New Delhi 110001. Also email a scan to bsnlrectt@bsnl.co.in.",
+   "apply": "https://bsnl.co.in",
+   "notice": "https://bsnl.co.in/documents/career/Invitation_of_Applications_for_CTO.pdf",
+   "age": {
+    "min": 40,
+    "max": 59,
+    "on": "2027-01-13"
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have 20 years of experience: 10 in planning or running telecom networks, and 5 as a General Manager or above.",
+    "In the last 10 years you led a network of 10,000 sites, or 50 lakh users, or ₹500 crore of yearly spending.",
+    "You have hands-on 4G or 5G work, a proven cut in network cost, and know telecom rules."
+   ],
+   "checks": [
+    "Serving BSNL employees cannot apply."
+   ],
+   "notes": [
+    "The pay is ₹36 lakh a year, plus up to ₹10 lakh for results.",
+    "The fee is a bank draft of ₹1,000."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated:-18.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last date of Receipt/Submission of Application: 13.01.2027"
+    },
+    "age": {
+     "p": 7,
+     "t": "Not less than 40 and not more than 59 years as on the closing date of application."
+    },
+    "edu": {
+     "p": 7,
+     "t": "Full-time, regular B.E./B.Tech or equivalent engineering degree from a recognized institution in Electronics & Telecommunication, Electronics, Computer Science, Information Technology, Electrical or Instrumentation"
+    },
+    "extra": {
+     "p": 7,
+     "t": "At least 20 years of post-qualification executive experience"
+    }
+   },
+   "posts": [
+    {
+     "id": "cto",
+     "name": "Chief Technology Officer",
+     "vacancies": 1,
+     "edu": {
+      "text": "Full-time B.E./B.Tech in Electronics, Telecommunication, Computer Science, IT, Electrical or Instrumentation",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-ece",
+         "eng-cs",
+         "eng-elec",
+         "eng-instr",
+         "eng-eee"
+        ],
+        "maybe": [
+         "eng-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "svsu-palwal-deputy-librarian-062-2026",
+   "title": "Deputy Librarian",
+   "org": "Shri Vishwakarma Skill University, Palwal",
+   "level": "University",
+   "state": "HR",
+   "kind": "Regular job",
+   "posted": "2026-12-23",
+   "closes": "2027-01-13",
+   "closesTime": "5:00 pm",
+   "closesNote": "Your signed form, papers and fee slip must reach the Assistant Registrar (Estt.), Takshashila Bhawan, Shri Vishwakarma Skill University, Dudhola, Palwal 121002 by this time.",
+   "apply": "https://www.svsu.ac.in",
+   "notice": "https://svsu.ac.in/wp-content/uploads/2026/12/Deputy%20Lib-%20Advt%20No.%20SVSU-2026-Estt-NT-A%20&%20B-%20-062.pdf",
+   "age": {
+    "max": 50,
+    "on": "2027-01-13"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "needs": [
+    "At least 55% marks in the master's degree. The notice gives SC, ST and disabled people 5% relief, but this seat is General, so please ask.",
+    "You have a Ph.D. in library science, information science, documentation or archives.",
+    "You have 8 years of experience as an Assistant University Librarian or College Librarian.",
+    "You studied Hindi or Sanskrit up to 10th."
+   ],
+   "checks": [
+    "You can show new library services you started, including computer-based ones."
+   ],
+   "notes": [
+    "The only seat is General. People from reserved groups can apply for it on the General rules.",
+    "Age relaxation follows Haryana government rules. The notice prints no figure, so please ask.",
+    "The fee is ₹1,000. Women and reserved groups of Haryana pay ₹250. Disabled people of Haryana pay nothing.",
+    "The pay is Level 12 of Haryana."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 23/12/2026"
+    },
+    "dates": {
+     "p": 6,
+     "t": "on and before 13/01/2027 (up to 5.00PM)"
+    },
+    "age": {
+     "p": 7,
+     "t": "Age limit 50 years"
+    },
+    "edu": {
+     "p": 7,
+     "t": "A Master’s Degree in library science/ information science/ documentation science, with at least 55% marks"
+    },
+    "extra": {
+     "p": 7,
+     "t": "Eight years’ experience as an Assistant University Librarian/ College Librarian."
+    },
+    "seats": {
+     "p": 1,
+     "t": "01 (UR)"
+    },
+    "relax": {
+     "p": 3,
+     "t": "Relaxation in age shall be applicable as per the state Govt. of Haryana norms."
+    }
+   },
+   "posts": [
+    {
+     "id": "dl",
+     "name": "Deputy Librarian",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "Master's degree in Library, Information or Documentation Science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "library"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "cu-jammu-defence-families-fi-2027",
+   "title": "Field Investigator (part-time), defence families study",
+   "org": "Central University of Jammu",
+   "level": "Central",
+   "state": "JK",
+   "kind": "Part-time contract (6 months)",
+   "closes": "2027-01-14",
+   "closesTime": "11:59 pm",
+   "closesNote": "Email the filled form, CV, papers and a photo to anuradha.nss@cujammu.ac.in.",
+   "apply": "https://www.cujammu.ac.in",
+   "notice": "https://cujammu.ac.in/media/homepage/jobs/UNIV/221226_Advertisement_for_Research_Staff__FI__2169_1797591784.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "At least 55% marks in the master's degree."
+   ],
+   "checks": [
+    "People who have worked on research projects are preferred."
+   ],
+   "notes": [
+    "The pay is ₹20,000 a month.",
+    "The interview is in person. You can ask for an online one."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "on or before 14th January 2027 (by 11:59 PM)"
+    },
+    "age": {
+     "p": 2,
+     "t": "Date of Birth (DD/MM/YYYY)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Postgraduate in Social Science discipline with minimum 55% marks"
+    }
+   },
+   "posts": [
+    {
+     "id": "fi",
+     "name": "Field Investigator",
+     "vacancies": 1,
+     "edu": {
+      "text": "Postgraduate degree in a social science subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-sociology",
+         "econ"
+        ],
+        "maybe": [
+         "ma-other",
+         "msw"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "nit-calicut-rotor-jrf-2027",
+   "title": "Junior Research Fellow, bearing vibration project",
+   "org": "NIT Calicut",
+   "level": "Central",
+   "state": "KL",
+   "kind": "Contract (1 year, can be extended)",
+   "closes": "2027-01-15",
+   "closesTime": "5:00 pm",
+   "closesNote": "Email the filled form, CV and papers as one PDF to hodmed@nitc.ac.in, with a copy to allenanilkumar@nitc.ac.in and ashesh@nitc.ac.in.",
+   "apply": "https://nitc.ac.in",
+   "notice": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__c8c0de80-226f-49b2-8678-425b5465d63c_.pdf",
+   "age": {
+    "max": 40,
+    "on": "2027-01-15",
+    "altOn": [
+     "2027-01-22"
+    ],
+    "doubt": "The notice does not say on which date age is counted."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have passed GATE or CSIR-UGC NET."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month plus 20% HRA.",
+    "The interview is online, most likely on 22 January 2027.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "15th Jan 2027, 5 PM"
+    },
+    "age": {
+     "p": 1,
+     "t": "40 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Bachelor’s degree in Mechanical/Aerospace Engineering."
+    },
+    "extra": {
+     "p": 1,
+     "t": "Master’s and Bachelor’s degree in Physics, and having qualified CSIR-UGC NET or GATE."
+    }
+   },
+   "posts": [
+    {
+     "id": "jrf",
+     "name": "Junior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E./B.Tech in Mechanical or Aerospace Engineering, or both bachelor's and master's degrees in Physics",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-mech"
+        ],
+        "maybe": [
+         "eng-other"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "nit-goa-estate-engineer-67-2026",
+   "title": "Estate Engineer (temporary)",
+   "org": "NIT Goa",
+   "level": "Central",
+   "state": "GA",
+   "kind": "Temporary (6 months, can be extended by 6)",
+   "posted": "2026-12-26",
+   "closes": "2027-01-15",
+   "closesNote": "Fill the Google Form in the notice and attach the form and papers as one PDF.",
+   "apply": "https://nitgoa.ac.in",
+   "notice": "https://nitgoa.ac.in/uploads/Advt-EstateEngineer-26dec2026.pdf",
+   "age": {
+    "max": 50,
+    "on": "2027-01-15",
+    "altOn": [
+     "2026-12-26"
+    ],
+    "doubt": "The notice does not say on which date age is counted."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "First class in the engineering degree.",
+    "You have 7 years of experience in civil and electrical works, and have completed large building projects."
+   ],
+   "notes": [
+    "The pay is ₹56,000 to ₹70,000 a month.",
+    "The interview is in person. The time comes by email.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 26 /12/2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "Last date for application submission (via Google form): 15/01/2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Not more than 50 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "First-class Bachelor’s Degree or equivalent grade in Civil Engineering"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Minimum 07 years of relevant serving experience"
+    }
+   },
+   "posts": [
+    {
+     "id": "ee",
+     "name": "Estate Engineer",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree in Civil Engineering",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "prl-ahmedabad-basalt-assistant-18-2026",
+   "title": "Project Assistant, Kutch rock study",
+   "org": "Physical Research Laboratory (PRL), Ahmedabad",
+   "level": "Central",
+   "state": "GJ",
+   "kind": "Contract (1 year, up to 3 years)",
+   "closes": "2027-01-15",
+   "closesNote": "Email your CV, degrees and age proof as a PDF to prladmn@prl.res.in. Write “Application for Project Assistant” in the subject.",
+   "apply": "https://www.prl.res.in",
+   "notice": "https://www.prl.res.in/~notices/websitedocs/2026/12/18/PRL_website_advt_182026_Project_Assistant-18-12-2026-15-55-19.pdf",
+   "age": {
+    "max": 28,
+    "on": "2027-01-15"
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "Geology in both degrees, with some mineralogy and geochemistry, is preferred.",
+    "The notice prints a second address, prladmin@prl.res.in, at the end. If your email comes back, try that one."
+   ],
+   "notes": [
+    "The pay is ₹25,000 a month.",
+    "The interview is online.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "Last Date of receipt of applications: 15th January, 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Maximum 28 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Post Graduate Degree (M.Sc./MS/M.Tech) or above in Geology/ Applied Geology/ Earth and Environmental Sciences"
+    }
+   },
+   "posts": [
+    {
+     "id": "pa",
+     "name": "Project Assistant",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.Sc., M.S. or M.Tech in Geology, Applied Geology, or Earth and Environmental Sciences",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-geology"
+        ],
+        "maybe": [
+         "msc-other",
+         "mtech"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "nit-kurukshetra-mechanism-jrf-44-2026",
+   "title": "Junior Research Fellow, medical mechanism design project",
+   "org": "NIT Kurukshetra",
+   "level": "Central",
+   "state": "HR",
+   "kind": "Contract (1 year, up to 7 June 2029)",
+   "closes": "2027-01-15",
+   "closesNote": "Fill the Google Form in the notice and attach the form and papers as one PDF.",
+   "apply": "https://nitkkr.ac.in",
+   "notice": "https://nitkkr.ac.in/wp-content/uploads/2026/12/Advt.-No.-44-2026.pdf",
+   "age": {
+    "max": 32,
+    "on": "2027-01-15",
+    "altOn": [
+     "2027-01-28"
+    ],
+    "doubt": "The notice does not say on which date age is counted."
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "women": 5,
+    "womenMax": true,
+    "PwBD": 5,
+    "pwbd": "max"
+   },
+   "checks": [
+    "The printed pay is for people who passed NET, GATE or another central national exam. If you have not, please ask.",
+    "You should know MATLAB and ABAQUS."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month plus HRA for 2 years, then ₹42,000 plus HRA.",
+    "There is a written test and an interview at the institute in the fourth week of January. People with GATE skip the written test."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "The last date for application submission is 15.01.2027"
+    },
+    "age": {
+     "p": 2,
+     "t": "Age limit 32 years"
+    },
+    "relax": {
+     "p": 2,
+     "t": "Upper age limit is relaxed by up to 5 years for SC/ST/Women and Physically handicapped candidates. The upper age limit is relaxed by up to 3 years for OBC NCL candidates."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Full-time M.Tech/M.E. (Mechanical Engineering or relevant/allied branches, preferably Machine Design specialization)"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Full-time Bachelor’s Degree in Engineering/Technology or equivalent with a minimum of 75% marks in aggregate or 8.0 CGPA"
+    }
+   },
+   "posts": [
+    {
+     "id": "jrf",
+     "name": "Junior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "Full-time M.E./M.Tech in Mechanical or an allied branch, or a full-time engineering degree with high marks",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech"
+        ],
+        "needs": [
+         "You have 60% marks or 6.5 CGPA in your M.E./M.Tech, or 75% marks or 8.0 CGPA in your engineering degree."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ],
+        "needs": [
+         "You have 75% marks or 8.0 CGPA in your engineering degree."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": "2026-12-28",
+   "id": "tripura-swimming-head-coach-2027",
+   "title": "Head Coach, Swimming",
+   "org": "Directorate of Youth Affairs and Sports, Tripura",
+   "level": "State",
+   "state": "TR",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-21",
+   "closes": "2027-01-15",
+   "closesTime": "5:30 pm",
+   "closesNote": "Your signed form and copies must reach the Director, Youth Affairs and Sports, 4th Floor, Shiksha Bhawan, Office Lane, Agartala 799001 by this time.",
+   "apply": "https://yas.tripura.gov.in",
+   "notice": "https://yas.tripura.gov.in/sites/default/files/2026-12/Advertisement%20for%20Head%20Coach%20Swimming.pdf",
+   "age": {
+    "max": 65,
+    "on": "2027-01-15",
+    "notCompleted": true
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have 10 years of experience in coaching swimming.",
+    "You have a coaching diploma (SAI NS NIS or similar), a federation certificate, and played for India at the Olympics, World Cup or World Championship; or you coached Indian teams, won a Dronacharya, Arjuna or Dhyan Chand award, or trained international medal winners."
+   ],
+   "checks": [
+    "Permanent staff of the Sports Authority of India must write to it instead of using this notice. Other government staff can come only on deputation.",
+    "You need basic computer skills."
+   ],
+   "notes": [
+    "The pay is ₹1,00,000 to ₹1,50,000 a month.",
+    "The work is at the Khelo India centre in Badharghat, Agartala.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated. 21/12/…2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "applications received after 15.01.2027 (5:30 PM) shall not be entertained"
+    },
+    "age": {
+     "p": 2,
+     "t": "The candidate must not have attained 65 years of age as on the last date of receipt of Application."
+    },
+    "edu": {
+     "p": 2,
+     "t": "Diploma in Coaching from SAI NS NIS or from any other recognized Indian / Foreign University"
+    },
+    "extra": {
+     "p": 2,
+     "t": "Minimum 10 years of Experience of coaching is required in Swimming."
+    }
+   },
+   "posts": [
+    {
+     "id": "hc",
+     "name": "Head Coach, Swimming",
+     "vacancies": 1,
+     "edu": {
+      "text": "Coaching diploma with international play, or a strong record of coaching at national level",
+      "anyOf": [
+       {
+        "need": "none"
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "lateri-urban-planning-expert-2027",
+   "title": "Urban Planning Expert",
+   "org": "Nagar Parishad Lateri, Vidisha",
+   "level": "State",
+   "state": "MP",
+   "kind": "Contract",
+   "posted": "2026-12-16",
+   "closes": "2027-01-16",
+   "closesNote": "Your form must reach Nagar Parishad Lateri, District Vidisha 464114 by this day.",
+   "apply": "https://www.mpurban.gov.in",
+   "notice": "https://mpurban.gov.in/Uploaded%20Document/Advertisement/22122026124715UADDLATERI1756.pdf",
+   "age": {
+    "min": 21,
+    "max": 64,
+    "on": "2026-01-01"
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have 3 years of experience."
+   ],
+   "notes": [
+    "The pay is ₹30,000 a month.",
+    "The only seat is General.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "लटेरी दिनांक 16.12.2026",
+     "en": "Lateri, dated 16.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "आवेदन प्रपत्र प्राप्त होने की अंतिम तिथि 16.01.2027",
+     "en": "Last date for receiving the application form: 16.01.2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "निर्धारित आयु सीमा 01.01.2026 की स्थिति में न्यूनतम 21 वर्ष तथा अधिकतम 64 वर्ष।",
+     "en": "The age limit as on 01.01.2026 is at least 21 years and at most 64 years."
+    },
+    "edu": {
+     "p": 1,
+     "t": "बी. प्लान/बी.आर्क/बी.टेक (सिविल) तथा मास्टर ऑफ प्लानिंग– अर्बन प्लानिंग/ट्रांसपोर्ट प्लानिंग/हाउसिंग/पर्यावरण प्लानिंग/इन्फ्रास्ट्रक्चर प्लानिंग/अर्बन एवं रीजनल प्लानिंग और समकक्ष",
+     "en": "B.Plan, B.Arch or B.Tech (Civil), and a Master of Planning in urban, transport, housing, environment, infrastructure, or urban and regional planning, or equivalent"
+    },
+    "extra": {
+     "p": 1,
+     "t": "अनुभव…03 वर्ष",
+     "en": "Experience: 3 years"
+    },
+    "seats": {
+     "p": 1,
+     "t": "अनारक्षित…01",
+     "en": "Unreserved: 1"
+    }
+   },
+   "posts": [
+    {
+     "id": "upe",
+     "name": "Urban Planning Expert",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "B.Plan, B.Arch or B.Tech (Civil), and a Master of Planning (urban, transport, housing, environment, infrastructure or regional)",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "other"
+        ],
+        "degreeFields": [
+         "barch",
+         "eng-civil",
+         "other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": "2026-12-28",
+   "id": "cluster-university-jammu-registrar-04-2026",
+   "title": "Registrar",
+   "org": "Cluster University of Jammu",
+   "level": "University",
+   "state": "JK",
+   "kind": "Fixed term (5 years)",
+   "posted": "2026-12-22",
+   "closes": "2027-01-17",
+   "closesNote": "Apply on the university portal. Then the printout and papers must reach the university by post by 27 January 2027.",
+   "apply": "https://www.clujammu.ac.in",
+   "notice": "https://clujammu.ac.in/v1/notificationupload/517416164_Advertisement%20for%20the%20post%20of%20Registrar%20-%202026%20(FINAL%20ADVERTISEMENT).pdf",
+   "age": {
+    "max": 55,
+    "on": "2027-01-17",
+    "notCompleted": true,
+    "altOn": [
+     "2026-12-22"
+    ],
+    "doubt": "The notice does not say on which date age is counted."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "At least 55% marks in the master's degree, or 50% if you already work in the university system as a senior teacher or officer.",
+    "You have 15 years as Assistant Professor (level 11 or above), 8 years at level 12, similar research work, or 15 years in administration with 8 as Deputy Registrar."
+   ],
+   "checks": [
+    "If you have a job, send the printout through your employer."
+   ],
+   "notes": [
+    "The pay scale is ₹1,44,200 to ₹2,18,200 (Level 14).",
+    "The fee is ₹1,500. Pay it online.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 22.12.2026"
+    },
+    "dates": {
+     "p": 3,
+     "t": "Last date for Submission of complete Online Application through the Portal 17.01.2027"
+    },
+    "age": {
+     "p": 2,
+     "t": "The applicant should be below the age of 55 years."
+    },
+    "edu": {
+     "p": 2,
+     "t": "Master's Degree with atleast 55% of the marks or its equivalent Grade of “B”"
+    },
+    "extra": {
+     "p": 2,
+     "t": "15 years of administrative experience, of which 08 years shall be as Deputy Registrar or an equivalent post."
+    }
+   },
+   "posts": [
+    {
+     "id": "reg",
+     "name": "Registrar",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master's degree in any subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any"
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
   }
  ]
 }
