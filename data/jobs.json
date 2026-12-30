@@ -102429,6 +102429,3599 @@
      }
     }
    ]
+  },
+  {
+   "id": "ser-apprentices-2027",
+   "title": "Act Apprentices",
+   "org": "Railway Recruitment Cell, South Eastern Railway",
+   "level": "Railway",
+   "kind": "Apprenticeship",
+   "vacancies": 3565,
+   "opens": "2026-12-30",
+   "posted": "2026-12-30",
+   "closes": "2027-01-29",
+   "closesTime": "11:59 pm",
+   "apply": "https://www.rrcser.co.in/",
+   "notice": "https://rrcser.co.in/pdf/Notification%20for%20Act%20Apprentices%202026-27%20SER.pdf",
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Closing date for submission of online application: 29/01/2027 (23:59 Hrs)"
+    },
+    "posted": {
+     "p": 1,
+     "t": "dated 30/12/2026"
+    },
+    "age": {
+     "p": 1,
+     "t": "The candidates should have completed 15 years of age and should not have completed 24 years of age as on 01.01.2027."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Upper age limit is relaxable by 05 years in case of SC/ST candidates, 3 years in case of OBC candidates and 10 years for Physically Handicapped candidates."
+    },
+    "edu": {
+     "p": 1,
+     "t": "with minimum 50% marks in aggregate (excluding additional subjects) and an ITI Pass certificate (in the trade in which Apprenticeship is to be done) granted by the NCVT/SCVT."
+    }
+   },
+   "age": {
+    "min": 15,
+    "max": 24,
+    "on": "2027-01-01",
+    "notCompleted": true
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "PwBD": 10,
+    "pwbd": "unclear",
+    "esm": {
+     "type": "service",
+     "plus": 3
+    }
+   },
+   "pwbdNote": "The notice lists the disabilities accepted for each trade, and says low vision does not fit these seats. Check the table on page 10.",
+   "needs": [
+    "At least 50% marks in 10th."
+   ],
+   "notes": [
+    "The fee is ₹100. SC, ST, women and people with disabilities pay nothing.",
+    "Selection is by 10th marks, separately for each trade.",
+    "The places are in 34 units in Kharagpur, Adra, Chakradharpur, Ranchi and nearby. We added up the seats for each trade."
+   ],
+   "posts": [
+    {
+     "id": "fitter",
+     "name": "Fitter",
+     "vacancies": 997,
+     "edu": {
+      "text": "10th with an ITI in Fitter",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "fitter"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "electrician",
+     "name": "Electrician",
+     "vacancies": 377,
+     "edu": {
+      "text": "10th with an ITI in Electrician",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "electrician"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "welder",
+     "name": "Welder (Gas and Electric)",
+     "vacancies": 294,
+     "edu": {
+      "text": "10th with an ITI in Welder (Gas and Electric)",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "welder"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "welder-special",
+     "name": "Structural Welder (174) and Advance Welder (130)",
+     "vacancies": 304,
+     "edu": {
+      "text": "10th with an ITI in Structural Welder or Advance Welder, whichever trade you choose",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [],
+        "maybe": [
+         "welder"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "painter",
+     "name": "Painter (General)",
+     "vacancies": 211,
+     "edu": {
+      "text": "10th with an ITI in Painter (General)",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "painter"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "carpenter",
+     "name": "Carpenter",
+     "vacancies": 181,
+     "edu": {
+      "text": "10th with an ITI in Carpenter",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "carpenter"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "machinist-grinder",
+     "name": "Machinist (Grinder)",
+     "vacancies": 116,
+     "edu": {
+      "text": "10th with an ITI in Machinist (Grinder)",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "machinist-grinder"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "mason",
+     "name": "Mason",
+     "vacancies": 116,
+     "edu": {
+      "text": "10th with an ITI in Mason",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "mason"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "surveyor",
+     "name": "Surveyor",
+     "vacancies": 116,
+     "edu": {
+      "text": "10th with an ITI in Surveyor",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "surveyor"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "mechanic-diesel",
+     "name": "Mechanic (Diesel)",
+     "vacancies": 94,
+     "edu": {
+      "text": "10th with an ITI in Mechanic (Diesel)",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "mechanic-diesel"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "machinist",
+     "name": "Machinist",
+     "vacancies": 75,
+     "edu": {
+      "text": "10th with an ITI in Machinist",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "machinist"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "electronics-mechanic",
+     "name": "Electronics Mechanic",
+     "vacancies": 60,
+     "edu": {
+      "text": "10th with an ITI in Electronics Mechanic",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "electronics-mechanic"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "draughtsman-civil",
+     "name": "Draughtsman (Civil)",
+     "vacancies": 58,
+     "edu": {
+      "text": "10th with an ITI in Draughtsman (Civil)",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "draughtsman-civil"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "refrigeration",
+     "name": "Refrigeration and AC Mechanic",
+     "vacancies": 47,
+     "edu": {
+      "text": "10th with an ITI in Refrigeration and AC Mechanic",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "refrigeration"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "wireman",
+     "name": "Wireman",
+     "vacancies": 41,
+     "edu": {
+      "text": "10th with an ITI in Wireman",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "wireman"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "turner",
+     "name": "Turner",
+     "vacancies": 39,
+     "edu": {
+      "text": "10th with an ITI in Turner",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "turner"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "lineman",
+     "name": "Lineman",
+     "vacancies": 28,
+     "edu": {
+      "text": "10th with an ITI in Lineman",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "lineman"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "blacksmith",
+     "name": "Blacksmith / Forger and Heat Treater",
+     "vacancies": 15,
+     "edu": {
+      "text": "10th with an ITI in Blacksmith / Forger and Heat Treater",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "blacksmith"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "other",
+     "name": "Other trades: Machine Tool Maintenance (126), Quality Assurance Assistant (116), Gas Cutter (116), Electrical Winder (26), Hammer Man (10), Trimmer (1), Cable Jointer / Crane Operator (1)",
+     "vacancies": 396,
+     "edu": {
+      "text": "10th with an ITI in exactly the trade you choose",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [],
+        "maybe": [
+         "other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "kea-motor-vehicle-inspector-2027",
+   "title": "Motor Vehicle Inspector",
+   "org": "Karnataka Examinations Authority (KEA)",
+   "level": "State",
+   "state": "KA",
+   "kind": "Regular job",
+   "vacancies": 70,
+   "opens": "2026-12-29",
+   "posted": "2026-12-29",
+   "closes": "2027-01-25",
+   "closesNote": "The fee can be paid up to 26.01.2027.",
+   "apply": "https://cetonline.karnataka.gov.in/kea/",
+   "notice": "https://cetonline.karnataka.gov.in/keawebentry456/rtorpc2026/Notification_RPCkannada.pdf",
+   "src": {
+    "dates": {
+     "p": 4,
+     "t": "29.12.2026 … 25.01.2027 … 26.01.2027",
+     "en": "Form opens 29.12.2026, last date 25.01.2027, fee until 26.01.2027"
+    },
+    "posted": {
+     "p": 1,
+     "t": "29-12-2026",
+     "en": "Date: 29-12-2026"
+    },
+    "age": {
+     "p": 3,
+     "t": "40 ವರ್ಷಗಳು … 43 ವರ್ಷಗಳು … 45 ವರ್ಷಗಳು",
+     "en": "Minimum 18 years on the last date to apply. Maximum: General 40 years, Category 2A/2B/3A/3B 43 years, SC/ST/Category-1 45 years."
+    },
+    "relax": {
+     "p": 4,
+     "t": "10 ವರ್ಷಗಳು",
+     "en": "10 more years for people with disabilities and for widows. Ex-servicemen: years of service plus 3 (page 3)."
+    },
+    "edu": {
+     "p": 1,
+     "t": "ಆಟೋಮೊಬೈಲ್ ಇಂಜಿನಿಯರಿಂಗ್ ಅಥವಾ ಮೆಕ್ಯಾನಿಕಲ್ ಇಂಜಿನಿಯರಿಂಗ್",
+     "en": "Passed SSLC, and holds a three-year diploma in Automobile Engineering or Mechanical Engineering, or a degree in Automobile Engineering or Mechanical Engineering"
+    },
+    "extra": {
+     "p": 1,
+     "t": "168 ಸೆಂ.ಮೀ. … 157 ಸೆಂ.ಮೀ.ಗಳು … 49 ಕೆ.ಜಿ.",
+     "en": "Men: height 168 cm. Women: height 157 cm, minimum weight 49 kg"
+    }
+   },
+   "age": {
+    "min": 18,
+    "max": 40,
+    "on": "2027-01-25",
+    "maxFor": {
+     "OBC": 43,
+     "SC": 45,
+     "ST": 45
+    }
+   },
+   "relax": {
+    "PwBD": 10,
+    "pwbd": "add",
+    "esm": {
+     "type": "service",
+     "plus": 3
+    },
+    "widow": "Widows get 10 more years."
+   },
+   "pwbdNote": "The disabled seats are only for leprosy cured, acid attack and mental illness. Everyone must also pass the medical test.",
+   "edu": {
+    "text": "10th, and a 3-year diploma or a degree in Automobile or Mechanical Engineering",
+    "by": "2027-01-25",
+    "anyOf": [
+     {
+      "need": "diploma",
+      "fields": [
+       "auto",
+       "mech"
+      ]
+     },
+     {
+      "need": "degree",
+      "fields": [
+       "eng-mech"
+      ],
+      "maybe": [
+       "eng-other"
+      ]
+     }
+    ]
+   },
+   "language": {
+    "name": "Kannada",
+    "states": [
+     "KA"
+    ],
+    "text": "You studied Kannada in 10th, or you will pass a Kannada test (50 out of 150 marks)."
+   },
+   "needs": [
+    "You have a licence to drive a motorcycle with gears and a light motor vehicle.",
+    "You meet the body standards. Men: 168 cm tall, chest 86 cm when expanded. Women: 157 cm tall, 49 kg. Eyesight, hearing and legs are also checked."
+   ],
+   "notes": [
+    "The pay scale is ₹54,175 to ₹99,400. The exam is on 14 March 2027.",
+    "For OBC we used the limit for categories 2A, 2B, 3A and 3B. Category-1 gets 45.",
+    "The fee is ₹750, or ₹500 for SC, ST, Category-1 and ex-servicemen, and ₹250 for people with disabilities."
+   ],
+   "posts": [
+    {
+     "id": "mvi",
+     "name": "Motor Vehicle Inspector",
+     "vacancies": 70
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "kea-motor-vehicle-inspector-kk-2027",
+   "title": "Motor Vehicle Inspector (Kalyana Karnataka posts)",
+   "org": "Karnataka Examinations Authority (KEA)",
+   "level": "State",
+   "state": "KA",
+   "kind": "Regular job",
+   "vacancies": 14,
+   "opens": "2026-12-29",
+   "posted": "2026-12-29",
+   "closes": "2027-01-25",
+   "closesNote": "The fee can be paid up to 26.01.2027.",
+   "apply": "https://cetonline.karnataka.gov.in/kea/",
+   "notice": "https://cetonline.karnataka.gov.in/keawebentry456/rtokk2026/Notification_KKkannada.pdf",
+   "src": {
+    "dates": {
+     "p": 4,
+     "t": "29.12.2026 … 25.01.2027 … 26.01.2027",
+     "en": "Form opens 29.12.2026, last date 25.01.2027, fee until 26.01.2027"
+    },
+    "posted": {
+     "p": 1,
+     "t": "29-12-2026",
+     "en": "Date: 29-12-2026"
+    },
+    "age": {
+     "p": 3,
+     "t": "40 ವರ್ಷಗಳು … 43 ವರ್ಷಗಳು … 45 ವರ್ಷಗಳು",
+     "en": "Minimum 18 years on the last date to apply. Maximum: General 40 years, Category 2A/2B/3A/3B 43 years, SC/ST/Category-1 45 years."
+    },
+    "relax": {
+     "p": 4,
+     "t": "10 ವರ್ಷಗಳು",
+     "en": "10 more years for people with disabilities and for widows. Ex-servicemen: years of service plus 3 (page 3)."
+    },
+    "edu": {
+     "p": 1,
+     "t": "ಆಟೋಮೊಬೈಲ್ ಇಂಜಿನಿಯರಿಂಗ್ ಅಥವಾ ಮೆಕ್ಯಾನಿಕಲ್ ಇಂಜಿನಿಯರಿಂಗ್",
+     "en": "Passed SSLC, and holds a three-year diploma in Automobile Engineering or Mechanical Engineering, or a degree in Automobile Engineering or Mechanical Engineering"
+    },
+    "extra": {
+     "p": 1,
+     "t": "168 ಸೆಂ.ಮೀ. … 157 ಸೆಂ.ಮೀ.ಗಳು … 49 ಕೆ.ಜಿ.",
+     "en": "Men: height 168 cm. Women: height 157 cm, minimum weight 49 kg"
+    }
+   },
+   "age": {
+    "min": 18,
+    "max": 40,
+    "on": "2027-01-25",
+    "maxFor": {
+     "OBC": 43,
+     "SC": 45,
+     "ST": 45
+    }
+   },
+   "relax": {
+    "PwBD": 10,
+    "pwbd": "add",
+    "esm": {
+     "type": "service",
+     "plus": 3
+    },
+    "widow": "Widows get 10 more years."
+   },
+   "pwbdNote": "The disabled seats are only for leprosy cured, acid attack and mental illness. Everyone must also pass the medical test.",
+   "edu": {
+    "text": "10th, and a 3-year diploma or a degree in Automobile or Mechanical Engineering",
+    "by": "2027-01-25",
+    "anyOf": [
+     {
+      "need": "diploma",
+      "fields": [
+       "auto",
+       "mech"
+      ]
+     },
+     {
+      "need": "degree",
+      "fields": [
+       "eng-mech"
+      ],
+      "maybe": [
+       "eng-other"
+      ]
+     }
+    ]
+   },
+   "language": {
+    "name": "Kannada",
+    "states": [
+     "KA"
+    ],
+    "text": "You studied Kannada in 10th, or you will pass a Kannada test (50 out of 150 marks)."
+   },
+   "needs": [
+    "You have a licence to drive a motorcycle with gears and a light motor vehicle.",
+    "You meet the body standards. Men: 168 cm tall, chest 86 cm when expanded. Women: 157 cm tall, 49 kg. Eyesight, hearing and legs are also checked.",
+    "The posts are in the Kalyana Karnataka cadre. You need the local (371-J) certificate to claim that reservation. The seat list is separate, so check it."
+   ],
+   "notes": [
+    "The pay scale is ₹54,175 to ₹99,400. The exam is on 13 March 2027.",
+    "For OBC we used the limit for categories 2A, 2B, 3A and 3B. Category-1 gets 45.",
+    "The fee is ₹750, or ₹500 for SC, ST, Category-1 and ex-servicemen, and ₹250 for people with disabilities."
+   ],
+   "posts": [
+    {
+     "id": "mvi",
+     "name": "Motor Vehicle Inspector",
+     "vacancies": 14
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "bsf-deputy-commandant-pilot-2027",
+   "title": "Deputy Commandant (Pilot), Helicopter",
+   "org": "Border Security Force (BSF)",
+   "level": "Central",
+   "kind": "Regular job",
+   "vacancies": 6,
+   "opens": "2026-12-19",
+   "closes": "2027-01-17",
+   "closesTime": "11:59 pm",
+   "apply": "https://rectt.bsf.gov.in",
+   "notice": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1797592284.pdf",
+   "gender": [
+    "M"
+   ],
+   "age": {
+    "max": 35,
+    "on": "2027-01-17",
+    "altExtra": 5,
+    "doubt": "Central government officers with 3 years of regular service, and people who lived in Jammu and Kashmir from 1980 to 1989, get 5 more years."
+   },
+   "relax": {
+    "OBC": 3,
+    "reservedOnly": true
+   },
+   "edu": {
+    "text": "Graduate in any subject, with a Commercial Helicopter Pilot's Licence",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": "any"
+     }
+    ]
+   },
+   "needs": [
+    "You hold a current Commercial Helicopter Pilot's Licence, a Flight Radio Telephone Operator's Licence and an Instrument Rating.",
+    "You have at least 200 hours of flying experience.",
+    "You are at least 165 cm tall, and your chest is 81 cm when expanded."
+   ],
+   "notes": [
+    "An older copy of this notice said 12 January. The newer copy gives 17 January 2027.",
+    "The pay scale is ₹67,700 to ₹2,08,700. Selection is by papers, interview and a medical test.",
+    "The fee is ₹400 for General and OBC."
+   ],
+   "src": {
+    "dates": {
+     "p": 6,
+     "t": "will be closed on 17/01/2027 at 11:59 PM"
+    },
+    "gender": {
+     "p": 1,
+     "t": "Male Indian"
+    },
+    "age": {
+     "p": 2,
+     "t": "Not exceeding 35 years"
+    },
+    "relax": {
+     "p": 2,
+     "t": "Age relaxation to different category of eligible candidates for the posts will only be given according to vacancy exists in respective category."
+    },
+    "edu": {
+     "p": 3,
+     "t": "Graduate with current Commercial Helicopter Pilot"
+    },
+    "extra": {
+     "p": 3,
+     "t": "Total flying experience of 200 hrs."
+    }
+   },
+   "posts": [
+    {
+     "id": "pilot",
+     "name": "Deputy Commandant (Pilot), Dhruv helicopter",
+     "vacancies": 6,
+     "seats": {
+      "UR": 5,
+      "OBC": 1
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "jsou-registrar-accountant-2027",
+   "title": "Registrar (Examination), Deputy Registrar, Section Officer and Accountant",
+   "org": "Jharkhand State Open University, Ranchi",
+   "level": "University",
+   "state": "JH",
+   "kind": "Contract (2 years)",
+   "vacancies": 4,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-13",
+   "closesTime": "5:00 pm",
+   "closesNote": "Your papers must reach the Registrar by this day, by speed post only. Address: Chauhan Building, 2nd floor, near CMPDI, Kanke Road, Ranchi 834008.",
+   "apply": "https://jsou.ac.in/",
+   "notice": "https://jsou.ac.in/wp-content/uploads/2026/12/JSOU-ADVERTISEMNT.pdf",
+   "notes": [
+    "Send a separate form and fee for each post.",
+    "The fee is a bank draft of ₹1,000 for General and OBC, and ₹250 for SC, ST and EWS.",
+    "All 4 seats are General, but people of every category can apply."
+   ],
+   "src": {
+    "dates": {
+     "p": 3,
+     "t": "Applications must reach the University latest by 13th January 2027."
+    },
+    "age": {
+     "p": 3,
+     "t": "Age shall be reckoned on the date of publication of this advertisement on the University website."
+    },
+    "relax": {
+     "p": 3,
+     "t": "disability-related concessions shall apply wherever admissible"
+    },
+    "edu": {
+     "p": 2,
+     "t": "A Master’s degree with at least 55% marks or an equivalent grade in a point scale wherever grading is followed"
+    }
+   },
+   "posts": [
+    {
+     "id": "registrar",
+     "name": "Registrar (Examination) (₹1,44,200 a month)",
+     "age": {
+      "max": 55,
+      "on": "2026-12-23",
+      "altOn": [
+       "2026-12-30"
+      ],
+      "doubt": "Age is counted on the day the notice went on the university website. We used 23 December 2026, the date on the signed notice."
+     },
+     "relax": {
+      "SC": 2,
+      "ST": 2,
+      "OBC": 2,
+      "EWS": 2,
+      "unclear": true
+     },
+     "edu": {
+      "text": "Master's degree in any subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any"
+       }
+      ]
+     },
+     "needs": [
+      "At least 55% marks in the master's degree.",
+      "You have 15 years as Assistant Professor (level 11 or above), 8 years at level 12, similar research work, or 15 years in administration with 8 as Deputy Registrar."
+     ],
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     }
+    },
+    {
+     "id": "deputy",
+     "name": "Deputy Registrar (₹78,800 a month)",
+     "age": {
+      "max": 55,
+      "on": "2026-12-23",
+      "altOn": [
+       "2026-12-30"
+      ],
+      "doubt": "Age is counted on the day the notice went on the university website. We used 23 December 2026, the date on the signed notice."
+     },
+     "relax": {
+      "SC": 2,
+      "ST": 2,
+      "OBC": 2,
+      "EWS": 2,
+      "unclear": true
+     },
+     "edu": {
+      "text": "Master's degree in any subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any"
+       }
+      ]
+     },
+     "needs": [
+      "At least 55% marks in the master's degree.",
+      "You have 9 years as Assistant Professor (level 10 or above) with administration work, similar research work, or 5 years as Assistant Registrar."
+     ],
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     }
+    },
+    {
+     "id": "section-officer",
+     "name": "Section Officer (₹44,900 a month)",
+     "age": {
+      "max": 30,
+      "on": "2026-12-23",
+      "altOn": [
+       "2026-12-30"
+      ],
+      "doubt": "Age is counted on the day the notice went on the university website. We used 23 December 2026, the date on the signed notice."
+     },
+     "relax": {
+      "SC": 5,
+      "ST": 5,
+      "OBC": 5,
+      "EWS": 5,
+      "unclear": true
+     },
+     "edu": {
+      "text": "Graduate in any subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     },
+     "needs": [
+      "You know computers, office notes and letters, and staff and accounts work."
+     ],
+     "src": {
+      "relax": {
+       "p": 3,
+       "t": "Section Officer 30 years 35 years (5 years’ relaxation)"
+      },
+      "edu": {
+       "p": 2,
+       "t": "A Bachelor’s degree in any discipline from a recognised University or Institute."
+      }
+     },
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     }
+    },
+    {
+     "id": "accountant",
+     "name": "Accountant (₹35,400 a month)",
+     "age": {
+      "max": 30,
+      "on": "2026-12-23",
+      "altOn": [
+       "2026-12-30"
+      ],
+      "doubt": "Age is counted on the day the notice went on the university website. We used 23 December 2026, the date on the signed notice."
+     },
+     "relax": {
+      "SC": 5,
+      "ST": 5,
+      "OBC": 5,
+      "EWS": 5,
+      "unclear": true
+     },
+     "edu": {
+      "text": "Degree in Commerce, Economics, Mathematics or Statistics",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bcom",
+         "ba-econ",
+         "bsc-maths",
+         "bsc-stats"
+        ],
+        "maybe": [
+         "bsc-pcm",
+         "ba-social",
+         "ba"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You know accounts, computers and Tally well."
+     ],
+     "src": {
+      "relax": {
+       "p": 3,
+       "t": "30 years 35 years (5 years’ relaxation)"
+      },
+      "edu": {
+       "p": 2,
+       "t": "A Bachelor’s degree in Commerce, Economics, Mathematics or Statistics"
+      }
+     },
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "csl-kolkata-pm-internship-2027",
+   "title": "Intern (PM Internship Scheme, 9 months), Kolkata",
+   "org": "Cochin Shipyard Limited, Kolkata Ship Repair Unit",
+   "level": "PSU",
+   "state": "WB",
+   "kind": "Internship",
+   "vacancies": 4,
+   "opens": "2026-12-29",
+   "closes": "2027-01-21",
+   "apply": "https://pminternship.mca.gov.in/",
+   "notice": "https://cochinshipyard.in/uploads/career/7fa358b6a41750cf08824769b00b0d18.pdf",
+   "age": {
+    "min": 18,
+    "max": 25,
+    "on": "2027-01-21",
+    "altOn": [
+     "2026-12-29"
+    ],
+    "doubt": "The notice gives no date for counting age, so we used the last date to apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "excludesAll": {
+    "pg": [
+     "mba-hr",
+     "mba-fin",
+     "mba-mktg",
+     "mba-other",
+     "ca-cma"
+    ],
+    "degree": [
+     "mbbs"
+    ],
+    "text": "People with a CA, CMA, CS, MBA, MBBS, BDS, MD, MS, MPhil or PhD cannot apply."
+   },
+   "needs": [
+    "No one in your family earned more than ₹12 lakh in the last financial year or has a permanent government job."
+   ],
+   "checks": [
+    "You are not from an IIT, IIM, IISER, NID, IIIT or National Law University, and have done no apprenticeship.",
+    "The notice does not mention extra years for any category. If you are over the limit, ask the office before you apply."
+   ],
+   "notes": [
+    "There is no fee. Selection is by marks in the course asked for.",
+    "An older copy gave 13 January. The new notice of 28 December gives 21 January 2027."
+   ],
+   "src": {
+    "dates": {
+     "p": 5,
+     "t": "Last Date of Online Application: 21.01.2027"
+    },
+    "age": {
+     "p": 2,
+     "t": "18-25 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Pass in XIIth standard / ITI (National Trade Certificate - NTC)."
+    },
+    "extra": {
+     "p": 2,
+     "t": "If any member of the family is a permanent/regular government employee."
+    },
+    "excludes": {
+     "p": 2,
+     "t": "Those having qualifications such as CA, CMA, CS, MBBS, BDS, MD, MS, MBA or equivalent, MPhil and PhD."
+    }
+   },
+   "posts": [
+    {
+     "id": "warehouse",
+     "name": "Warehouse Assistant Intern (₹11,000 a month)",
+     "edu": {
+      "text": "12th pass, or ITI in any trade",
+      "anyOf": [
+       {
+        "need": "12",
+        "fields": "any"
+       },
+       {
+        "need": "iti",
+        "fields": "any"
+       }
+      ]
+     },
+     "vacancies": 1
+    },
+    {
+     "id": "machinist",
+     "name": "Machinist Intern (₹11,000 a month)",
+     "edu": {
+      "text": "10th with an ITI in Machinist",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "machinist"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Pass in Xth standard."
+      }
+     },
+     "vacancies": 1
+    },
+    {
+     "id": "electrician",
+     "name": "Electrician Intern (₹11,000 a month)",
+     "edu": {
+      "text": "10th with an ITI in Electrician",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "electrician"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Pass in Xth standard."
+      }
+     },
+     "vacancies": 1
+    },
+    {
+     "id": "it",
+     "name": "Information Technology Intern (₹13,000 a month)",
+     "edu": {
+      "text": "Diploma in Information Technology",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "cs"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "A Diploma in Engineering or Technology granted by a University in relevant discipline."
+      }
+     },
+     "vacancies": 1
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "rites-ut-testing-engineer-2027",
+   "title": "Engineer (UT Testing), Bengaluru",
+   "org": "RITES",
+   "level": "PSU",
+   "state": "KA",
+   "kind": "Contract (1 year, can be extended)",
+   "vacancies": 3,
+   "opens": "2026-12-29",
+   "closes": "2027-01-18",
+   "apply": "https://www.rites.com/Career",
+   "notice": "https://www.rites.com/Upload/Career/Hindi_advt_for_VC_No_CL_08-R2_26_(2)_pdf-2026-Dec-29-16-5-45.pdf",
+   "age": {
+    "max": 40,
+    "on": "2027-01-18"
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "PwBD": 10,
+    "pwbd": "add",
+    "reservedOnly": true
+   },
+   "pwbdNote": "Only for one arm or one leg affected, leprosy cured, and acid attack victims.",
+   "edu": {
+    "text": "Full-time diploma or degree in Mechanical or Metallurgical Engineering",
+    "anyOf": [
+     {
+      "need": "diploma",
+      "fields": [
+       "mech"
+      ],
+      "maybe": [
+       "other"
+      ],
+      "needs": [
+       "You have 5 years of experience after your diploma."
+      ]
+     },
+     {
+      "need": "degree",
+      "fields": [
+       "eng-mech"
+      ],
+      "maybe": [
+       "eng-other"
+      ],
+      "needs": [
+       "You have 2 years of experience after your degree."
+      ]
+     }
+    ]
+   },
+   "needs": [
+    "You hold a UT Level 2 certificate from ASNT or ISNT.",
+    "60% marks (50% on reserved posts)."
+   ],
+   "notes": [
+    "The interview is planned for 21 January 2027. The pay is about ₹51,128 a month.",
+    "We read the Hindi notice. It says the English text counts if the two differ."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "ऑनलाइन आवेदन पत्र प्रस्तुत करने की अंतिम तिथि 18.01.2027",
+     "en": "Last date to submit the online application: 18.01.2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "आवेदन की अंतिम तिथि अर्थात् 18.01.2027",
+     "en": "Maximum age 40, counted on the last date to apply, 18.01.2027"
+    },
+    "relax": {
+     "p": 3,
+     "t": "अपिव-एनसीएल श्रेणी: 3 वर्ष",
+     "en": "SC/ST: 5 years. OBC-NCL: 3 years. Disabled people: 10 years, on top of the category years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "इंजीनियर िंग शाखा में डिप्लोमा, साथ में",
+     "en": "Full-time diploma in Mechanical or Metallurgical Engineering with a UT Level 2 certificate (ASNT/ISNT), or a full-time degree with the same"
+    },
+    "extra": {
+     "p": 2,
+     "t": "किए जाने के लिए न्यूनतम अर्हता में कम से कम 50% अंक होने चाहिए।",
+     "en": "At least 50% marks for a reserved post, and 60% for a General post"
+    }
+   },
+   "posts": [
+    {
+     "id": "ut",
+     "name": "Engineer (UT Testing)",
+     "vacancies": 3,
+     "seats": {
+      "UR": 2,
+      "OBC": 1
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "iiitd-economics-faculty-2027",
+   "title": "Assistant Professor (Economics)",
+   "org": "Indraprastha Institute of Information Technology (IIIT), Delhi",
+   "level": "University",
+   "state": "DL",
+   "kind": "Tenure track (regular after review)",
+   "vacancies": 3,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-15",
+   "closesNote": "Email your CV, cover letter, research and teaching plans and 3 references to faculty-applications@iiitd.ac.in.",
+   "apply": "https://www.iiitd.ac.in",
+   "notice": "https://www.iiitd.ac.in/sites/default/files/docs/positions/2026/Fac%20Rec%20Ad%20SSH(Eco)%20Nov%202026.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "Ph.D. in Economics",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": [
+       "econ"
+      ],
+      "maybe": [
+       "ma-other",
+       "stats",
+       "maths",
+       "mba-fin",
+       "other"
+      ]
+     }
+    ]
+   },
+   "needs": [
+    "You have a Ph.D. in Economics.",
+    "Your research is in microeconomics, macroeconomics or financial economics."
+   ],
+   "notes": [
+    "The pay is over ₹2.50 lakh a month (total cost to the institute).",
+    "The notice says up to 3 people will be taken."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Last date for application submission is 15 January 2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "We are seeking candidates with a Ph.D. from a top Institution from around the world"
+    },
+    "edu": {
+     "p": 1,
+     "t": "candidates with a Ph.D. in Economics, conducting theoretical, applied or empirical research"
+    }
+   },
+   "posts": [
+    {
+     "id": "ap",
+     "name": "Assistant Professor (Economics)",
+     "vacancies": 3
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "aiims-delhi-car-t-project-2027",
+   "title": "Project Research Scientist and Project Technical Support (cancer cell therapy)",
+   "org": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Temporary (1 year, project work)",
+   "vacancies": 3,
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-20",
+   "closesTime": "5:00 pm",
+   "closesNote": "Email one PDF with a cover letter, CV and papers to mslab2025@gmail.com. Send a separate email for each post.",
+   "apply": "https://www.aiims.edu",
+   "notice": "https://www.aiims.edu/images/pdf/recruitment/advertisement/BRAIRCH-29-12-26.pdf",
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "The notice does not mention extra years for any category. If you are over the limit, ask the office before you apply.",
+    "Your total time in ICMR projects cannot go over 5 years."
+   ],
+   "notes": [
+    "The job can be extended with the project, which runs up to 27 December 2030.",
+    "Hands-on work with cell therapy, mainly CAR-T, is preferred."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Last date to apply: 20th Jan 2027, 5:00 PM"
+    },
+    "age": {
+     "p": 2,
+     "t": "Age and experience will be reckoned as on the last date for applications."
+    },
+    "edu": {
+     "p": 2,
+     "t": "Relevant subjects: Life Sciences, Biotechnology, Immunology, Molecular Biology, Cell Biology, Biochemistry, Microbiology, Genetics, Molecular Medicine, Biomedical Sciences or an allied discipline."
+    }
+   },
+   "posts": [
+    {
+     "id": "prs3",
+     "name": "Project Research Scientist-III (₹1,01,400 a month)",
+     "vacancies": 1,
+     "age": {
+      "max": 45,
+      "on": "2027-01-20"
+     },
+     "edu": {
+      "text": "Postgraduate degree or Ph.D. in Life Sciences, Biotechnology or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "mtech",
+         "msc-agri",
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 5 years of experience after your postgraduate degree, or a Ph.D. and 2 years after it."
+     ]
+    },
+    {
+     "id": "prs2",
+     "name": "Project Research Scientist-II (₹87,100 a month)",
+     "vacancies": 1,
+     "age": {
+      "max": 40,
+      "on": "2027-01-20"
+     },
+     "edu": {
+      "text": "Postgraduate degree or Ph.D. in Life Sciences, Biotechnology or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "mtech",
+         "msc-agri",
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 3 years of experience after your postgraduate degree, or a Ph.D."
+     ]
+    },
+    {
+     "id": "pts3",
+     "name": "Project Technical Support-III (₹36,400 a month)",
+     "vacancies": 1,
+     "age": {
+      "max": 35,
+      "on": "2027-01-20"
+     },
+     "edu": {
+      "text": "Degree in Life Sciences, Biotechnology or a related subject with 3 years of experience, or a postgraduate degree in it",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "mtech",
+         "msc-agri",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio",
+         "bsc-biotech"
+        ],
+        "maybe": [
+         "eng-other",
+         "bsc-agri",
+         "bvsc",
+         "pharmacy",
+         "radiography",
+         "other"
+        ],
+        "needs": [
+         "You have 3 years of experience after your degree."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "nccs-research-associate-2027",
+   "title": "Research Associate (telecom security)",
+   "org": "National Centre for Communication Security (NCCS), Bengaluru",
+   "level": "Central",
+   "state": "KA",
+   "kind": "Contract (2 years, up to 3 years)",
+   "vacancies": 3,
+   "posted": "2026-12-16",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-22",
+   "closesNote": "The form must reach ADET (HQ), Room 301, City Telephone Exchange, Sampangirama Nagar, Bengaluru 560027 by this day, by post or by hand.",
+   "apply": "https://nccs.gov.in/home/vacancies/1",
+   "notice": "https://www.dot.gov.in/static/uploads/2026/12/ae87dd69baf32df1b17fa552b233fc69.pdf",
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "At least 60% marks in the bachelor's degree."
+   ],
+   "checks": [
+    "The notice does not mention extra years for any category. If you are over the limit, ask the office before you apply."
+   ],
+   "notes": [
+    "The pay is ₹75,000 a month, and goes up by ₹7,500 each year.",
+    "There are 3 posts in all. The age limit depends on your highest degree.",
+    "A GATE score, a master's, a Ph.D. or 1 year of work in the field gets preference."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "The last date for receipt of application on the address mentioned above is 22-01-2027."
+    },
+    "posted": {
+     "p": 1,
+     "t": "16/12/2026"
+    },
+    "age": {
+     "p": 5,
+     "t": "Candidates age should be below 28 years for Graduates/BE/BTech, 30 Years Post Graduates/MTech/MS and 35 years for PhD"
+    },
+    "edu": {
+     "p": 5,
+     "t": "(with majors in electronics/communications/computers) or related discipline with minimum 60% marks or equivalent CGPA."
+    }
+   },
+   "posts": [
+    {
+     "id": "degree",
+     "name": "Research Associate, with a degree",
+     "age": {
+      "max": 28,
+      "on": "2026-12-16",
+      "notCompleted": true
+     },
+     "edu": {
+      "text": "Degree in Electronics, Communications, Telecom, IT, Computers or Electrical Engineering, or a related subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-ece",
+         "eng-cs"
+        ],
+        "maybe": [
+         "eng-elec",
+         "eng-eee",
+         "eng-instr",
+         "bca",
+         "bsc-physics"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "pg",
+     "name": "Research Associate, with a postgraduate degree",
+     "age": {
+      "max": 30,
+      "on": "2026-12-16",
+      "notCompleted": true
+     },
+     "edu": {
+      "text": "Bachelor's degree in Electronics, Telecom, IT, Computers or Electrical Engineering, and a postgraduate degree",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "mca",
+         "msc-other"
+        ],
+        "degreeFields": [
+         "eng-ece",
+         "eng-cs",
+         "eng-elec",
+         "eng-eee",
+         "eng-instr",
+         "bca",
+         "bsc-physics"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "phd",
+     "name": "Research Associate, with a Ph.D.",
+     "age": {
+      "max": 35,
+      "on": "2026-12-16",
+      "notCompleted": true
+     },
+     "needs": [
+      "You have a Ph.D."
+     ],
+     "edu": {
+      "text": "Bachelor's degree in Electronics, Telecom, IT, Computers or Electrical Engineering, and a Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "mca",
+         "msc-other"
+        ],
+        "degreeFields": [
+         "eng-ece",
+         "eng-cs",
+         "eng-elec",
+         "eng-eee",
+         "eng-instr",
+         "bca",
+         "bsc-physics"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "gttc-principal-assistant-manager-2027",
+   "title": "Principal (PG) and Assistant Manager",
+   "org": "Government Tool Room and Training Centre (GTTC), Bengaluru",
+   "level": "State",
+   "state": "KA",
+   "kind": "Regular job",
+   "vacancies": 3,
+   "posted": "2026-12-24",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-25",
+   "closesTime": "5:30 pm",
+   "closesNote": "The printed form and papers must also reach the Managing Director, GTTC, Rajajinagar Industrial Estate, Bengaluru 560010 by 1 February 2027.",
+   "apply": "https://gttc.karnataka.gov.in",
+   "notice": "https://gttc.karnataka.gov.in/uploads/GTTC_NOTIFICATION_PRC_BL_DR_24-12-2026_1798098545.pdf",
+   "notes": [
+    "The fee is ₹750, or ₹500 for SC, ST, Category-1 and ex-servicemen, and ₹250 for people with disabilities.",
+    "Selection is by interview. 3 people are called for each seat."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "25-01-2027",
+     "en": "Last date to apply online: 25-01-2027, by 5:30 pm"
+    },
+    "posted": {
+     "p": 1,
+     "t": "24-12-2026",
+     "en": "Date: 24-12-2026"
+    },
+    "age": {
+     "p": 2,
+     "t": "55",
+     "en": "Maximum age 55 years, after 5 years of relaxation on the 50-year limit, counted on the last date to apply"
+    },
+    "relax": {
+     "p": 2,
+     "t": "already in the service of the centre or any other public under taking."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Candidates should possess Ph.D degree with first class at Bachelor’s or Master’s degree Level."
+    }
+   },
+   "posts": [
+    {
+     "id": "principal",
+     "name": "Principal (PG) (₹1,18,700–1,75,200)",
+     "vacancies": 1,
+     "seats": {
+      "SC": 1
+     },
+     "age": {
+      "max": 55,
+      "on": "2027-01-25",
+      "altExtra": 5,
+      "doubt": "People already working in this centre or in a public sector body get 5 more years."
+     },
+     "relax": {
+      "none": true
+     },
+     "edu": {
+      "text": "Ph.D., with a bachelor's degree in Mechanical or Production Engineering and a master's degree in Tool, Mechanical, Machine Design or Product Design Engineering",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech"
+        ],
+        "degreeFields": [
+         "eng-mech",
+         "eng-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "First class in the bachelor's or master's degree.",
+      "You have a Ph.D. and 15 years of teaching or research, 5 of them as Professor or above. People from industry need 15 years of important work, 5 of them at a senior level."
+     ]
+    },
+    {
+     "id": "assistant-manager",
+     "name": "Assistant Manager (₹83,700–1,55,200)",
+     "vacancies": 2,
+     "seats": {
+      "UR": 1,
+      "SC": 1
+     },
+     "age": {
+      "min": 21,
+      "max": 35,
+      "maxFor": {
+       "OBC": 38,
+       "SC": 40,
+       "ST": 40
+      },
+      "on": "2027-01-25",
+      "altExtra": 5,
+      "doubt": "People already working in this centre or in a public sector body get 5 more years."
+     },
+     "relax": {
+      "esm": {
+       "type": "limit",
+       "UR": 40,
+       "EWS": 40,
+       "OBC": 40,
+       "SC": 40,
+       "ST": 40
+      }
+     },
+     "edu": {
+      "text": "Degree in Mechanical or Production Engineering",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-mech"
+        ],
+        "maybe": [
+         "eng-other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 5 years of experience in a tool room, press shop, plastic moulding shop or die casting foundry, and you know computers."
+     ],
+     "checks": [
+      "For OBC we used the limit for categories 2A, 2B, 3A and 3B. Category-1 gets 40."
+     ],
+     "src": {
+      "age": {
+       "p": 2,
+       "t": "21",
+       "en": "Minimum 21 years. Maximum: General 35 years, Category 2A/2B/3A/3B 38 years, SC/ST/Category-1/ex-servicemen 40 years."
+      },
+      "relax": {
+       "p": 2,
+       "t": "already in the service of the centre or any other public under taking."
+      },
+      "edu": {
+       "p": 1,
+       "t": "a) Should possess a degree in Mechanical Engineering /Production Engineering"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "nagaland-univ-botany-pa-2027",
+   "title": "Project Associate-I, Botany (walk-in)",
+   "org": "Nagaland University, Lumami",
+   "level": "University",
+   "state": "NL",
+   "kind": "Temporary (project work)",
+   "vacancies": 2,
+   "posted": "2026-12-28",
+   "opens": "2027-01-29",
+   "closes": "2027-01-29",
+   "closesTime": "11:30 am",
+   "closesNote": "This is a walk-in interview at the Department of Botany, Nagaland University, Lumami. Bring a plain paper application and copies of all your papers.",
+   "apply": "https://nagalanduniversity.ac.in",
+   "notice": "https://nagalanduniversity.ac.in/file/information/documents/20261228-prjassocadvert.pdf",
+   "age": {
+    "unstated": "The notice gives no age limit. Please ask before you go."
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "M.Sc. or M.Tech in Botany, Life Sciences or Biotechnology",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": [],
+      "maybe": [
+       "msc-other",
+       "mtech"
+      ]
+     }
+    ]
+   },
+   "needs": [
+    "First class in the M.Sc. or M.Tech."
+   ],
+   "notes": [
+    "Experience in plant biochemistry, molecular biology or tissue culture is preferred.",
+    "The notice does not print the pay. It says the funding agency's rules apply."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: December 28, 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "WALK-IN INTERVIEW on January 29, 2027, at 11.30 AM"
+    },
+    "age": {
+     "p": 1,
+     "t": "Applications are invited in plain paper from the qualified candidates"
+    },
+    "edu": {
+     "p": 1,
+     "t": "first class M. Sc./M. Tech degree in Botany/Life Sciences/Biotechnology"
+    }
+   },
+   "posts": [
+    {
+     "id": "pa",
+     "name": "Project Associate-I",
+     "vacancies": 2
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "iica-shillong-project-2027",
+   "title": "Project Associate and Multi Tasking Staff, Shillong project",
+   "org": "Indian Institute of Corporate Affairs (IICA)",
+   "level": "Central",
+   "state": "ML",
+   "kind": "Contract (up to 3 years)",
+   "vacancies": 3,
+   "posted": "2026-12-28",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-17",
+   "closesTime": "5:00 pm",
+   "closesNote": "Apply only on the Google Form for your post. The link is on page 2 of the notice.",
+   "apply": "https://iica.nic.in",
+   "notice": "https://iica.nic.in/Images/Vacancy-2026/Application-for-Project-Associate-Shillong-Project.pdf",
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "The notice does not mention extra years for any category. If you are over the limit, ask the office before you apply."
+   ],
+   "notes": [
+    "The work may be in Shillong or Manesar (Haryana). The office can change the place.",
+    "The number of posts can go up or down."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 28.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "The last date of submission of application form is 17.01.2027 up to 05:00 PM."
+    },
+    "age": {
+     "p": 4,
+     "t": "Age limit (**as on last date of receipt of application)"
+    },
+    "edu": {
+     "p": 8,
+     "t": "Bachelor's degree in a relevant field such as Management, Business Administration, Project Management, Social Sciences, Economics, Finance or Engineering or Technology or a related discipline"
+    }
+   },
+   "posts": [
+    {
+     "id": "pa",
+     "name": "Project Associate (₹50,000–60,000 a month)",
+     "vacancies": 2,
+     "age": {
+      "max": 40,
+      "on": "2027-01-17"
+     },
+     "edu": {
+      "text": "Degree in Management, Social Sciences, Economics, Finance, Engineering or a related subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bba",
+         "ba-econ",
+         "ba-social",
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ],
+        "maybe": [
+         "ba",
+         "bcom",
+         "bca",
+         "bsw",
+         "law",
+         "barch",
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 2 years of experience in project coordination, project support, research or similar work."
+     ]
+    },
+    {
+     "id": "mts",
+     "name": "Multi Tasking Staff (₹30,000 a month)",
+     "vacancies": 1,
+     "age": {
+      "max": 30,
+      "on": "2027-01-17"
+     },
+     "edu": {
+      "text": "10th pass",
+      "anyOf": [
+       {
+        "need": "10"
+       }
+      ]
+     },
+     "needs": [
+      "You have 2 years of experience in similar work."
+     ],
+     "src": {
+      "edu": {
+       "p": 12,
+       "t": "The minimum educational requirement for MTS is passing the Matriculation (10th standard) Examination or an equivalent qualification"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "spices-board-publicity-trainee-2027",
+   "title": "Publicity Trainee (walk-in test)",
+   "org": "Spices Board, Kochi",
+   "level": "Central",
+   "state": "KL",
+   "kind": "Traineeship (2 years)",
+   "vacancies": 2,
+   "posted": "2026-12-14",
+   "opens": null,
+   "opensNote": "The notice gives only the test date.",
+   "closes": "2027-01-21",
+   "closesTime": "10:30 am",
+   "closesNote": "This is the reporting time for the walk-in test at Sugandha Bhavan, Palarivattom, Kochi. You must fill the online form before the test.",
+   "apply": "https://www.indianspices.com",
+   "notice": "https://www.indianspices.com/sites/default/files/Notification%20for%20PR%20trainees(3)(1)(1)(1).pdf",
+   "age": {
+    "max": 30,
+    "on": "2027-01-21"
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "Postgraduate degree in English, Journalism and Public Relations, Business Administration or International Business",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": [
+       "ma-english",
+       "mba-hr",
+       "mba-fin",
+       "mba-mktg",
+       "mba-other"
+      ],
+      "maybe": [
+       "ma-other",
+       "other"
+      ]
+     }
+    ]
+   },
+   "needs": [
+    "First class or 60% marks in the postgraduate degree, and good English."
+   ],
+   "checks": [
+    "The notice does not mention extra years for any category. If you are over the limit, ask the office before you apply.",
+    "You have never trained in any office of the Spices Board."
+   ],
+   "notes": [
+    "You get ₹21,000 a month. This is only training and does not lead to a regular job.",
+    "The online form is on the recruitment page of spicesboard.in, as the notice says."
+   ],
+   "src": {
+    "posted": {
+     "p": 2,
+     "t": "14th December 2026."
+    },
+    "dates": {
+     "p": 1,
+     "t": "21-01-2027 Reporting Time : 10.30 am"
+    },
+    "age": {
+     "p": 1,
+     "t": "1.Upper age limit should not exceed 30 years as on the last date of receiving applications."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Post Graduate Degree with first class or 60% marks in Communicative English/English Literature/Journalism & Public Relations/ Business Administration/International Business"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Candidates who have undergone training in any of the Offices of Spices Board are not eligible to apply"
+    }
+   },
+   "posts": [
+    {
+     "id": "trainee",
+     "name": "Publicity Trainee",
+     "vacancies": 2
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "jntbgri-bioprospecting-walkin-2027",
+   "title": "Research Associate and Technical Assistant (walk-in)",
+   "org": "Jawaharlal Nehru Tropical Botanic Garden and Research Institute (JNTBGRI), Thiruvananthapuram",
+   "level": "State",
+   "state": "KL",
+   "kind": "Temporary (up to 4 months, project work)",
+   "vacancies": 2,
+   "posted": "2026-12-24",
+   "opens": "2027-01-08",
+   "closes": "2027-01-08",
+   "closesTime": "10:00 am",
+   "closesNote": "This is a walk-in interview at the institute in Palode, Thiruvananthapuram. Come 30 minutes early with your CV, original papers, one set of copies and proof of age.",
+   "apply": "https://jntbgri.res.in",
+   "notice": "https://jntbgri.res.in/wp-content/uploads/2026/12/document-7.pdf",
+   "age": {
+    "max": 40,
+    "on": "2027-01-01"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "24-12-2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Interested candidates may appear for the Walk-in-Interview on 08 January 2027 at 10:00 AM"
+    },
+    "age": {
+     "p": 1,
+     "t": "Age Limit: Maximum 40 years as on 1st January 2027."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age relaxation will be admissible as per applicable Government rules."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Ph.D. in Biotechnology/Botany from a recognized University."
+    }
+   },
+   "posts": [
+    {
+     "id": "ra",
+     "name": "Research Associate (₹58,000 a month and 8% HRA)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. in Biotechnology or Botany",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "mtech",
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have a Ph.D. in Biotechnology or Botany.",
+      "You have worked in plant exploration and bioprospecting."
+     ]
+    },
+    {
+     "id": "ta",
+     "name": "Technical Assistant (₹20,000 a month)",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.Sc. in Botany",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "bsc-bio"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "At least 60% marks in the B.Sc.",
+      "You have worked in plant exploration."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "B.Sc. in Botany from a recognized University with a minimum of 60% marks."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "rgniyd-training-associate-chandigarh-2027",
+   "title": "Training Associate, Chandigarh (walk-in)",
+   "org": "Rajiv Gandhi National Institute of Youth Development (RGNIYD)",
+   "level": "Central",
+   "state": "CH",
+   "kind": "Contract (11 months, can be extended)",
+   "vacancies": 2,
+   "posted": "2026-12-21",
+   "opens": "2027-01-11",
+   "closes": "2027-01-11",
+   "closesTime": "9:30 am",
+   "closesNote": "This is a walk-in interview at RGNIYD Regional Centre, Sector 12, Chandigarh. Register between 8:30 and 9:30 am with the filled form, 2 photos, original papers and one set of copies.",
+   "apply": "https://www.rgniyd.gov.in",
+   "notice": "https://www.rgniyd.gov.in/sites/default/files/admission/ta_notification.pdf",
+   "age": {
+    "max": 45,
+    "on": "2027-01-11"
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "Postgraduate degree in Social Sciences",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": [
+       "ma-sociology",
+       "econ",
+       "msw"
+      ],
+      "maybe": [
+       "ma-other",
+       "other"
+      ]
+     }
+    ]
+   },
+   "needs": [
+    "At least 55% marks in the postgraduate degree.",
+    "You have 2 years of experience in training or teaching.",
+    "You can read, write and speak English and Hindi."
+   ],
+   "checks": [
+    "The notice does not mention extra years for any category. If you are over the limit, ask the office before you apply."
+   ],
+   "notes": [
+    "The pay is ₹40,000 a month. Download the form from the institute's website.",
+    "The work needs travel to centres across the country."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 21.12.2026"
+    },
+    "dates": {
+     "p": 5,
+     "t": "11.01.2027 Registration Time & Certificate Verification 08.30 AM to 09.30 AM"
+    },
+    "age": {
+     "p": 1,
+     "t": "The applicant should not be more than 45 years of age as on the last date of submission of the application form."
+    },
+    "edu": {
+     "p": 2,
+     "t": "Postgraduate degree in Social Sciences with a minimum of 55% marks."
+    },
+    "extra": {
+     "p": 2,
+     "t": "Minimum 2 years of experience in Training or Teaching in reputed Institutions / Organisations."
+    }
+   },
+   "posts": [
+    {
+     "id": "ta",
+     "name": "Training Associate",
+     "vacancies": 2
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "becil-nmedt-574-2027",
+   "title": "Social Media Manager and Graphic Designer for the National Mineral Exploration Trust",
+   "org": "Broadcast Engineering Consultants India Limited (BECIL)",
+   "level": "PSU",
+   "kind": "Contract",
+   "vacancies": 2,
+   "posted": "2026-12-29",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-12",
+   "closesTime": "11:59 pm",
+   "apply": "https://becilregistration.in",
+   "notice": "https://www.becil.com/sites/default/files/2026-12/advt574nmedt29dec26.pdf",
+   "age": {
+    "max": 40,
+    "on": "2026-12-29"
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "The notice does not mention extra years for any category. If you are over the limit, ask the office before you apply."
+   ],
+   "notes": [
+    "The fee is ₹295 for each post. SC, ST and people with disabilities pay nothing.",
+    "Local people and people with similar experience can get preference.",
+    "The pay is ₹85,000 a month for both posts. The notice does not name the city."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 29.12.2026"
+    },
+    "dates": {
+     "p": 6,
+     "t": "The last date for submission of the online application is dated 12.01.2027 up to 11:59 PM."
+    },
+    "age": {
+     "p": 2,
+     "t": "Age Limit : upto 40 Years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Master’s degree in Journalism or Mass Communication or English or Public Relations"
+    },
+    "extra": {
+     "p": 3,
+     "t": "The Maximum/minimum age limit would be applicable as on the publishing date of the advertisement"
+    }
+   },
+   "posts": [
+    {
+     "id": "social",
+     "name": "Social Media Manager and Content Writer",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master's degree in Journalism, Mass Communication, English or Public Relations",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-english"
+        ],
+        "maybe": [
+         "ma-other",
+         "mba-mktg",
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 5 years of experience in content writing, and very good English and Hindi."
+     ]
+    },
+    {
+     "id": "designer",
+     "name": "Graphic Designer and Video Editor",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree or diploma in Graphic Design, Fine Arts, Visual Communication, Film Editing, Mass Communication, Multimedia or a related subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "journalism"
+        ],
+        "maybe": [
+         "ba",
+         "other"
+        ]
+       },
+       {
+        "need": "diploma",
+        "fields": [],
+        "maybe": [
+         "other"
+        ]
+       }
+      ]
+     },
+     "needs": [
+      "You have 5 years of experience in graphic design or video editing, and know design and editing software."
+     ],
+     "src": {
+      "age": {
+       "p": 3,
+       "t": "Age Limit : upto 40 Years."
+      },
+      "edu": {
+       "p": 3,
+       "t": "Bachelor’s Degree or Diploma in Graphic Design or Fine Arts or Visual Communication, or a related field"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "nit-goa-jrf-project-associate-2027",
+   "title": "Junior Research Fellow or Project Associate (chip design)",
+   "org": "National Institute of Technology (NIT), Goa",
+   "level": "University",
+   "state": "GA",
+   "kind": "Temporary (1 year, project work)",
+   "vacancies": 1,
+   "posted": "2026-12-29",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-15",
+   "closesTime": "5:00 pm",
+   "closesNote": "Email the filled form and papers to amol.rahulkar@nitgoa.ac.in, with a copy to tveerakumar@nitgoa.ac.in.",
+   "apply": "https://nitgoa.ac.in",
+   "notice": "https://nitgoa.ac.in/uploads/Advt-jrf-eee%2029dec2026.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "edu": {
+    "text": "B.E., B.Tech, M.E., M.Tech or M.S. in Electrical, Electronics and Communication, Instrumentation or Computer Engineering",
+    "anyOf": [
+     {
+      "need": "degree",
+      "fields": [
+       "eng-elec",
+       "eng-ece",
+       "eng-instr",
+       "eng-cs"
+      ],
+      "maybe": [
+       "eng-eee"
+      ]
+     },
+     {
+      "need": "pg",
+      "fields": [],
+      "maybe": [
+       "mtech"
+      ]
+     }
+    ]
+   },
+   "needs": [
+    "At least 60% marks or 6.5 CGPA (55% or 6.0 for SC and ST)."
+   ],
+   "checks": [
+    "You need a GATE pass from any year for the Junior Research Fellow job. Without it you can apply as Project Associate."
+   ],
+   "notes": [
+    "The notice shows one seat for the two jobs together.",
+    "The pay is ₹37,000 a month for the fellow and ₹25,000 for the associate, plus HRA."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 29 /12 /2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before 15/01/2027 upto 5 PM"
+    },
+    "age": {
+     "p": 1,
+     "t": "Applications are invited from interested and highly motivated candidates"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Computer Engineering with minimum of 60% marks (or a minimum of CPGA of 6.5 on a 10-point scale)."
+    },
+    "extra": {
+     "p": 1,
+     "t": "A GATE qualification obtained by candidate at some point in time."
+    }
+   },
+   "posts": [
+    {
+     "id": "jrf-pa",
+     "name": "Junior Research Fellow or Project Associate",
+     "vacancies": 1
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "niper-guwahati-assistant-professor-2027",
+   "title": "Assistant Professor, Medical Devices",
+   "org": "National Institute of Pharmaceutical Education and Research (NIPER), Guwahati",
+   "level": "Central",
+   "state": "AS",
+   "kind": "Regular job",
+   "vacancies": 2,
+   "posted": "2026-12-24",
+   "opens": "2026-12-24",
+   "closes": "2027-02-07",
+   "closesTime": "5:00 pm",
+   "closesNote": "The signed printed form and papers must also reach the Registrar by 17 February 2027, 5:00 pm. Send them by speed post.",
+   "apply": "https://www.niperguwahati.ac.in",
+   "notice": "https://www.niperguwahati.ac.in/DOC/RECRUITMENT/ADV-MD-ASPROF-DEC-2026/Regular-Advt_Phase-15_2026-AP(MD)_241226.pdf",
+   "age": {
+    "max": 40,
+    "on": "2027-02-07",
+    "altExtra": 5,
+    "doubt": "People already working in a NIPER or in the Department of Pharmaceuticals can get up to 5 more years."
+   },
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3,
+    "PwBD": 10,
+    "pwbd": "add",
+    "reservedOnly": true,
+    "cap": 56
+   },
+   "edu": {
+    "text": "Ph.D. in Bioengineering, Biomedical, Mechanical or Electronics Engineering or a related branch",
+    "anyOf": [
+     {
+      "need": "pg",
+      "fields": [],
+      "maybe": [
+       "mtech",
+       "msc-other",
+       "other"
+      ]
+     }
+    ]
+   },
+   "needs": [
+    "First class in the degree before the Ph.D.",
+    "You have a Ph.D. in one of these subjects and good published work.",
+    "You have 5 years of teaching, research or industry experience, not counting the Ph.D. years."
+   ],
+   "notes": [
+    "The basic pay is ₹78,800 a month (level 12).",
+    "The fee is ₹1,000. SC, ST and people with disabilities pay nothing."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 24/12/2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "07/02/2027 up to 5:00 PM"
+    },
+    "age": {
+     "p": 3,
+     "t": "Age and experience requirements shall be reckoned as on the closing date of the advertisement."
+    },
+    "relax": {
+     "p": 5,
+     "t": "15 Years for SC/ST, 13 Years for OBC and 10 Years for others against all the posts identified suitable for the relevant category of disability"
+    },
+    "edu": {
+     "p": 2,
+     "t": "Bioengineering/ Biomedical Engineering/ Mechanical Engineering/Electronics or relevant branch with a very good academic record throughout"
+    },
+    "extra": {
+     "p": 2,
+     "t": "Teaching / Research / Industrial experience excluding the experience gained while pursuing Ph.D."
+    }
+   },
+   "posts": [
+    {
+     "id": "t08",
+     "name": "Assistant Professor (T-08), OBC seat for blind or low-vision people",
+     "vacancies": 1,
+     "seats": {
+      "OBC": 1
+     },
+     "pwbdOnly": true,
+     "checks": [
+      "The seat is for blind or low-vision people first. People with another listed disability are taken only if no one suitable is found."
+     ],
+     "src": {
+      "pwbd": {
+       "p": 1,
+       "t": "The OBC post is reserved for PwBD (VH) candidates."
+      }
+     }
+    },
+    {
+     "id": "t09",
+     "name": "Assistant Professor (T-09)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "iit-kharagpur-junior-executive-r19-2027",
+   "title": "Junior Executive, Junior Accounts Officer, Junior Technical Superintendent and Senior Library Information Assistant",
+   "org": "IIT Kharagpur",
+   "level": "Central",
+   "state": "WB",
+   "kind": "Regular job",
+   "posted": "2026-12-29",
+   "closes": "2027-01-29",
+   "closesNote": "Apply online only. Do not send a paper copy.",
+   "notice": "https://www.iitkgp.ac.in/assets/uploads/ntp/1798542950_Advertisement%20No%20R-19-2026%20Dated%2029-12-2026.pdf",
+   "apply": "https://www.iitkgp.ac.in",
+   "age": {
+    "max": 30,
+    "on": "2027-01-29",
+    "altExtra": 35,
+    "doubt": "The notice says “preferably” this age, so someone older may still be considered. Please ask."
+   },
+   "relax": {
+    "unclear": true,
+    "unclearWomen": true
+   },
+   "checks": [
+    "Your experience is complete by 29 January 2027.",
+    "Your OBC or EWS certificate is dated 1 April 2026 or later."
+   ],
+   "notes": [
+    "The pay is Level 6 (₹35,400 to ₹1,12,400 a month) plus allowances.",
+    "The fee is ₹500. SC, ST, disabled people and women pay ₹250.",
+    "Two Junior Executive seats and two Junior Technical Superintendent seats are for people with disabilities.",
+    "Government staff need a no-objection certificate by the written test."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated December 29, 2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before 29-01-2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Age: Preferably 30 years."
+    },
+    "relax": {
+     "p": 2,
+     "t": "Age relaxation is applicable as per Government of India norms."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Bachelor's Degree in any discipline with 3 years of relevant experience"
+    },
+    "seats": {
+     "p": 1,
+     "t": "Junior Executive 20 5 4 9 5 43"
+    }
+   },
+   "posts": [
+    {
+     "id": "je",
+     "name": "Junior Executive",
+     "vacancies": 43,
+     "seats": {
+      "UR": 20,
+      "SC": 5,
+      "ST": 4,
+      "OBC": 9,
+      "EWS": 5
+     },
+     "needs": [
+      "You have 3 years of relevant experience.",
+      "You know MS Word, Excel and office file work such as noting and drafting."
+     ],
+     "edu": {
+      "text": "Degree in any subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     }
+    },
+    {
+     "id": "jao",
+     "name": "Junior Accounts Officer",
+     "vacancies": 8,
+     "seats": {
+      "UR": 3,
+      "SC": 2,
+      "ST": 1,
+      "OBC": 1,
+      "EWS": 1
+     },
+     "needs": [
+      "You have 3 years of relevant experience.",
+      "You know accounting software, Tally, MS Word, Excel and office file work."
+     ],
+     "edu": {
+      "text": "B.Com., BBA (Finance) or MBA (Finance)",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bcom"
+        ],
+        "maybe": [
+         "bba"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "mba-fin"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Bachelor's Degree in Commerce or BBA (finance) or MBA (finance) with 3 years of relevant experience."
+      },
+      "seats": {
+       "p": 1,
+       "t": "Junior Accounts Officer 3 2 1 1 1 8"
+      }
+     }
+    },
+    {
+     "id": "jts",
+     "name": "Junior Technical Superintendent",
+     "vacancies": 21,
+     "seats": {
+      "UR": 6,
+      "SC": 1,
+      "ST": 4,
+      "OBC": 8,
+      "EWS": 2
+     },
+     "needs": [
+      "You have 3 years of relevant experience.",
+      "You know computers and can run and repair instruments in a workshop, laboratory or industry."
+     ],
+     "edu": {
+      "text": "3-year Diploma in Engineering, or B.Sc. or an equal degree, in a field that suits the post (the notice does not list the fields)",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [],
+        "maybe": [
+         "civil",
+         "mech",
+         "elec",
+         "eee",
+         "ece",
+         "instr",
+         "chem",
+         "agri",
+         "textile",
+         "cs",
+         "auto",
+         "mining"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "bsc-pcm",
+         "bsc-physics",
+         "bsc-chemistry",
+         "bsc-maths",
+         "bsc-stats",
+         "bsc-bio",
+         "bsc-biotech",
+         "bsc-env",
+         "bsc-geology",
+         "bsc-agri",
+         "bca",
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Diploma in Engineering of three years duration in appropriate field/BSc or equivalent Degree in appropriate field with 3 years of relevant experience."
+      },
+      "seats": {
+       "p": 1,
+       "t": "Junior Technical Superintendent 6 1 4 8 2 21"
+      }
+     }
+    },
+    {
+     "id": "slia",
+     "name": "Senior Library Information Assistant",
+     "vacancies": 6,
+     "seats": {
+      "UR": 2,
+      "SC": 1,
+      "ST": 1,
+      "OBC": 2,
+      "EWS": 0
+     },
+     "needs": [
+      "You have 3 years of professional experience in a library of a government body, public sector company, university, or research or educational institution."
+     ],
+     "edu": {
+      "text": "Degree in Library Science or Library and Information Science",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "library"
+        ]
+       }
+      ]
+     },
+     "checks": [
+      "A one-year certificate in computer use is preferred."
+     ],
+     "src": {
+      "edu": {
+       "p": 1,
+       "t": "Bachelor's Degree in Library Science/Library and Information Science or equivalent of a recognised University / Institute with 3 years of professional experience"
+      },
+      "seats": {
+       "p": 1,
+       "t": "Senior Library Information 2 1 1 2 0 6"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 78
+  },
+  {
+   "id": "keltron-kpesrb-045-2027",
+   "title": "Senior Engineer (Electronics)",
+   "org": "KELTRON (Kerala State Electronics Development Corporation)",
+   "level": "State",
+   "state": "KL",
+   "kind": "Regular job",
+   "opens": "2026-12-10",
+   "closes": "2027-01-10",
+   "apply": "https://kpesrb.kerala.gov.in/",
+   "notice": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/045-2026-Senior-Engineer-Electronics-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
+   "age": {
+    "max": 40,
+    "on": "2026-12-10"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "needs": [
+    "At least 60% marks, from a regular course.",
+    "You have 3 years of experience with embedded systems in the making of defence electronics.",
+    "You know HMI/GUI, C, C++, Python, Visual C and HTML, and different processors."
+   ],
+   "checks": [
+    "The notice counts age on the date of the notification. We used the opening date.",
+    "Upload your degree or diploma and experience certificates with the form. Without them the form is rejected."
+   ],
+   "notes": [
+    "The pay scale is ₹36,700 to ₹75,700.",
+    "The fee is ₹1,000, or ₹250 for SC and ST.",
+    "You can be posted at any KELTRON unit."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Opening Date: 10-12-2026 Closing Date: 10-01-2027"
+    },
+    "age": {
+     "p": 2,
+     "t": "Maximum age of 40 years as on the date of Notification."
+    },
+    "relax": {
+     "p": 3,
+     "t": "Relaxation in upper age limit is applicable to eligible candidates as per rules."
+    },
+    "edu": {
+     "p": 2,
+     "t": "B Tech/BE in Electronics & Communication/ Electrical & Electronics Engineering / Electronics & Instrumentation/ Applied Electronics & Instrumentation /Embedded Systems Engineering in regular course with minimum 60% marks"
+    }
+   },
+   "posts": [
+    {
+     "id": "se",
+     "name": "Senior Engineer (Electronics)",
+     "vacancies": 3,
+     "edu": {
+      "text": "B.E./B.Tech in Electronics & Communication, Electrical & Electronics, Electronics & Instrumentation, Applied Electronics & Instrumentation or Embedded Systems",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-ece",
+         "eng-eee",
+         "eng-instr"
+        ],
+        "maybe": [
+         "eng-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "vacancies": 3
+  },
+  {
+   "id": "nihe-sikkim-src-07-2027",
+   "title": "Junior Research Fellow, Technical Assistant and Field Worker (projects)",
+   "org": "G.B. Pant National Institute of Himalayan Environment, Sikkim Centre",
+   "level": "Central",
+   "state": "SK",
+   "kind": "Contract (project based)",
+   "posted": "2026-12-28",
+   "closes": "2027-01-12",
+   "closesTime": "11:59 pm",
+   "closesNote": "Apply online first. The interview is on 18 January 2027 from 10:00 am at the Sikkim centre, Pangthang, Gangtok.",
+   "notice": "https://gbpihed.gov.in/PDF/Recruitment/Rec_Doc1798459172NIHE_SRC_07_26_27.pdf",
+   "apply": "https://gbpihed.gov.in/vacancy.php",
+   "age": {
+    "max": 28,
+    "on": "2027-01-12"
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "The notice gives no date for counting age, so we used the last date to apply.",
+    "The notice gives no extra years of age for any category.",
+    "You can be posted anywhere in India."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 28.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "only on or before 11:59 PM on 12th January 2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "Age limit: 28 Years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "First class Post Graduate degree in (M.Tech/ M.Sc /M.E/ other relevant)"
+    }
+   },
+   "posts": [
+    {
+     "id": "jrf",
+     "name": "Junior Research Fellow (₹37,000 a month plus house rent)",
+     "vacancies": 1,
+     "needs": [
+      "First class in the PG degree.",
+      "You have passed NET or GATE."
+     ],
+     "edu": {
+      "text": "M.Sc., M.E. or M.Tech in Civil or Water Resources Engineering, Earth Sciences, Remote Sensing and GIS, Geo-informatics, Geology or Geography",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-geology"
+        ],
+        "maybe": [
+         "mtech",
+         "msc-other",
+         "ma-other"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "ta",
+     "name": "Technical Assistant (₹20,000 a month plus house rent)",
+     "vacancies": 1,
+     "age": {
+      "max": 40,
+      "on": "2027-01-12"
+     },
+     "checks": [
+      "Work experience in the Himalayan region and data entry skills are preferred."
+     ],
+     "edu": {
+      "text": "B.Sc. in Biological Science, Environmental Science, Chemistry, Agriculture, Horticulture, Food Technology or a related subject; or a 3-year Diploma in Engineering and Technology in a related subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio",
+         "bsc-env",
+         "bsc-chemistry",
+         "bsc-agri"
+        ],
+        "maybe": [
+         "bsc-biotech",
+         "bsc-pcm",
+         "eng-food",
+         "eng-agri",
+         "bsc-home",
+         "bfsc"
+        ]
+       },
+       {
+        "need": "diploma",
+        "fields": [],
+        "maybe": [
+         "agri",
+         "chem",
+         "civil",
+         "mech",
+         "elec",
+         "eee",
+         "ece",
+         "instr",
+         "cs",
+         "auto",
+         "mining",
+         "textile",
+         "mlt"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "age": {
+       "p": 1,
+       "t": "Age limit: 40 Years"
+      },
+      "edu": {
+       "p": 1,
+       "t": "B.Sc. in Biological Science, Environmental Sciences, Chemistry, Agriculture, Horticulture, Food Technology or related subject/ 3 years diploma in Engineering and Technology in related subjects"
+      }
+     }
+    },
+    {
+     "id": "fw",
+     "name": "Field Worker (₹18,000 a month)",
+     "vacancies": 1,
+     "age": {
+      "max": 50,
+      "on": "2027-01-12"
+     },
+     "checks": [
+      "A master’s degree in one of these subjects and lab skills are preferred."
+     ],
+     "edu": {
+      "text": "Degree in Life Sciences, Botany, Biotechnology, Biochemistry or an allied subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio",
+         "bsc-biotech"
+        ],
+        "maybe": [
+         "bsc-agri",
+         "bsc-env",
+         "bsc-home",
+         "bfsc"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "age": {
+       "p": 2,
+       "t": "Age limit: 50 Years"
+      },
+      "edu": {
+       "p": 2,
+       "t": "Bachelor Degree in Life Sciences / Botany / Biotechnology / Biochemistry / or allied disciplines from a recognized University."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 3
+  },
+  {
+   "id": "bank-of-baroda-ciso-24-2026",
+   "title": "Group Chief Information Security Officer, Head (Large Corporate Relationships) and Deputy Head (IS Audit)",
+   "org": "Bank of Baroda",
+   "level": "Bank",
+   "kind": "Contract (3 years, can be extended by 2 years)",
+   "opens": "2026-12-25",
+   "closes": "2027-01-14",
+   "apply": "https://www.bankofbaroda.bank.in/Career.htm",
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "Work of less than 6 months in one place does not count, unless it is your present job.",
+    "You can send only one application.",
+    "If you work for the government or a public sector body, bring a no-objection certificate to the interview."
+   ],
+   "notes": [
+    "The fee is nil.",
+    "The pay is decided from your experience and last salary.",
+    "The posting is likely in Mumbai, but the bank can move you anywhere in India.",
+    "The seats are unreserved. The notice gives no extra years of age for any category."
+   ],
+   "notice": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Advertisement-24-26.pdf",
+   "age": {
+    "max": 50,
+    "on": "2026-12-01"
+   },
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Online Registration of Application starts from: 25.12.2026 Last date for Submission of Application: 14.01.2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Eligibility Criteria as on 01-12-2026 (Cut-off date) … Max.: 50"
+    },
+    "edu": {
+     "p": 1,
+     "t": "B.Tech / B.E. in Computer Science / Computer Science & Engineering / Software Engineering / Information Technology / Electronics / Electronics & Communications Engineering / Cyber Security or equivalent degree"
+    },
+    "seats": {
+     "p": 2,
+     "t": "Vacancies (Contractual) … Group Chief Information Security Officer (Group CISO) … UR"
+    }
+   },
+   "posts": [
+    {
+     "id": "ciso",
+     "name": "Group Chief Information Security Officer",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "needs": [
+      "You have 15 years of experience in IT or information security in banks, large companies or financial firms, 5 of them in cyber security at senior level in a bank or financial institution."
+     ],
+     "checks": [
+      "CISSP, CISM, CCISO or CISA certificates are preferred."
+     ],
+     "edu": {
+      "text": "B.E./B.Tech in Computer Science, IT, Software, Electronics, Electronics & Communication or Cyber Security; or MCA; or M.Tech/M.Sc. in these subjects",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs",
+         "eng-ece"
+        ],
+        "maybe": [
+         "eng-eee",
+         "eng-instr",
+         "eng-other"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "mca"
+        ],
+        "maybe": [
+         "mtech",
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "head-lcr",
+     "name": "Head (Large Corporate Relationships)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "age": {
+      "min": 43,
+      "max": 55,
+      "on": "2026-12-01"
+     },
+     "needs": [
+      "You have 20 years of experience, 10 of them in corporate banking, mainly in sales at senior level.",
+      "You have built relationships with big companies and know their credit needs."
+     ],
+     "checks": [
+      "Specialisation in sales or marketing is preferred."
+     ],
+     "edu": {
+      "text": "MBA, or a PG degree or diploma in Management or Banking",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-hr",
+         "mba-fin",
+         "mba-mktg",
+         "mba-other"
+        ],
+        "maybe": [
+         "mcom"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "age": {
+       "p": 1,
+       "t": "Min: 43 Max: 55"
+      },
+      "edu": {
+       "p": 1,
+       "t": "MBA / Post Graduate Degree or Diploma in Management / Banking or equivalent."
+      }
+     }
+    },
+    {
+     "id": "dy-is-audit",
+     "name": "Deputy Head (IS Audit)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "needs": [
+      "You have a CISA certificate that is valid on the interview day.",
+      "You have 10 years of experience in IT, information security or IS audit in banking, finance or insurance, 2 of them in a senior management role."
+     ],
+     "edu": {
+      "text": "Engineering degree or PG degree in Computer Science, IT, Electronics & Communication or Cyber Security; or MCA",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs",
+         "eng-ece"
+        ],
+        "maybe": [
+         "eng-eee",
+         "eng-instr",
+         "eng-other"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "mca"
+        ],
+        "maybe": [
+         "mtech",
+         "msc-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "Engineering graduate in related field such as computer science, IT, Electronics and Communication or Cyber security related field."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "vacancies": 3
+  },
+  {
+   "id": "bank-of-baroda-deputy-cfo-cro-25-2026",
+   "title": "Deputy Chief Financial Officer and Deputy Chief Risk Officer",
+   "org": "Bank of Baroda",
+   "level": "Bank",
+   "kind": "Contract (3 years, can be extended by 2 years)",
+   "opens": "2026-12-25",
+   "closes": "2027-01-14",
+   "apply": "https://www.bankofbaroda.bank.in/Career.htm",
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "Work of less than 6 months in one place does not count, unless it is your present job.",
+    "You can send only one application.",
+    "If you work for the government or a public sector body, bring a no-objection certificate to the interview."
+   ],
+   "notes": [
+    "The fee is nil.",
+    "The pay is decided from your experience and last salary.",
+    "The posting is likely in Mumbai, but the bank can move you anywhere in India.",
+    "The seats are unreserved. The notice gives no extra years of age for any category."
+   ],
+   "notice": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Advertisement-Dy-CFO-Dy-CRO-24-25.pdf",
+   "age": {
+    "max": 55,
+    "on": "2026-12-01"
+   },
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Last date for Submission of Application: 14.01.2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Eligibility Criteria as on 01-12-2026 (Cut-off date) … Max.: 55"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Chartered Accountant (CA)"
+    },
+    "seats": {
+     "p": 2,
+     "t": "Vacancies (Contractual) … Deputy Chief Financial Officer (Dy. CFO) … UR"
+    }
+   },
+   "posts": [
+    {
+     "id": "dy-cfo",
+     "name": "Deputy Chief Financial Officer",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "needs": [
+      "You have 15 years of experience in managing finance: 10 in banks or financial institutions, 5 at senior management level, and in a body regulated by the RBI."
+     ],
+     "checks": [
+      "CPA, CFA, CMA or CS is preferred."
+     ],
+     "edu": {
+      "text": "Chartered Accountant (CA)",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ca-cma"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "dy-cro",
+     "name": "Deputy Chief Risk Officer",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "age": {
+      "max": 50,
+      "on": "2026-12-01"
+     },
+     "needs": [
+      "You have 15 years of experience in the financial sector: 5 in risk management in a body regulated by the RBI, and 3 at senior or leadership level."
+     ],
+     "checks": [
+      "A risk management certificate from GARP or PRMIA is preferred."
+     ],
+     "edu": {
+      "text": "Degree in any subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     },
+     "src": {
+      "age": {
+       "p": 1,
+       "t": "Max: 50"
+      },
+      "edu": {
+       "p": 1,
+       "t": "Graduate / Postgraduate in any discipline from a recognized University or institution."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "vacancies": 2
+  },
+  {
+   "id": "gujarat-university-chemistry-ra-jrf-2027",
+   "title": "Research Associate and Junior Research Fellow (potato waste to bioethanol project)",
+   "org": "Gujarat University, Ahmedabad",
+   "level": "University",
+   "state": "GJ",
+   "kind": "Contract (18 months)",
+   "closes": "2027-01-08",
+   "closesNote": "Apply with the online form linked in the notice. Add your CV and papers.",
+   "notice": "https://beta.gujaratuniversity.ac.in/data/pdfs/Recruitment/Advertisement%20for%20RA%20&%20JRF%20at%20Chemistry%20Department%20for%20CCFG.pdf",
+   "apply": "https://www.gujaratuniversity.ac.in/",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "You are ready to work and travel between Ahmedabad and Navsari."
+   ],
+   "notes": [
+    "No house rent or other allowance is paid."
+   ],
+   "src": {
+    "dates": {
+     "p": 3,
+     "t": "Last Date of Submission:08/01/2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Essential and Desirable Qualifications"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Ph.D. in Chemistry from a recognized university."
+    }
+   },
+   "posts": [
+    {
+     "id": "ra",
+     "name": "Research Associate, Ahmedabad (₹66,000 a month)",
+     "vacancies": 1,
+     "needs": [
+      "Your Ph.D. in Chemistry is complete."
+     ],
+     "checks": [
+      "Experience in catalysts, biomass or bioethanol is preferred."
+     ],
+     "edu": {
+      "text": "Ph.D. in Chemistry",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "jrf",
+     "name": "Junior Research Fellow, Navsari (₹33,000 a month)",
+     "vacancies": 1,
+     "needs": [
+      "At least 55% marks."
+     ],
+     "checks": [
+      "People who passed CSIR-UGC NET, UGC NET or GSET are preferred."
+     ],
+     "edu": {
+      "text": "M.Sc. in Microbiology with 55% marks",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "edu": {
+       "p": 2,
+       "t": "M.Sc. in Microbiology from a recognized university with a minimum of 55% marks or equivalent grade."
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 2
+  },
+  {
+   "id": "iim-indore-library-trainee-08-2026",
+   "title": "Library Apprentice Trainee",
+   "org": "IIM Indore",
+   "level": "Central",
+   "state": "MP",
+   "kind": "Traineeship (1 year)",
+   "opens": "2027-01-14",
+   "closes": "2027-01-14",
+   "closesTime": "9:15 am",
+   "closesNote": "This is a walk-in test and interview at the IIM Indore campus. Report at 9:00 am. No one is let in after 9:15 am.",
+   "notice": "https://iimidr.ac.in/careers/recruitment-notification-no-08-2026-advertisement-for-the-post-of-library-apprentice-trainee/",
+   "apply": "https://iimidr.ac.in/careers/",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "First class (60% marks) in the Library Science degree.",
+    "You are a fresh graduate or postgraduate with a good record in your studies."
+   ],
+   "checks": [
+    "Download the Prescribed Format from the notice page, fill it and bring it on paper.",
+    "Bring your Aadhaar or PAN card, original papers and one set of copies."
+   ],
+   "notes": [
+    "The stipend amount is not given.",
+    "The institute gives no place to stay."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Selection Process : Walk-in on January 14, 2027, at IIM Indore Campus"
+    },
+    "age": {
+     "p": 1,
+     "t": "Fresh graduates/post-graduates in Library and information Science"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Fresh graduates/post-graduates in Library and information Science with first class (60% marks or equivalent grade, if no class is awarded)"
+    }
+   },
+   "posts": [
+    {
+     "id": "lat",
+     "name": "Library Apprentice Trainee",
+     "vacancies": 2,
+     "edu": {
+      "text": "Degree or PG degree in Library and Information Science with first class",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "library"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "library"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "vacancies": 2
+  },
+  {
+   "id": "iima-behavioural-postdoc-2027",
+   "title": "Postdoctoral Fellow, Centre for Behavioural Science",
+   "org": "IIM Ahmedabad",
+   "level": "Central",
+   "state": "GJ",
+   "kind": "Contract (1 to 2 years, can be extended)",
+   "closes": "2027-01-18",
+   "closesNote": "Apply with the online form linked in the notice. Send your CV and cover letter as one PDF.",
+   "notice": "https://www.iima.ac.in/sites/default/files/2026-12/PDF_NSECBS-IIMA.pdf",
+   "apply": "https://www.iima.ac.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "The pay depends on your qualification and experience. The notice gives no amount.",
+    "If you applied for Centre Research Fellow before, you do not need to apply again."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "Interested candidates are expected to apply online by 18th January 2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "QUALIFICATIONS AND REQUIRED SKILLSET"
+    },
+    "edu": {
+     "p": 1,
+     "t": "FPM/PhD in Marketing, Consumer Behaviour, Cognitive Science, Neuroscience or a related discipline"
+    }
+   },
+   "posts": [
+    {
+     "id": "pdf",
+     "name": "Postdoctoral Fellow",
+     "vacancies": 2,
+     "needs": [
+      "You have a Ph.D. or FPM. A master’s degree alone is not enough."
+     ],
+     "checks": [
+      "Experience with EEG, eye-trackers, SPSS, R or a programming language is preferred."
+     ],
+     "edu": {
+      "text": "Ph.D. or FPM in Marketing, Consumer Behaviour, Cognitive Science, Neuroscience, or another analytical or human behaviour subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mba-mktg",
+         "mba-fin",
+         "mba-hr",
+         "econ",
+         "stats",
+         "maths",
+         "ma-sociology",
+         "ma-other",
+         "msc-other",
+         "mca",
+         "mtech"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 2
+  },
+  {
+   "id": "rlbcau-jhansi-scientist-11-2026",
+   "title": "Scientist, chickpea and rabi pulses project",
+   "org": "Rani Lakshmi Bai Central Agricultural University, Jhansi",
+   "level": "University",
+   "state": "UP",
+   "kind": "Contract (with the project)",
+   "posted": "2026-12-29",
+   "opens": "2026-12-29",
+   "closes": "2027-02-03",
+   "closesTime": "5:00 pm",
+   "closesNote": "Then post a signed printout with all papers. It must reach the Registrar, Jhansi 284003 by 10 February 2027, 5:00 pm, or your form is rejected.",
+   "notice": "https://rlbcau.ac.in/wp-content/uploads/2026/12/AICRP-RLBCAU_11_2026-updated.pdf",
+   "apply": "https://rlbcau.ac.in/recruitment/contractual/",
+   "age": {
+    "max": 40,
+    "on": "2027-02-03",
+    "notCompleted": true,
+    "altExtra": 25,
+    "doubt": "The notice says “preferably below 40”, so the university may also take older people. Please ask."
+   },
+   "relax": {
+    "unclear": true,
+    "unclearWomen": true
+   },
+   "needs": [
+    "You have at least 60% marks in the master’s degree and have passed NET (ICAR-ASRB, UGC or CSIR). Or you have a Ph.D. in the subject and 2 papers in journals with a NAAS rating above 4."
+   ],
+   "checks": [
+    "If you have a government job, apply through your office with a no-objection certificate."
+   ],
+   "notes": [
+    "The pay scale is ₹15,600 to ₹39,100 plus grade pay of ₹6,000.",
+    "The fee is ₹1,000. It is ₹500 for SC, ST and disabled people. Women pay nothing.",
+    "Send a separate form and fee for each post."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 29.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "29.12.2026 (10:00 AM) to 03.02.2027 (Till 05.00PM)"
+    },
+    "age": {
+     "p": 1,
+     "t": "Preferably below 40 years as on last date of advertisement"
+    },
+    "relax": {
+     "p": 1,
+     "t": "(Age may be relaxed as per provisions of Government of India)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Masters degree in the relevant subject/related disciplines or relevant basic sciences with at least 60% marks or equivalent grade point."
+    },
+    "seats": {
+     "p": 1,
+     "t": "Genetics & Plant Breeding S1 1 - - - -"
+    }
+   },
+   "posts": [
+    {
+     "id": "gpb",
+     "name": "Scientist (Genetics and Plant Breeding)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "Master’s degree or Ph.D. in Genetics and Plant Breeding or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "path",
+     "name": "Scientist (Plant Pathology)",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "Master’s degree or Ph.D. in Plant Pathology or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other"
+        ]
+       }
+      ]
+     },
+     "src": {
+      "seats": {
+       "p": 1,
+       "t": "Plant Pathology S2 1 - - - -"
+      }
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "vacancies": 2
   }
  ]
 }
