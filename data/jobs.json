@@ -122,10 +122,10 @@
     ]
    },
    "needs": [
-    "You appeared in JEE (Main) 2026. Shortlisting uses that rank."
+    "You appeared in JEE (Main) 2026. Shortlisting uses that rank.",
+    "70% or more in PCM, and 50% or more in English in 10th or 12th."
    ],
    "checks": [
-    "70% or more in PCM, and 50% or more in English in 10th or 12th.",
     "You are unmarried."
    ],
    "notes": [
@@ -216,9 +216,6 @@
      }
     ]
    },
-   "checks": [
-    "At least 55% marks (50% for SC/ST)."
-   ],
    "posts": [
     {
      "id": "operator",
@@ -226,7 +223,10 @@
     }
    ],
    "notice": "https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20Operator%20BACKLOG%2018_12_2026.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 55% marks (50% for SC/ST)."
+   ]
   },
   {
    "id": "rcf-skill-posts",
@@ -330,9 +330,7 @@
       ]
      },
      "needs": [
-      "You have 2 years' hospital experience and a valid nurse registration."
-     ],
-     "checks": [
+      "You have 2 years' hospital experience and a valid nurse registration.",
       "At least 55% marks."
      ]
     },
@@ -375,9 +373,7 @@
       ]
      },
      "needs": [
-      "You have 2 years' relevant experience."
-     ],
-     "checks": [
+      "You have 2 years' relevant experience.",
       "At least 55% marks."
      ]
     },
@@ -487,7 +483,7 @@
        "bcom",
        "bba"
       ],
-      "checks": [
+      "needs": [
        "At least 60% in the MBA (55% for SC)."
       ]
      }
@@ -581,7 +577,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 60% marks."
      ]
     },
@@ -613,7 +609,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 60% marks, and Maths in 12th."
      ]
     },
@@ -643,7 +639,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 50% marks in 12th."
      ]
     },
@@ -676,7 +672,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 50% in 10th Science and in Maths."
      ]
     },
@@ -707,7 +703,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 50% marks."
      ]
     },
@@ -753,7 +749,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "Valid nurse registration."
      ]
     }
@@ -887,9 +883,6 @@
     },
     "widow": "Widowed, divorced or separated women can apply up to 35 (40 for SC/ST)."
    },
-   "checks": [
-    "At least 55% in 10th with Science subjects."
-   ],
    "posts": [
     {
      "id": "t01",
@@ -1243,7 +1236,10 @@
     }
    ],
    "notice": "https://cbri.res.in/wp-content/uploads/2026/12/Technician-advt.-F.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 55% in 10th with Science subjects."
+   ]
   },
   {
    "id": "cbri-mts",
@@ -1358,9 +1354,6 @@
     },
     "widow": "Widowed, divorced or separated women can apply up to 35."
    },
-   "checks": [
-    "At least 55% in 10th with Science subjects."
-   ],
    "posts": [
     {
      "id": "t01",
@@ -1706,7 +1699,10 @@
     }
    ],
    "notice": "https://www.neist.res.in/public/storage/documents/1798454264_TE_Advertisement_Full_Final.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 55% in 10th with Science subjects."
+   ]
   },
   {
    "id": "pspcl-clerk",
@@ -1948,7 +1944,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 60% marks."
      ]
     },
@@ -1983,7 +1979,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 60% marks."
      ]
     },
@@ -2062,7 +2058,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 55% marks."
      ]
     },
@@ -2086,7 +2082,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 60% marks."
      ]
     },
@@ -2116,7 +2112,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 60% marks."
      ]
     }
@@ -2500,9 +2496,6 @@
      }
     ]
    },
-   "checks": [
-    "At least 50% marks in 10th."
-   ],
    "posts": [
     {
      "id": "app",
@@ -2510,7 +2503,10 @@
     }
    ],
    "notice": "https://rrcer.org/Notification%20of%20Act%20Apprentices%202026-27_Final.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 50% marks in 10th."
+   ]
   },
   {
    "id": "wr-apprentices",
@@ -2619,9 +2615,6 @@
      "text": "Engineering graduates and diploma holders cannot apply."
     }
    },
-   "checks": [
-    "At least 50% marks in 10th."
-   ],
    "posts": [
     {
      "id": "app",
@@ -2629,7 +2622,10 @@
     }
    ],
    "notice": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 50% marks in 10th."
+   ]
   },
   {
    "id": "iocl-gujarat-apprentices",
@@ -2707,7 +2703,6 @@
     "text": "People with BE/B.Tech, MBA, CA, LLB, MCA or similar cannot apply."
    },
    "checks": [
-    "At least 50% marks (45% for SC/ST/PwBD on reserved seats).",
     "You finished the course less than 5 years before 30.11.2026."
    ],
    "posts": [
@@ -2904,7 +2899,10 @@
     }
    ],
    "notice": "https://iocl.com/admin/img/Apprenticeships/Files/1121f9ee26b04c3f8504ea9c9d8bf136.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 50% marks (45% for SC/ST/PwBD on reserved seats)."
+   ]
   },
   {
    "id": "nhpc-apprentices",
@@ -3360,9 +3358,7 @@
     ]
    },
    "needs": [
-    "You have 2 years' HR experience after qualifying."
-   ],
-   "checks": [
+    "You have 2 years' HR experience after qualifying.",
     "60% marks (50% on reserved posts)."
    ],
    "posts": [
@@ -3438,9 +3434,7 @@
       ]
      },
      "needs": [
-      "You have 5 to 15 years' senior administrative experience, as listed in the notice."
-     ],
-     "checks": [
+      "You have 5 to 15 years' senior administrative experience, as listed in the notice.",
       "At least 55% marks."
      ]
     },
@@ -3471,7 +3465,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 55% marks and an excellent academic record."
      ]
     },
@@ -3507,9 +3501,7 @@
       ]
      },
      "needs": [
-      "You have 6 years' relevant experience."
-     ],
-     "checks": [
+      "You have 6 years' relevant experience.",
       "First class degree."
      ]
     },
@@ -5322,8 +5314,10 @@
       ]
      },
      "checks": [
-      "At least 40% marks.",
       "You graduated on or after 31 March 2025."
+     ],
+     "needs": [
+      "At least 40% marks."
      ]
     },
     {
@@ -5347,8 +5341,10 @@
       ]
      },
      "checks": [
-      "At least 40% marks.",
       "You finished your diploma on or after 31 March 2025."
+     ],
+     "needs": [
+      "At least 40% marks."
      ]
     },
     {
@@ -5392,8 +5388,10 @@
       ]
      },
      "checks": [
-      "At least 35% marks.",
       "You graduated on or after 31 March 2025."
+     ],
+     "needs": [
+      "At least 35% marks."
      ]
     },
     {
@@ -6658,7 +6656,7 @@
        "t": "course in diploma in General Nursing and Midwifery"
       }
      },
-     "checks": [
+     "needs": [
       "You are registered with a Nursing Council."
      ]
     },
@@ -7325,7 +7323,7 @@
        "t": "BE/ B.Tech in any discipline with minimum 60% marks."
       }
      },
-     "checks": [
+     "needs": [
       "At least 60% marks."
      ]
     },
@@ -7370,7 +7368,7 @@
        "t": "Candidate must have 60% aggregate marks in class X and XII"
       }
      },
-     "checks": [
+     "needs": [
       "At least 60% in the degree, in 10th, in 12th, and in English in 10th or 12th."
      ]
     },
@@ -7415,7 +7413,7 @@
        "t": "Candidate must have 60% aggregate marks in class X and XII"
       }
      },
-     "checks": [
+     "needs": [
       "At least 60% in the degree, in 10th, in 12th, and in English in 10th or 12th."
      ]
     },
@@ -7460,7 +7458,7 @@
        "t": "Candidate must have 60% aggregate marks in class X and XII"
       }
      },
-     "checks": [
+     "needs": [
       "At least 60% in the degree, in 10th, in 12th, and in English in 10th or 12th."
      ]
     },
@@ -7531,7 +7529,7 @@
        "t": "MBA with First Class"
       }
      },
-     "checks": [
+     "needs": [
       "First class marks."
      ]
     },
@@ -7573,8 +7571,10 @@
       }
      },
      "checks": [
-      "At least 60% in the degree, in 10th, in 12th, and in English in 10th or 12th.",
       "M.Tech holders in the listed subjects have an earlier birth-date limit: 2 January 2001."
+     ],
+     "needs": [
+      "At least 60% in the degree, in 10th, in 12th, and in English in 10th or 12th."
      ]
     },
     {
@@ -7611,7 +7611,7 @@
        "t": "Mechanical/Mechanical with Automation"
       }
      },
-     "checks": [
+     "needs": [
       "At least 60% marks."
      ]
     },
@@ -7652,7 +7652,7 @@
      "gender": [
       "M"
      ],
-     "checks": [
+     "needs": [
       "At least 60% marks."
      ]
     },
@@ -7691,7 +7691,7 @@
        "t": "Electrical & Electronics Electronics & Communication"
       }
      },
-     "checks": [
+     "needs": [
       "At least 60% marks."
      ]
     },
@@ -7733,7 +7733,7 @@
      "gender": [
       "M"
      ],
-     "checks": [
+     "needs": [
       "At least 60% marks."
      ]
     },
@@ -7771,7 +7771,7 @@
        "t": "Ship Building"
       }
      },
-     "checks": [
+     "needs": [
       "At least 60% marks."
      ]
     },
@@ -7813,7 +7813,7 @@
      "gender": [
       "M"
      ],
-     "checks": [
+     "needs": [
       "At least 55% marks."
      ]
     }
@@ -8281,9 +8281,6 @@
      }
     ]
    },
-   "checks": [
-    "At least 60% marks in the diploma (50% for SC/ST on reserved posts)."
-   ],
    "language": {
     "name": "Tamil",
     "states": [
@@ -8306,7 +8303,10 @@
     }
    ],
    "notice": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/101370",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 60% marks in the diploma (50% for SC/ST on reserved posts)."
+   ]
   },
   {
    "id": "nlc-apprentices-2026",
@@ -8684,7 +8684,6 @@
    },
    "checks": [
     "You passed on or after 1 April 2022.",
-    "At least 60% marks (50% for SC/ST, and for B.Com/BBA/BBM).",
     "You have not done an apprenticeship, and have at most 1 year of work experience."
    ],
    "posts": [
@@ -8754,7 +8753,10 @@
     }
    ],
    "notice": "https://bel-india.in/wp-content/uploads/2026/12/FINAL_2026-27_GAPP-Advt.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 60% marks (50% for SC/ST, and for B.Com/BBA/BBM)."
+   ]
   },
   {
    "id": "isi-apprentices",
@@ -9004,9 +9006,6 @@
     },
     "widow": "Widowed, divorced or separated women can apply up to 35 (40 for SC/ST)."
    },
-   "checks": [
-    "At least 55% in 10th with Science subjects."
-   ],
    "posts": [
     {
      "id": "t01",
@@ -9322,7 +9321,10 @@
     }
    ],
    "notice": "https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual_0.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 55% in 10th with Science subjects."
+   ]
   },
   {
    "id": "alhw-junior-engineer",
@@ -12146,9 +12148,6 @@
      }
     ]
    },
-   "checks": [
-    "You have a valid permanent registration certificate from the Nursing Council."
-   ],
    "posts": [
     {
      "id": "tutor",
@@ -12163,7 +12162,10 @@
     }
    ],
    "notice": "https://ukmssb.org/wp-content/uploads/2026/12/Detail-Advertisment-Tutor.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "You have a valid permanent registration certificate from the Nursing Council."
+   ]
   },
   {
    "id": "nmdc-cmdc",
@@ -13245,9 +13247,7 @@
     "cap": 58
    },
    "needs": [
-    "You are working now, in the government, a public sector company or a private company, at the pay level the notice asks for."
-   ],
-   "checks": [
+    "You are working now, in the government, a public sector company or a private company, at the pay level the notice asks for.",
     "At least 60% marks (50% for SC and ST), from a full-time course."
    ],
    "posts": [
@@ -13765,7 +13765,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 55% marks."
      ]
     },
@@ -13807,9 +13807,7 @@
       ]
      },
      "needs": [
-      "You have at least 1 year of relevant IT experience."
-     ],
-     "checks": [
+      "You have at least 1 year of relevant IT experience.",
       "At least 55% marks."
      ]
     },
@@ -13894,9 +13892,7 @@
       ]
      },
      "needs": [
-      "You have at least 4 years of office experience at Pay Level 4, or work at Pay Level 6 now."
-     ],
-     "checks": [
+      "You have at least 4 years of office experience at Pay Level 4, or work at Pay Level 6 now.",
       "At least 55% marks."
      ]
     },
@@ -13934,9 +13930,7 @@
       ]
      },
      "needs": [
-      "You have at least 10 years of experience, at the pay level the notice asks for."
-     ],
-     "checks": [
+      "You have at least 10 years of experience, at the pay level the notice asks for.",
       "At least 60% marks."
      ]
     }
@@ -14507,9 +14501,6 @@
      "years": 5
     }
    },
-   "checks": [
-    "At least 60% marks in the degree or postgraduate degree (55% for SC and ST)."
-   ],
    "notes": [
     "Apply for one stream only.",
     "The 5 years extra for ex-servicemen is for officers who served at least 5 years.",
@@ -14638,7 +14629,9 @@
       ]
      },
      "checks": [
-      "Only BAMS is named among AYUSH degrees.",
+      "Only BAMS is named among AYUSH degrees."
+     ],
+     "needs": [
       "You have a valid medical or dental council registration."
      ]
     },
@@ -14980,7 +14973,10 @@
     }
    ],
    "notice": "https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 60% marks in the degree or postgraduate degree (55% for SC and ST)."
+   ]
   },
   {
    "org": "Himachal Pradesh Rajya Chayan Aayog (HPRCA)",
@@ -15396,7 +15392,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "With BCA, B.Sc. Computer Science or PGDCA, 2 years of experience is needed."
      ]
     },
@@ -15647,7 +15643,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "You have a valid driving licence for light motor vehicles."
      ]
     },
@@ -15841,7 +15837,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "You have a valid driving licence for light motor vehicles."
      ]
     },
@@ -16740,9 +16736,6 @@
    "relax": {
     "unclear": true
    },
-   "checks": [
-    "At least 55% marks. No category gets lower marks."
-   ],
    "notes": [
     "Age, education and experience are counted on 22.01.2027."
    ],
@@ -17749,7 +17742,10 @@
     }
    ],
    "notice": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/5401340488.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 55% marks. No category gets lower marks."
+   ]
   },
   {
    "id": "naval-dockyard-vizag-apprentices-2027",
@@ -17791,7 +17787,6 @@
     "none": true
    },
    "checks": [
-    "At least 50% in 10th and 65% in ITI.",
     "If you were born after 02 May 2009, your trade must not be a “hazardous” one. The notice does not list which trades are hazardous, so please ask."
    ],
    "notes": [
@@ -18134,7 +18129,10 @@
     }
    ],
    "notice": "https://indiannavy.gov.in/sites/default/files/2026-12/Advertisement%20for%20Enrollment%20of%20Designated%20Trade%20Apprentices%20at%20Naval%20Dockyard%20Apprentices%20School%2C%20Visakhapatnam%20for%202027-28%20Batch.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 50% in 10th and 65% in ITI."
+   ]
   },
   {
    "id": "ri-bhoi-district-2026",
@@ -19728,7 +19726,6 @@
     "unclear": true
    },
    "checks": [
-    "At least 50% marks (45% for SC and disability seats), from a regular full-time course.",
     "You passed within the last 5 years, and have no higher professional degree."
    ],
    "notes": [
@@ -19904,7 +19901,10 @@
     }
    ],
    "notice": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 50% marks (45% for SC and disability seats), from a regular full-time course."
+   ]
   },
   {
    "id": "gujarat-hc-gujarati-steno",
@@ -21540,9 +21540,6 @@
      "plus": 3
     }
    },
-   "checks": [
-    "At least 65% marks for technical posts, or 50% for HR posts, with 10% less for SC, ST and people with disabilities."
-   ],
    "notes": [
     "The cut-off date for age and experience is also 12.01.2027."
    ],
@@ -22437,7 +22434,10 @@
     }
    ],
    "notice": "https://madrasfert.co.in/wp-content/uploads/2026/12/RecruitNotification-Sup-23-12-26.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 65% marks for technical posts, or 50% for HR posts, with 10% less for SC, ST and people with disabilities."
+   ]
   },
   {
    "id": "tapi-riverfront-surat-2026",
@@ -23116,8 +23116,10 @@
       "reservedOnly": true
      },
      "checks": [
-      "You are registered with a State Veterinary Council or the Veterinary Council of India.",
       "For people with disabilities: only the kinds listed in the notice are accepted."
+     ],
+     "needs": [
+      "You are registered with a State Veterinary Council or the Veterinary Council of India."
      ]
     },
     {
@@ -23231,9 +23233,7 @@
     "text": "Only permanent residents of Assam can apply."
    },
    "needs": [
-    "You have a computer diploma of at least 3 months."
-   ],
-   "checks": [
+    "You have a computer diploma of at least 3 months.",
     "At least 55% marks (50% for SC and ST)."
    ],
    "posts": [
@@ -23401,9 +23401,6 @@
     "PwBD": 10,
     "pwbd": "unclear"
    },
-   "checks": [
-    "At least 60% marks. With an M.Sc., you also need 60% in B.Sc."
-   ],
    "notes": [
     "The notice does not say how many seats there are.",
     "You can come in through BARC’s own online exam or your GATE score.",
@@ -23456,7 +23453,10 @@
     }
    ],
    "notice": "https://www.barc.gov.in/careers/vacancy30.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 60% marks. With an M.Sc., you also need 60% in B.Sc."
+   ]
   },
   {
    "opens": null,
@@ -28215,7 +28215,7 @@
      "gender": [
       "M"
      ],
-     "checks": [
+     "needs": [
       "You have at least 65% marks (55% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -28276,7 +28276,7 @@
      "gender": [
       "M"
      ],
-     "checks": [
+     "needs": [
       "You have at least 65% marks (55% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -28381,7 +28381,7 @@
        "stateOnly": true
       }
      },
-     "checks": [
+     "needs": [
       "You have at least 65% marks (55% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -28433,7 +28433,7 @@
        "stateOnly": true
       }
      },
-     "checks": [
+     "needs": [
       "You have at least 65% marks (55% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -28481,7 +28481,7 @@
        "stateOnly": true
       }
      },
-     "checks": [
+     "needs": [
       "You have at least 65% marks (55% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -28529,7 +28529,7 @@
        "stateOnly": true
       }
      },
-     "checks": [
+     "needs": [
       "You have at least 65% marks (55% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -28575,7 +28575,7 @@
        "stateOnly": true
       }
      },
-     "checks": [
+     "needs": [
       "You have at least 65% marks (55% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -28629,7 +28629,7 @@
        "stateOnly": true
       }
      },
-     "checks": [
+     "needs": [
       "You have at least 65% marks (55% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -28685,7 +28685,7 @@
        "stateOnly": true
       }
      },
-     "checks": [
+     "needs": [
       "You have at least 65% marks (55% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -28747,7 +28747,7 @@
        "stateOnly": true
       }
      },
-     "checks": [
+     "needs": [
       "You have at least 65% marks (55% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -28799,7 +28799,7 @@
        "stateOnly": true
       }
      },
-     "checks": [
+     "needs": [
       "You have at least 65% marks (55% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -28991,7 +28991,7 @@
        "stateOnly": true
       }
      },
-     "checks": [
+     "needs": [
       "You have at least 65% marks (55% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -29134,7 +29134,7 @@
        "stateOnly": true
       }
      },
-     "checks": [
+     "needs": [
       "With an MBA you need at least 60% marks (50% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -29393,9 +29393,7 @@
      },
      "needs": [
       "You passed 12th with Biology.",
-      "You are registered with the Madhya Pradesh Nurses Council."
-     ],
-     "checks": [
+      "You are registered with the Madhya Pradesh Nurses Council.",
       "You have at least 65% marks (55% for SC, ST, EWS and disabled people of Madhya Pradesh)."
      ]
     },
@@ -30150,7 +30148,6 @@
    },
    "checks": [
     "You passed in 2022 or later, from a full-time course.",
-    "At least 60% marks (50% for SC, ST and disabled people).",
     "You have not done an apprenticeship before."
    ],
    "notes": [
@@ -30431,7 +30428,10 @@
     }
    ],
    "notice": "https://hoclindia.com/uploads/careerss/711796493_2026-12-24_04-20-48.pdf",
-   "checkedOn": "2026-12-29"
+   "checkedOn": "2026-12-29",
+   "needs": [
+    "At least 60% marks (50% for SC, ST and disabled people)."
+   ]
   },
   {
    "id": "konkan-railway-21c-2026",
@@ -30626,10 +30626,10 @@
     "none": true
    },
    "needs": [
-    "You have at least 3 years of experience in this work after your degree."
+    "You have at least 3 years of experience in this work after your degree.",
+    "You have at least 65% marks in your degree, from a full-time course."
    ],
    "checks": [
-    "You have at least 65% marks in your degree, from a full-time course.",
     "You apply for only one role."
    ],
    "notes": [
@@ -30921,9 +30921,7 @@
     "unclear": true
    },
    "needs": [
-    "You have at least 3 years of the experience described in the notice."
-   ],
-   "checks": [
+    "You have at least 3 years of the experience described in the notice.",
     "At least 60% marks in your postgraduate course."
    ],
    "notes": [
@@ -31063,9 +31061,7 @@
       "pwbd": "max"
      },
      "needs": [
-      "You have a Diploma in Computer Application."
-     ],
-     "checks": [
+      "You have a Diploma in Computer Application.",
       "At least 60% marks in this course (55% for SC, ST and people with disabilities)."
      ]
     },
@@ -31095,9 +31091,7 @@
       "pwbd": "max"
      },
      "needs": [
-      "You have a Diploma in Computer Application."
-     ],
-     "checks": [
+      "You have a Diploma in Computer Application.",
       "At least 60% marks in this course (55% for SC, ST and people with disabilities)."
      ]
     },
@@ -31159,9 +31153,7 @@
      },
      "needs": [
       "You have 4 years of experience in this kind of work.",
-      "You know English, and Bengali or Kokborok."
-     ],
-     "checks": [
+      "You know English, and Bengali or Kokborok.",
       "At least 60% marks in this course (55% for SC, ST and people with disabilities)."
      ]
     },
@@ -31192,9 +31184,7 @@
      },
      "needs": [
       "You have a computer diploma.",
-      "You have 2 years of experience in this kind of work."
-     ],
-     "checks": [
+      "You have 2 years of experience in this kind of work.",
       "At least 60% marks in this course (55% for SC, ST and people with disabilities)."
      ]
     },
@@ -31224,9 +31214,7 @@
       "pwbd": "max"
      },
      "needs": [
-      "You have 2 years of experience in this kind of work."
-     ],
-     "checks": [
+      "You have 2 years of experience in this kind of work.",
       "At least 60% marks in this course (55% for SC, ST and people with disabilities)."
      ]
     },
@@ -31279,9 +31267,7 @@
       "pwbd": "max"
      },
      "needs": [
-      "You have 2 years of e-governance experience."
-     ],
-     "checks": [
+      "You have 2 years of e-governance experience.",
       "At least 60% marks in this course (55% for SC, ST and people with disabilities)."
      ]
     },
@@ -31359,9 +31345,7 @@
       "pwbd": "max"
      },
      "needs": [
-      "You have 3 years of experience in this kind of work."
-     ],
-     "checks": [
+      "You have 3 years of experience in this kind of work.",
       "At least 60% marks in this course (55% for SC, ST and people with disabilities)."
      ]
     },
@@ -31391,9 +31375,7 @@
       "pwbd": "max"
      },
      "needs": [
-      "You have 4 years of experience in this kind of work."
-     ],
-     "checks": [
+      "You have 4 years of experience in this kind of work.",
       "At least 60% marks in this course (55% for SC, ST and people with disabilities)."
      ]
     },
@@ -31434,9 +31416,7 @@
       "pwbd": "max"
      },
      "needs": [
-      "You have 3 years of experience in this kind of work."
-     ],
-     "checks": [
+      "You have 3 years of experience in this kind of work.",
       "At least 60% marks in this course (55% for SC, ST and people with disabilities)."
      ]
     },
@@ -31492,9 +31472,7 @@
       "pwbd": "max"
      },
      "needs": [
-      "You have 1 year of software and database experience."
-     ],
-     "checks": [
+      "You have 1 year of software and database experience.",
       "At least 60% marks in this course (55% for SC, ST and people with disabilities)."
      ]
     },
@@ -31519,9 +31497,7 @@
      },
      "needs": [
       "You have 5 years of experience in this kind of work.",
-      "You have a driving licence for two-wheelers and cars."
-     ],
-     "checks": [
+      "You have a driving licence for two-wheelers and cars.",
       "At least 60% marks in your engineering degree."
      ]
     },
@@ -31911,9 +31887,7 @@
       ]
      },
      "needs": [
-      "You have 9 years of experience in building and checking roads, bridges or tunnels."
-     ],
-     "checks": [
+      "You have 9 years of experience in building and checking roads, bridges or tunnels.",
       "At least 60% marks in your engineering degree."
      ]
     },
@@ -31942,9 +31916,7 @@
       "on": "2026-11-30"
      },
      "needs": [
-      "You have 13 years of experience in building and checking roads, bridges or tunnels."
-     ],
-     "checks": [
+      "You have 13 years of experience in building and checking roads, bridges or tunnels.",
       "At least 60% marks in your engineering degree."
      ]
     },
@@ -31972,9 +31944,7 @@
       "on": "2026-11-30"
      },
      "needs": [
-      "You have 24 years of experience in building and checking roads, bridges or tunnels."
-     ],
-     "checks": [
+      "You have 24 years of experience in building and checking roads, bridges or tunnels.",
       "At least 60% marks in your engineering degree."
      ]
     },
@@ -32001,9 +31971,7 @@
       ]
      },
      "needs": [
-      "You have 9 years of experience as a planning engineer on big projects."
-     ],
-     "checks": [
+      "You have 9 years of experience as a planning engineer on big projects.",
       "At least 60% marks in your engineering degree."
      ]
     },
@@ -32067,9 +32035,7 @@
       "on": "2026-11-30"
      },
      "needs": [
-      "You have an MS Office certificate of at least 3 months, and 1 year of office or billing work."
-     ],
-     "checks": [
+      "You have an MS Office certificate of at least 3 months, and 1 year of office or billing work.",
       "At least 60% in an engineering diploma, or 55% in other courses."
      ]
     }
@@ -32176,7 +32142,7 @@
       "max": 40,
       "on": "2026-12-09"
      },
-     "checks": [
+     "needs": [
       "At least 50% marks in the diploma."
      ]
     },
@@ -32239,9 +32205,7 @@
       }
      },
      "needs": [
-      "You have 7 years of experience in a process industry."
-     ],
-     "checks": [
+      "You have 7 years of experience in a process industry.",
       "At least 60% marks in your engineering degree (50% for SC)."
      ]
     },
@@ -32312,9 +32276,7 @@
       "on": "2026-12-09"
      },
      "needs": [
-      "You have 10 years of experience in a process industry."
-     ],
-     "checks": [
+      "You have 10 years of experience in a process industry.",
       "At least 50% marks in your engineering degree."
      ]
     },
@@ -32344,9 +32306,7 @@
       "on": "2026-12-09"
      },
      "needs": [
-      "You have 4 years of experience in a process industry."
-     ],
-     "checks": [
+      "You have 4 years of experience in a process industry.",
       "At least 50% marks in your engineering degree."
      ]
     },
@@ -32376,9 +32336,7 @@
       "on": "2026-12-09"
      },
      "needs": [
-      "You have 2 years of experience in a process industry."
-     ],
-     "checks": [
+      "You have 2 years of experience in a process industry.",
       "At least 50% marks in your engineering degree."
      ]
     },
@@ -32510,8 +32468,10 @@
       "text": "You passed Punjabi up to 10th class."
      },
      "checks": [
-      "At least 50% marks in the course.",
       "Some of the 25 seats are kept for women, ex-servicemen, sportspersons, or a woman with hearing loss."
+     ],
+     "needs": [
+      "At least 50% marks in the course."
      ]
     },
     {
@@ -32634,9 +32594,7 @@
       "text": "You passed Punjabi up to 10th class."
      },
      "needs": [
-      "You have experience in publishing a magazine, reporting, public relations and proof reading."
-     ],
-     "checks": [
+      "You have experience in publishing a magazine, reporting, public relations and proof reading.",
       "At least 50% marks in the course."
      ]
     }
@@ -35291,7 +35249,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 60% marks, from a regular course."
      ]
     },
@@ -35317,7 +35275,7 @@
        "u": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/037-2026-Engineer-Trainee-Mechanical-Kerala-State-Electronics-Development-Corporation-Limited.pdf"
       }
      },
-     "checks": [
+     "needs": [
       "At least 60% marks, from a regular course."
      ]
     },
@@ -35367,9 +35325,7 @@
       "on": "2026-12-08"
      },
      "needs": [
-      "You have 1 year of drone LIDAR and mapping data experience in an ISO 9001 company."
-     ],
-     "checks": [
+      "You have 1 year of drone LIDAR and mapping data experience in an ISO 9001 company.",
       "At least 60% marks, from a regular course."
      ]
     },
@@ -36901,9 +36857,7 @@
       }
      },
      "needs": [
-      "You have 3 years of experience in this kind of work."
-     ],
-     "checks": [
+      "You have 3 years of experience in this kind of work.",
       "At least 60% marks in your degree, and good use of Word, Excel and PowerPoint."
      ]
     },
@@ -43212,9 +43166,7 @@
       "stateOnly": "MP"
      },
      "needs": [
-      "You qualified GATE 2024, 2025 or 2026 in Civil Engineering (CE)."
-     ],
-     "checks": [
+      "You qualified GATE 2024, 2025 or 2026 in Civil Engineering (CE).",
       "At least 60% marks in the degree (50% for SC and ST)."
      ]
     },
@@ -43273,9 +43225,7 @@
       "stateOnly": "MP"
      },
      "needs": [
-      "You qualified GATE 2024, 2025 or 2026 in Electrical Engineering (EE)."
-     ],
-     "checks": [
+      "You qualified GATE 2024, 2025 or 2026 in Electrical Engineering (EE).",
       "At least 60% marks in the degree (50% for SC and ST)."
      ]
     },
@@ -43425,9 +43375,7 @@
      },
      "needs": [
       "You have 5 years of experience with computer hardware, software installation and networks.",
-      "You do not have a third child born on or after 26.01.2001."
-     ],
-     "checks": [
+      "You do not have a third child born on or after 26.01.2001.",
       "At least 60% marks in the degree (50% for SC and ST)."
      ]
     }
@@ -45290,9 +45238,6 @@
    "relax": {
     "unclear": true
    },
-   "checks": [
-    "At least 60% marks in this degree."
-   ],
    "notes": [
     "The work needs travel, and trips on ships and boats.",
     "The pay is ₹31,000 to ₹67,000 a month plus HRA, depending on the post.",
@@ -45605,6 +45550,9 @@
       }
      }
     }
+   ],
+   "needs": [
+    "At least 60% marks in this degree."
    ]
   },
   {
@@ -45853,9 +45801,6 @@
    "relax": {
     "none": true
    },
-   "checks": [
-    "At least 60% marks in the diploma or B.Sc., from a full-time course."
-   ],
    "notes": [
     "The notice does not give the number of seats.",
     "KRIBHCO is a cooperative society, not a government department.",
@@ -45988,6 +45933,9 @@
       "You have 13 years of experience in this kind of work."
      ]
     }
+   ],
+   "needs": [
+    "At least 60% marks in the diploma or B.Sc., from a full-time course."
    ]
   },
   {
@@ -57174,7 +57122,6 @@
    "checks": [
     "OBC and EWS seats are only for people with a Delhi certificate.",
     "Bring the filled form, original papers and one set of copies.",
-    "You need registration with the Delhi Medical Council, or proof that you have applied for it.",
     "People who have already worked 3 years as Senior Resident are taken only if no one else comes."
    ],
    "notes": [
@@ -57332,7 +57279,10 @@
     }
    ],
    "opensNote": "The notice gives only the last date.",
-   "vacancies": 19
+   "vacancies": 19,
+   "needs": [
+    "You need registration with the Delhi Medical Council, or proof that you have applied for it."
+   ]
   },
   {
    "level": "State",
@@ -58179,10 +58129,10 @@
     "reservedOnly": true
    },
    "needs": [
-    "You follow the Hindu religion. The notice lets only Hindus apply."
+    "You follow the Hindu religion. The notice lets only Hindus apply.",
+    "You have a medical council registration."
    ],
    "checks": [
-    "You have a medical council registration.",
     "To use an SC, ST or BC seat you need a community certificate from Andhra Pradesh."
    ],
    "notes": [
@@ -58348,9 +58298,6 @@
    "relax": {
     "none": true
    },
-   "checks": [
-    "You have a valid state medical council or NMC registration."
-   ],
    "notes": [
     "The fee is ₹500. SC, ST, women, ex-servicemen and people with disabilities pay nothing.",
     "You must deposit ₹1,00,000 as security when you join.",
@@ -58545,7 +58492,10 @@
    "notice": "https://esic.gov.in/attachments/recruitmentfile/RECRUITMENT_OF_FACULTY_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1798091002.pdf",
    "checkedOn": "2026-12-30",
    "extraNotice": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Faculty_and_Senior_Residents_on_Contractual_Basis_Advt_No_03_2026_dated_23_12_2026_1798442535.pdf",
-   "vacancies": 68
+   "vacancies": 68,
+   "needs": [
+    "You have a valid state medical council or NMC registration."
+   ]
   },
   {
    "id": "ggu-bilaspur-temporary-teacher-2027",
@@ -63260,9 +63210,6 @@
     "pwbd": "add",
     "reservedOnly": true
    },
-   "checks": [
-    "SC, ST, OBC and disabled people get 5% off in marks, but the notice counts that only for reserved seats. Ask if you have less than 55%."
-   ],
    "notes": [
     "The fee is ₹800 for each post. SC, ST, disabled people and women do not pay.",
     "All 5 seats are open to everyone (UR).",
@@ -63519,7 +63466,10 @@
    "notice": "https://nsktu.ac.in/storage/2026/12/ADP-2.pdf",
    "checkedOn": "2026-12-30",
    "extraNotice": "https://nsktu.ac.in/storage/2026/12/AOAP-1.pdf",
-   "vacancies": 5
+   "vacancies": 5,
+   "needs": [
+    "SC, ST, OBC and disabled people get 5% off in marks, but the notice counts that only for reserved seats. Ask if you have less than 55%."
+   ]
   },
   {
    "id": "nsktu-tirupati-faculty-2027",
@@ -63711,15 +63661,15 @@
      "seats": {
       "EWS": 1
      },
-     "checks": [
-      "You have the research papers and research score the UGC rules ask for."
-     ],
      "src": {
       "edu": {
        "p": 3,
        "t": "An eminent scholar having a Ph.D. degree in the concerned/ allied/ relevant"
       }
-     }
+     },
+     "needs": [
+      "You have the research papers and research score the UGC rules ask for."
+     ]
     },
     {
      "id": "prof-jyotisha",
@@ -63744,15 +63694,15 @@
      "seats": {
       "UR": 1
      },
-     "checks": [
-      "You have the research papers and research score the UGC rules ask for."
-     ],
      "src": {
       "edu": {
        "p": 4,
        "t": "An outstanding professional, having a Ph.D. degree in the relevant/allied/applied disciplines"
       }
-     }
+     },
+     "needs": [
+      "You have the research papers and research score the UGC rules ask for."
+     ]
     }
    ],
    "opensNote": "The notice gives only the last date.",
@@ -65389,15 +65339,15 @@
        }
       ]
      },
-     "checks": [
-      "At least 55% marks."
-     ],
      "src": {
       "age": {
        "p": 2,
        "t": "Maximum 30 years"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks."
+     ]
     },
     {
      "id": "yp2",
@@ -65565,15 +65515,15 @@
        }
       ]
      },
-     "checks": [
-      "At least 55% marks."
-     ],
      "src": {
       "age": {
        "p": 1,
        "t": "Age: Preferably 40 years"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks."
+     ]
     },
     {
      "id": "counsellor",
@@ -65692,9 +65642,6 @@
        }
       ]
      },
-     "checks": [
-      "First class in the engineering degree, or 55% marks in the master’s degree."
-     ],
      "src": {
       "age": {
        "p": 2,
@@ -65704,7 +65651,10 @@
        "p": 1,
        "t": "Bachelor's Degree in Engineering with 1st Class or equivalent OR Master's Degree in other than Engineering"
       }
-     }
+     },
+     "needs": [
+      "First class in the engineering degree, or 55% marks in the master’s degree."
+     ]
     }
    ],
    "opens": null,
@@ -66483,9 +66433,6 @@
      "seats": {
       "UR": 1
      },
-     "checks": [
-      "At least 55% marks."
-     ],
      "src": {
       "age": {
        "p": 6,
@@ -66499,7 +66446,10 @@
        "p": 6,
        "t": "01 (UR-01)"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks."
+     ]
     },
     {
      "id": "deputy-registrar",
@@ -66524,9 +66474,6 @@
      "seats": {
       "UR": 1
      },
-     "checks": [
-      "At least 55% marks."
-     ],
      "src": {
       "age": {
        "p": 5,
@@ -66540,7 +66487,10 @@
        "p": 5,
        "t": "01 (UR-01)"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks."
+     ]
     },
     {
      "id": "editor",
@@ -66571,9 +66521,6 @@
      "seats": {
       "UR": 1
      },
-     "checks": [
-      "At least 55% marks."
-     ],
      "src": {
       "age": {
        "p": 4,
@@ -66587,7 +66534,10 @@
        "p": 4,
        "t": "01 (UR-01)"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks."
+     ]
     },
     {
      "id": "assistant-editor",
@@ -66618,9 +66568,6 @@
      "seats": {
       "UR": 1
      },
-     "checks": [
-      "At least 55% marks."
-     ],
      "src": {
       "age": {
        "p": 5,
@@ -66634,7 +66581,10 @@
        "p": 5,
        "t": "01 (UR-01)"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks."
+     ]
     },
     {
      "id": "assistant-librarian",
@@ -66665,9 +66615,6 @@
       "UR": 1,
       "OBC": 1
      },
-     "checks": [
-      "At least 55% marks."
-     ],
      "src": {
       "age": {
        "p": 5,
@@ -66681,7 +66628,10 @@
        "p": 5,
        "t": "02 (UR-01, OBC-01)"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks."
+     ]
     },
     {
      "id": "deputy-librarian",
@@ -66713,9 +66663,6 @@
      "seats": {
       "UR": 1
      },
-     "checks": [
-      "At least 55% marks."
-     ],
      "src": {
       "age": {
        "p": 4,
@@ -66729,7 +66676,10 @@
        "p": 4,
        "t": "01 (UR-01)"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks."
+     ]
     },
     {
      "id": "librarian",
@@ -66764,9 +66714,6 @@
      "seats": {
       "UR": 1
      },
-     "checks": [
-      "At least 55% marks."
-     ],
      "src": {
       "age": {
        "p": 4,
@@ -66780,7 +66727,10 @@
        "p": 4,
        "t": "01 (UR-01)"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks."
+     ]
     }
    ],
    "checkedOn": "2026-12-30"
@@ -66882,7 +66832,6 @@
       ]
      },
      "checks": [
-      "At least 55% marks (50% for SC, ST and disabled candidates).",
       "The Psychology seat is reserved for people from the LAC/IB (border) areas."
      ],
      "src": {
@@ -66890,7 +66839,10 @@
        "p": 2,
        "t": "Good Academic record with at least 55% marks"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks (50% for SC, ST and disabled candidates)."
+     ]
     },
     {
      "vacancies": 6,
@@ -66959,9 +66911,6 @@
        }
       ]
      },
-     "checks": [
-      "At least 55% marks (50% for SC, ST and disabled candidates)."
-     ],
      "src": {
       "edu": {
        "p": 2,
@@ -66971,7 +66920,10 @@
        "p": 1,
        "t": "(Mathematics) 01 UR"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks (50% for SC, ST and disabled candidates)."
+     ]
     },
     {
      "vacancies": 1,
@@ -66994,9 +66946,6 @@
        }
       ]
      },
-     "checks": [
-      "At least 55% marks (50% for SC, ST and disabled candidates)."
-     ],
      "src": {
       "edu": {
        "p": 3,
@@ -67006,7 +66955,10 @@
        "p": 1,
        "t": "Assistant Librarian 01 (UR)"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks (50% for SC, ST and disabled candidates)."
+     ]
     },
     {
      "vacancies": 1,
@@ -67034,9 +66986,6 @@
        }
       ]
      },
-     "checks": [
-      "At least 55% marks (50% for SC, ST and disabled candidates)."
-     ],
      "src": {
       "edu": {
        "p": 3,
@@ -67046,7 +66995,10 @@
        "p": 1,
        "t": "Education 01 (UR)"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks (50% for SC, ST and disabled candidates)."
+     ]
     },
     {
      "vacancies": 1,
@@ -71393,8 +71345,7 @@
     "ST": 5
    },
    "checks": [
-    "The seat table gives the Khasi posts to Garo people and the Garo posts to Khasi-Jaintia people. This looks unusual, so please ask.",
-    "You have 55% marks in your master’s degree. For SC and ST, 50% is enough."
+    "The seat table gives the Khasi posts to Garo people and the Garo posts to Khasi-Jaintia people. This looks unusual, so please ask."
    ],
    "notes": [
     "The fee is ₹460. SC and ST people who live permanently in Meghalaya pay half.",
@@ -71475,7 +71426,10 @@
      ]
     }
    ],
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2026-12-30",
+   "needs": [
+    "You have 55% marks in your master’s degree. For SC and ST, 50% is enough."
+   ]
   },
   {
    "id": "mpkv-cotton-project-2027",
@@ -72179,7 +72133,6 @@
     "none": true
    },
    "checks": [
-    "You have 55% marks in your PG degree. SC, ST, OBC and disabled people get some relief in marks.",
     "You can travel a lot and stay in remote tribal areas of Madhya Pradesh."
    ],
    "src": {
@@ -72261,7 +72214,10 @@
      }
     }
    ],
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2026-12-30",
+   "needs": [
+    "You have 55% marks in your PG degree. SC, ST, OBC and disabled people get some relief in marks."
+   ]
   },
   {
    "org": "BRIC – Translational Health Science and Technology Institute (THSTI), Faridabad",
@@ -76345,15 +76301,15 @@
        }
       ]
      },
-     "checks": [
-      "At least 50% marks in your degree."
-     ],
      "src": {
       "edu": {
        "p": 3,
        "t": "A graduate with at least 50% marks with a fairly good knowledge of written and spoken English"
       }
-     }
+     },
+     "needs": [
+      "At least 50% marks in your degree."
+     ]
     },
     {
      "id": "strategy",
@@ -76379,15 +76335,15 @@
        }
       ]
      },
-     "checks": [
-      "Good marks all through your studies."
-     ],
      "src": {
       "edu": {
        "p": 3,
        "t": "An MBA or Master's Degree in Economics, Psychology, Sociology or a related degree."
       }
-     }
+     },
+     "needs": [
+      "Good marks all through your studies."
+     ]
     }
    ],
    "checkedOn": "2026-12-30"
@@ -76547,9 +76503,7 @@
       ]
      },
      "needs": [
-      "You have at least 2 years of experience in an academic or research library."
-     ],
-     "checks": [
+      "You have at least 2 years of experience in an academic or research library.",
       "At least 55% marks."
      ],
      "src": {
@@ -77517,9 +77471,7 @@
       ]
      },
      "needs": [
-      "You have at least 2 years of research experience as a JRF or equal."
-     ],
-     "checks": [
+      "You have at least 2 years of research experience as a JRF or equal.",
       "At least 60% marks or 6.5 CGPA (55% or 5.5 CGPA for reserved categories)."
      ]
     },
@@ -77553,7 +77505,7 @@
        }
       ]
      },
-     "checks": [
+     "needs": [
       "At least 60% marks or 6.5 CGPA (55% or 5.5 CGPA for reserved categories)."
      ]
     },
@@ -77590,7 +77542,6 @@
       ]
      },
      "checks": [
-      "At least 60% marks in your last degree.",
       "Final-year students can get preference."
      ],
      "src": {
@@ -77598,7 +77549,10 @@
        "p": 2,
        "t": "at least 60% marks in the last held degree or pursuing:"
       }
-     }
+     },
+     "needs": [
+      "At least 60% marks in your last degree."
+     ]
     }
    ],
    "opens": null,
@@ -77855,9 +77809,7 @@
       ]
      },
      "needs": [
-      "You have 10 years of teaching or research after your Ph.D., with 4 years as an Associate Professor."
-     ],
-     "checks": [
+      "You have 10 years of teaching or research after your Ph.D., with 4 years as an Associate Professor.",
       "First class (at least 60%) in your master's and bachelor's degrees."
      ],
      "src": {
@@ -77898,9 +77850,7 @@
       ]
      },
      "needs": [
-      "You have 6 years of teaching or research after your Ph.D., with 3 years as an Assistant Professor (Grade I)."
-     ],
-     "checks": [
+      "You have 6 years of teaching or research after your Ph.D., with 3 years as an Assistant Professor (Grade I).",
       "First class (at least 60%) in your master's and bachelor's degrees."
      ],
      "src": {
@@ -77941,9 +77891,7 @@
       ]
      },
      "needs": [
-      "You have 3 years of teaching or research after your Ph.D."
-     ],
-     "checks": [
+      "You have 3 years of teaching or research after your Ph.D.",
       "First class (at least 60%) in your master's and bachelor's degrees."
      ],
      "src": {
@@ -77984,9 +77932,7 @@
       ]
      },
      "needs": [
-      "You have your Ph.D. or its provisional certificate. For Level 11 you also need 1 year of teaching or research after it."
-     ],
-     "checks": [
+      "You have your Ph.D. or its provisional certificate. For Level 11 you also need 1 year of teaching or research after it.",
       "First class (at least 60%) in your master's and bachelor's degrees."
      ],
      "src": {
@@ -78308,7 +78254,6 @@
     "reservedOnly": true
    },
    "checks": [
-    "At least 60% marks in the required degree, because the seat is General.",
     "The seat is General. The notice says category relaxation is for reserved posts, so ask RITES if you need the extra years."
    ],
    "notes": [
@@ -78437,7 +78382,10 @@
    },
    "checkedOn": "2026-12-30",
    "notice": "https://www.rites.com/Upload/Career/Final_Advt_of_Mgr,_DGM_UI_Vertical_Elect_RG_54-55_26_pdf-2026-Dec-23-22-59-29.pdf",
-   "vacancies": 2
+   "vacancies": 2,
+   "needs": [
+    "At least 60% marks in the required degree, because the seat is General."
+   ]
   },
   {
    "id": "icsil-private-secretary-ndc-2027",
@@ -79395,10 +79343,10 @@
       ]
      },
      "needs": [
-      "You have 2 years of experience in this field after your degree."
+      "You have 2 years of experience in this field after your degree.",
+      "You have a first division. With an M.Sc. or B.E./B.Tech you also need NET or GATE."
      ],
      "checks": [
-      "You have a first division. With an M.Sc. or B.E./B.Tech you also need NET or GATE.",
       "The pay for this post is ₹42,000 a month plus house rent, or ₹33,000 without NET or GATE."
      ],
      "src": {
@@ -80568,7 +80516,6 @@
     "reservedOnly": true
    },
    "checks": [
-    "At least 60% marks in the required degree, because the seat is General.",
     "The seat is General. The notice says category relaxation is for reserved posts, so ask RITES if you need the extra years."
    ],
    "notes": [
@@ -80692,7 +80639,10 @@
    },
    "checkedOn": "2026-12-30",
    "notice": "https://rites.com/Upload/Career/RG_16-R1_26__RG_17-R1_26_adv_pdf-2026-Dec-23-23-23-8.pdf",
-   "vacancies": 2
+   "vacancies": 2,
+   "needs": [
+    "At least 60% marks in the required degree, because the seat is General."
+   ]
   },
   {
    "checkedOn": "2026-12-30",
@@ -80906,9 +80856,6 @@
    "relax": {
     "unclear": true
    },
-   "checks": [
-    "You have a first class, or 60% marks (CGPA 6.5 out of 10)."
-   ],
    "notes": [
     "The pay is ₹50,000 a month for the Associate and ₹25,000 for the Assistant.",
     "The project lasts 2 years."
@@ -81011,6 +80958,9 @@
       ]
      }
     }
+   ],
+   "needs": [
+    "You have a first class, or 60% marks (CGPA 6.5 out of 10)."
    ]
   },
   {
@@ -81115,9 +81065,7 @@
       "on": "2027-01-03"
      },
      "needs": [
-      "You are registered with a State Nursing Council."
-     ],
-     "checks": [
+      "You are registered with a State Nursing Council.",
       "You passed with at least second class."
      ],
      "src": {
@@ -81319,7 +81267,7 @@
          "eng-cs",
          "eng-civil"
         ],
-        "checks": [
+        "needs": [
          "At least 65% marks in your engineering degree."
         ]
        },
@@ -81353,7 +81301,7 @@
         "fields": [
          "law"
         ],
-        "checks": [
+        "needs": [
          "Your law degree is first class."
         ]
        }
@@ -81391,7 +81339,7 @@
          "bba",
          "bca"
         ],
-        "checks": [
+        "needs": [
          "Your degree is first class."
         ]
        },
@@ -81432,7 +81380,7 @@
          "eng-cs",
          "eng-civil"
         ],
-        "checks": [
+        "needs": [
          "At least 65% marks in your engineering degree."
         ]
        },
@@ -81441,7 +81389,7 @@
         "fields": [
          "law"
         ],
-        "checks": [
+        "needs": [
          "Your law degree is first class."
         ]
        }
@@ -81546,9 +81494,6 @@
    "relax": {
     "none": true
    },
-   "checks": [
-    "At least 55% marks, or 50% for SC, ST, OBC and disabled people."
-   ],
    "notes": [
     "The pay is ₹10,000 a month.",
     "The fee is ₹200 for each post, by demand draft."
@@ -81660,6 +81605,9 @@
       }
      }
     }
+   ],
+   "needs": [
+    "At least 55% marks, or 50% for SC, ST, OBC and disabled people."
    ]
   },
   {
@@ -82079,11 +82027,11 @@
     "cap": 58
    },
    "needs": [
-    "You are working now in a central or state public company, the central government or a private company, and you meet the pay or post level in section 2.2 of the notice."
+    "You are working now in a central or state public company, the central government or a private company, and you meet the pay or post level in section 2.2 of the notice.",
+    "You need a first class with 60% marks. SC and ST candidates need 50%."
    ],
    "checks": [
-    "People who lived in Jammu and Kashmir from 1980 to 1989 get 5 more years of age, but nobody can be over 58.",
-    "You need a first class with 60% marks. SC and ST candidates need 50%."
+    "People who lived in Jammu and Kashmir from 1980 to 1989 get 5 more years of age, but nobody can be over 58."
    ],
    "notes": [
     "Selection is by interview only.",
@@ -82863,7 +82811,7 @@
        {
         "need": "pg",
         "fields": "any",
-        "checks": [
+        "needs": [
          "You need a first class in your bachelor's degree, or at least 50% in your master's degree."
         ]
        },
@@ -85053,7 +85001,6 @@
     "unclearWomen": true
    },
    "checks": [
-    "At least 55% marks in your M.Sc.",
     "You can use a computer, including Word, Excel and PowerPoint.",
     "If you have a job now, bring a no-objection letter from your employer."
    ],
@@ -85109,7 +85056,10 @@
      ]
     }
    ],
-   "vacancies": 2
+   "vacancies": 2,
+   "needs": [
+    "At least 55% marks in your M.Sc."
+   ]
   },
   {
    "opens": null,
@@ -85829,9 +85779,6 @@
     ],
     "text": "You can teach in Marathi and in English."
    },
-   "checks": [
-    "At least 55% marks in M.A. History."
-   ],
    "notes": [
     "The pay is a fixed salary or by the hour. The notice gives no figure."
    ],
@@ -85880,7 +85827,10 @@
      ]
     }
    ],
-   "vacancies": 2
+   "vacancies": 2,
+   "needs": [
+    "At least 55% marks in M.A. History."
+   ]
   },
   {
    "opens": null,
@@ -86086,10 +86036,10 @@
       ]
      },
      "needs": [
-      "You have 5 years of experience as Assistant Registrar or in an equal post at pay Level 10 or above."
+      "You have 5 years of experience as Assistant Registrar or in an equal post at pay Level 10 or above.",
+      "At least 55% marks in your master's degree."
      ],
      "checks": [
-      "At least 55% marks in your master's degree.",
       "Experience in accounts, finance or audit, or a CA or CMA, is preferred."
      ],
      "src": {
@@ -86136,9 +86086,6 @@
        }
       ]
      },
-     "checks": [
-      "At least 55% marks in the degree you apply with."
-     ],
      "src": {
       "extra": {
        "p": 2,
@@ -86148,7 +86095,10 @@
        "p": 1,
        "t": "1 – UR"
       }
-     }
+     },
+     "needs": [
+      "At least 55% marks in the degree you apply with."
+     ]
     },
     {
      "id": "je-ur",
@@ -86289,10 +86239,10 @@
     "unclear": true
    },
    "needs": [
-    "You have a Ph.D., or 1 year of professional experience after your master's degree."
+    "You have a Ph.D., or 1 year of professional experience after your master's degree.",
+    "At least 60% marks in your master's degree."
    ],
    "checks": [
-    "At least 60% marks in your master's degree.",
     "Your last degree is not from SPA Vijayawada, unless you left at least 3 years ago."
    ],
    "notes": [
@@ -90996,9 +90946,7 @@
     "none": true
    },
    "needs": [
-    "You have passed NET, GATE or another national exam of a central government body."
-   ],
-   "checks": [
+    "You have passed NET, GATE or another national exam of a central government body.",
     "At least 60% marks in the bachelor's degree and 65% in the master's degree."
    ],
    "notes": [
@@ -91389,9 +91337,7 @@
    },
    "needs": [
     "You have a B.Ed., a 3-year B.Ed.-M.Ed., or a 4-year B.El.Ed., B.A.B.Ed. or B.Sc.B.Ed. degree.",
-    "You have passed CTET."
-   ],
-   "checks": [
+    "You have passed CTET.",
     "At least 50% marks in the degree."
    ],
    "notes": [
@@ -93493,7 +93439,6 @@
    },
    "checks": [
     "The notice counts age on the date of the notification. We used the opening date.",
-    "At least 60% marks, from a regular course.",
     "Upload your degree or diploma and experience certificates with the form. Without them the form is rejected."
    ],
    "notes": [
@@ -93600,7 +93545,10 @@
     }
    ],
    "checkedOn": "2026-12-30",
-   "vacancies": 5
+   "vacancies": 5,
+   "needs": [
+    "At least 60% marks, from a regular course."
+   ]
   },
   {
    "id": "iitd-ird-350-2026",

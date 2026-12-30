@@ -9,6 +9,9 @@ export const HTTP_ONLY = new Set(["npcc.gov.in", "tapiriverfront.com", "ullalcit
 const secure = (u) => { try { const x = new URL(u); return x.protocol === "https:" || (x.protocol === "http:" && HTTP_ONLY.has(x.hostname)); } catch { return false; } };
 const CATS = ids(CATEGORIES), ST = ids(STATES);
 
+// Marks a person must have. The form does not ask for them, so they belong under "needs", which gives "please confirm".
+export const isMarks = (t) => /\d ?%|first[ -]class|first division|second[ -]class/i.test(t) && !/disability|reserved for ex-servicemen|salary/i.test(t.replace(/disability seats/gi, ""));
+
 export function validateJobs(data) {
   const errors = [], seen = new Set();
   const bad = (where, msg) => errors.push(`${where}: ${msg}`);
@@ -48,6 +51,7 @@ export function validateJobs(data) {
     if (j.domicile && !j.src.domicile) bad(w, "domicile rule has no quote");
     const sum = j.posts.reduce((n, p) => n + (p.vacancies || 0), 0);
     if (j.posts.every((p) => p.vacancies) && sum !== j.vacancies) bad(w, `posts add up to ${sum}, not ${j.vacancies}`);
+    for (const o of [j, ...j.posts].flatMap((x) => [x, ...(x.edu?.anyOf || [])])) for (const t of o.checks || []) if (isMarks(t)) bad(w, `marks belong under needs, not checks: ${t}`);
     const pid = new Set();
     for (const p of j.posts) {
       const pw = `${w}/${p.id}`;

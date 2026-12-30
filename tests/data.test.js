@@ -3,7 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { validateJobs } from "../src/validate.js";
+import { isMarks, validateJobs } from "../src/validate.js";
 import { addDays, evaluatePost, statusOn, evaluateJob } from "../src/engine.js";
 
 const data = JSON.parse(await readFile(new URL("../data/jobs.json", import.meta.url), "utf8"));
@@ -109,4 +109,10 @@ test("TNPSC: higher limits only for Tamil Nadu communities", () => {
 test("every shown yes or no on age, education, state or gender has a source line", () => {
   for (const j of data.jobs) for (const r of evaluateJob(person({ quals: { degree: "ba" } }), j, TODAY).posts)
     for (const x of r.reasons) if (["age", "education", "domicile", "gender"].includes(x.rule)) assert.ok(x.src?.t && x.src.p, `${j.id}/${r.post.id}: ${x.rule}`);
+});
+test("marks a person must have are asked about, never left as a side note", () => {
+  for (const t of ["At least 55% marks.", "Your degree is first class.", "You passed with at least second class.", "At least 50% marks (45% for SC and disability seats)."]) assert.ok(isMarks(t), t);
+  for (const t of ["You have a SADAREM or Medical Board certificate showing 40% or more disability.", "The notice says 60% of this post is reserved for ex-servicemen.", "The pay is your last salary plus 20%.", "You studied Punjabi up to class 8."]) assert.ok(!isMarks(t), t);
+  const one = data.jobs[0], put = (post) => validateJobs({ jobs: [{ ...one, posts: [{ ...one.posts[0], ...post }] }] }).filter((e) => e.includes("marks belong"));
+  assert.equal(put({ checks: ["At least 60% marks."] }).length, 1); assert.equal(put({ needs: ["At least 60% marks."] }).length, 0);
 });
