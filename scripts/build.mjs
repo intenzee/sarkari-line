@@ -8,7 +8,7 @@ import { inPage, textsIn } from "./texts.mjs";
 import { background } from "./bundle.mjs";
 import { crumbs, jobPosting, ldTag } from "./schema.mjs";
 import { WORK, mainWork, workOf } from "../src/work.js";
-import { MADE_BY, PORTFOLIO_URL, SITE_NAME, SITE_URL } from "../src/site.js";
+import { GOOGLE_VERIFY, MADE_BY, PORTFOLIO_URL, SITE_NAME, SITE_URL } from "../src/site.js";
 import { QUALS, SECTIONS, ageText, count, esc, isPage, jobItem, langAttr, noticeItem, qualsOf, relaxText, safeUrl, seatText, statesOf } from "../src/render.js";
 
 const at = (p) => new URL(`../${p}`, import.meta.url);
@@ -66,7 +66,7 @@ async function page(path, { title, desc, body, scripts = ["common"], line = "", 
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="${esc(SITE_NAME)}"><meta property="og:locale" content="${HI ? "hi_IN" : "en_IN"}">
 ${noindex ? `<meta name="robots" content="noindex">\n` : ""}<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; base-uri 'none'; form-action 'self'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffcf0d">
+${GOOGLE_VERIFY && !HI && path === "index.html" ? `<meta name="google-site-verification" content="${esc(GOOGLE_VERIFY)}">\n` : ""}<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffcf0d">
 ${SITE_URL ? `<meta property="og:url" content="${webAddress(DIR + path)}"><meta property="og:image" content="${webAddress("preview.png")}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">\n` : ""}${SITE_URL && !noindex ? `<link rel="canonical" href="${webAddress(DIR + path)}">\n<link rel="alternate" hreflang="en-IN" href="${webAddress(path)}">\n<link rel="alternate" hreflang="hi-IN" href="${webAddress(`hi/${path}`)}">\n` : ""}<link rel="icon" href="${files}icon.svg"><link rel="apple-touch-icon" href="${files}icon-192.png"><link rel="manifest" href="${root}app.webmanifest">
 <link rel="stylesheet" href="${files}src/style.css">
 ${scripts.map((s) => `<script type="module" src="${files}src/${s}.js"></script>`).join("\n")}${facts ? `\n${facts}` : ""}

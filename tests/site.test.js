@@ -157,3 +157,8 @@ test("structured data is valid, matches the page and has no invented dates; last
   const newest = [checkedOn, new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date(collectedAt))].sort().pop();
   for (const [, d] of map.matchAll(/<lastmod>([^<]*)/g)) assert.ok(isValidDate(d) && d <= newest, d);
 });
+test("the home page carries Google's ownership code, and only the home page", () => {
+  const having = pages.filter(([, h]) => h.includes('name="google-site-verification"'));
+  assert.deepEqual(having.map(([f]) => f), ["index.html"]);
+  assert.match(having[0][1].split("</head>")[0], /<meta name="google-site-verification" content="[\w-]{43}">/);
+});
