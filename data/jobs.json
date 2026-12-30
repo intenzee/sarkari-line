@@ -121371,6 +121371,442 @@
    ],
    "vacancies": 1,
    "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "iitd-ird-361-2026",
+   "title": "Research Associate, quantum devices project",
+   "org": "IIT Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (yearly, project up to 31 March 2031)",
+   "posted": "2026-12-24",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-08",
+   "closesTime": "5:00 pm",
+   "closesNote": "Email form IRD/REC-4 to recprofsam@gmail.com. Write the advertisement number, IITD/IRD/361/2026, in the subject line.",
+   "notice": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1798453329508_8t8cpal-88f0d026.pdf",
+   "apply": "https://ird.iitd.ac.in/rec",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "Your Ph.D. has been awarded. A master’s degree alone is not enough.",
+    "You have made and measured semiconductor devices."
+   ],
+   "checks": [
+    "Work with quantum transport at low temperature or single photon detectors is preferred."
+   ],
+   "notes": [
+    "The pay is ₹61,000 a month plus 27% HRA.",
+    "The post may be lowered if no one suitable is found.",
+    "IIT Delhi can set a higher bar when it makes the shortlist."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated:24/12/2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "The last date for submitting the completed applications by email is 08/01/2027 by 5.00 p.m."
+    },
+    "age": {
+     "p": 1,
+     "t": "PHD awarded in Physics/ECE/Material Science"
+    },
+    "edu": {
+     "p": 1,
+     "t": "PHD awarded in Physics/ECE/Material Science, Essential: Semiconductor Device fabrication & Measurement"
+    }
+   },
+   "posts": [
+    {
+     "id": "ra",
+     "name": "Research Associate",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. in Physics, Electronics and Communication Engineering, or Material Science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "vacancies": 1
+  },
+  {
+   "id": "iitkgp-nanoelectronics-project-assistant-2027",
+   "title": "Senior Project Assistant, nanoelectronics programme (software work)",
+   "org": "IIT Kharagpur",
+   "level": "Central",
+   "state": "WB",
+   "kind": "Contract (1 year or up to the end of the project)",
+   "posted": "2026-12-28",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-11",
+   "closesNote": "Apply online on the IIT Kharagpur temporary jobs page.",
+   "notice": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/IUI/2026/103",
+   "apply": "https://erp.iitkgp.ac.in/SricWeb/temporaryJobs.htm",
+   "age": {
+    "max": 35,
+    "on": "2027-01-11"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "checks": [
+    "The work is software: TypeScript, Python, Java, Docker, AWS and similar tools. This experience is preferred."
+   ],
+   "notes": [
+    "The pay is up to ₹47,600 a month, plus HRA where it applies."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "DATED 2026-12-28"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last date of application : January 11, 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Age Limit : 35 years.…Age as on last date of advertisement."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age rules may be relaxed upon fulfilling sponsor agency rules if any."
+    },
+    "edu": {
+     "p": 1,
+     "t": "B.Tech/BE/AMIE and equivalent Or Technical Diploma (3 years duration)/ Graduate Degree in appropriate discipline with 10 years relevant work experience. In exceptional cases ITI (2 years duration) with 12 years of work experience in relevant field may also be considered."
+    }
+   },
+   "posts": [
+    {
+     "id": "spa",
+     "name": "Senior Project Assistant",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E., B.Tech or AMIE; or a 3-year technical diploma or a degree with 10 years of work; in special cases a 2-year ITI with 12 years of work",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "Your degree is in a suitable subject and you have 10 years of work experience in the field."
+        ]
+       },
+       {
+        "need": "diploma",
+        "fields": [
+         "civil",
+         "mech",
+         "elec",
+         "eee",
+         "ece",
+         "instr",
+         "chem",
+         "agri",
+         "textile",
+         "cs",
+         "auto",
+         "mining"
+        ],
+        "needs": [
+         "Your diploma took 3 years and you have 10 years of work experience in the field."
+        ]
+       },
+       {
+        "need": "iti",
+        "fields": "any",
+        "needs": [
+         "Your ITI course took 2 years and you have 12 years of work experience in the field. ITI holders are considered only in special cases."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "vacancies": 1
+  },
+  {
+   "id": "salar-jung-executive-assistant-2027",
+   "title": "Executive Office Assistant to the Director",
+   "org": "Salar Jung Museum, Hyderabad",
+   "level": "Central",
+   "state": "TG",
+   "kind": "Contract (3 years, can be extended by 2 years)",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-10",
+   "closesNote": "Apply on the museum’s web page for this post and upload your CV. The application form (Annexure III) is linked on the same page.",
+   "notice": "https://salarjungmuseum.in/jobs/executive-office-assistant-for-directors-peshi/",
+   "apply": "https://salarjungmuseum.in/jobs/executive-office-assistant-for-directors-peshi/",
+   "age": {
+    "max": 55,
+    "on": "2027-01-10",
+    "altMax": 65,
+    "doubt": "The limit is 55. Only retired government staff who held a similar post, such as Private Secretary or Personal Assistant, can apply above that, if they are below 65."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have at least 15 years of experience after your degree as an executive or personal assistant, private secretary or senior stenographer to a senior officer.",
+    "You type at least 40 words a minute in English on a computer, and know MS Office, email and e-Office."
+   ],
+   "checks": [
+    "The notice does not mention extra years for any category. If you are over the limit, ask the office before you apply.",
+    "Experience in a government office or a museum, shorthand, and some Hindi or Telugu are preferred."
+   ],
+   "notes": [
+    "The notice does not give the number of posts.",
+    "The notice gives no pay figure.",
+    "The chosen person must give a police verification within one month."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "The last date of submission of applications will be 10/01/2027."
+    },
+    "age": {
+     "p": 2,
+     "t": "Not exceeding 55 years as on the closing date of application."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Bachelor’s Degree in any discipline from a recognized University or Institution."
+    },
+    "extra": {
+     "p": 1,
+     "t": "At least 15years of post-qualification experience working as an Executive Assistant, Personal Assistant (PA), Private Secretary (PS), or Senior Stenographer to a senior executive"
+    }
+   },
+   "posts": [
+    {
+     "id": "eoa",
+     "name": "Executive Office Assistant to the Director",
+     "edu": {
+      "text": "Degree in any subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "aiims-delhi-ccm-scientist-d-2027",
+   "title": "Scientist-D (Medical), cause of death project",
+   "org": "AIIMS New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Temporary (1 year, project work)",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-10",
+   "closesNote": "Email your CV to rgiaiims@gmail.com and write the name of the post.",
+   "apply": "https://www.aiims.edu",
+   "notice": "https://www.aiims.edu/images/pdf/recruitment/advertisement/CCM%20Scientist-24-12-26.pdf",
+   "age": {
+    "max": 45,
+    "on": "2027-01-10"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "needs": [
+    "You have 3 years of experience after your postgraduate degree."
+   ],
+   "checks": [
+    "The notice does not say on which day age is counted. We used the last date."
+   ],
+   "notes": [
+    "The pay is at least ₹1,48,655 a month.",
+    "Work in public health and data analysis is preferred.",
+    "The job can be renewed while the project runs."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "latest by 10-01-2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "Up to 45 Years"
+    },
+    "relax": {
+     "p": 1,
+     "t": "Relaxation will be given to Reserved Category Candidates as per AIIMS/ICMR Rules"
+    },
+    "edu": {
+     "p": 1,
+     "t": "MBBS / BVSc / BDS + Post Graduate Degree (MD / MVSc / MDS / MPH),including the integrated PG degrees with three years’ post qualification experience"
+    }
+   },
+   "posts": [
+    {
+     "id": "scientist-d",
+     "name": "Scientist-D (Medical)",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBBS, BDS or B.V.Sc. with MD, MDS, M.V.Sc., MPH or a Ph.D.",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "other"
+        ],
+        "degreeFields": [
+         "mbbs",
+         "bvsc"
+        ],
+        "needs": [
+         "Your first degree is MBBS, BDS or B.V.Sc., and you also have MD, MDS, M.V.Sc., MPH or a Ph.D."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1,
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "aiims-delhi-neuropathology-pts1-2027",
+   "title": "Project Technical Support-I, brain tumour project",
+   "org": "AIIMS New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Temporary (3 years, project work)",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-12",
+   "closesNote": "Email your CV to neuroint19@gmail.com.",
+   "apply": "https://www.aiims.edu",
+   "notice": "https://www.aiims.edu/images/pdf/recruitment/advertisement/Neuropathology29-12-26.pdf",
+   "age": {
+    "max": 28,
+    "on": "2027-01-12"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "checks": [
+    "The notice does not say on which day age is counted. We used the last date."
+   ],
+   "notes": [
+    "The pay is ₹18,000 a month plus 30% HRA.",
+    "Experience in research projects is a plus."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Last date of application – 12/01/2027"
+    },
+    "age": {
+     "p": 2,
+     "t": "Age Limit: 28 years"
+    },
+    "relax": {
+     "p": 2,
+     "t": "(Age relaxation as per ICMR Rules)"
+    },
+    "edu": {
+     "p": 2,
+     "t": "10th +Diploma (MLT/DMLT / ITI) + two Years experience in relevant subject / field."
+    },
+    "edu2": {
+     "p": 2,
+     "t": "Three years Graduate Degree in relevant subject / field + One year experience in relevant subject"
+    }
+   },
+   "posts": [
+    {
+     "id": "pts1",
+     "name": "Project Technical Support-I",
+     "vacancies": 1,
+     "edu": {
+      "text": "10th with a lab diploma (MLT or DMLT) or ITI and 2 years of work, or a 3-year degree in the subject and 1 year of work",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "mlt"
+        ],
+        "needs": [
+         "You have 2 years of experience in this subject."
+        ]
+       },
+       {
+        "need": "iti",
+        "fields": [
+         "mlt"
+        ],
+        "maybe": [
+         "other",
+         "lacp"
+        ],
+        "needs": [
+         "You have 2 years of experience in this subject."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "bsc-bio",
+         "bsc-biotech",
+         "bsc-chemistry",
+         "other"
+        ],
+        "needs": [
+         "You have 1 year of experience in this subject."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1,
+   "checkedOn": "2026-12-30"
   }
  ]
 }
