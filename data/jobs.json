@@ -117074,6 +117074,170 @@
     }
    ],
    "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "svnit-career-cell-manager-194-2026",
+   "title": "Manager, Career Development Cell",
+   "org": "SVNIT Surat",
+   "level": "Central",
+   "state": "GJ",
+   "kind": "Contract (1 year, up to 3 years)",
+   "posted": "2026-12-18",
+   "closes": "2027-01-11",
+   "closesTime": "5:00 pm",
+   "closesNote": "Apply on the SVNIT Samarth portal.",
+   "apply": "https://svnitnt.samarth.edu.in/",
+   "notice": "https://www.svnit.ac.in/Data/jobs/2026/December/Advertisement_One_%20Manager_CDC%20-%2018.12.2026.doc",
+   "age": {
+    "max": 50,
+    "on": "2027-01-11"
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "The pay is up to ₹80,000 a month, with no other allowance.",
+    "The notice is a Word file.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "18th December 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "(11.01.2027 until 05:00 P.M.)"
+    },
+    "age": {
+     "p": 1,
+     "t": "Not more than 50 years (as on the closing date of application)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "An MBA with minimum 05 years of relevant post-qualification experience in Training & Placement or Human Resource Management"
+    },
+    "extra": {
+     "p": 1,
+     "t": "with minimum 08 years of relevant post-qualification experience"
+    }
+   },
+   "posts": [
+    {
+     "id": "mgr",
+     "name": "Manager, Career Development Cell",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBA with 5 years of experience, or any degree with 8 years of experience",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-hr",
+         "mba-fin",
+         "mba-mktg",
+         "mba-other"
+        ],
+        "needs": [
+         "You have 5 years of experience in training and placement or in human resources, after your MBA."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "You have 8 years of experience in training and placement or in human resources, after your degree."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "id": "nit-goa-medical-officer-66-2026",
+   "title": "Medical Officer (temporary)",
+   "org": "NIT Goa",
+   "level": "Central",
+   "state": "GA",
+   "kind": "Temporary (6 months, can be extended by 6)",
+   "posted": "2026-12-26",
+   "closes": "2027-01-15",
+   "closesNote": "Fill the Google Form in the notice and attach the form and papers as one PDF.",
+   "apply": "https://nitgoa.ac.in",
+   "notice": "https://nitgoa.ac.in/uploads/Advt-MedicalOfficer-26dec2026.pdf",
+   "age": {
+    "max": 60,
+    "on": "2027-01-15",
+    "altOn": [
+     "2026-12-26"
+    ],
+    "doubt": "The notice does not say on which date age is counted."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You are registered in a State or Indian Medical Register.",
+    "You have 1 year of experience as a doctor."
+   ],
+   "checks": [
+    "An MD in General Medicine is preferred.",
+    "You work 8 hours a day, 6 days a week, and must come for emergencies at any time."
+   ],
+   "notes": [
+    "The pay is ₹60,000 a month.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 26 -12-2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last date for application submission (via Google Form): 15-01-2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "60 Years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "MBBS Degree or equivalent qualification included in any one of the Schedules to the Indian Medical Council Act, 1956"
+    },
+    "extra": {
+     "p": 1,
+     "t": "The candidate should have at least 1 year of working experience as a Medical Practitioner."
+    }
+   },
+   "posts": [
+    {
+     "id": "mo",
+     "name": "Medical Officer",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBBS degree",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "mbbs"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
   }
  ]
 }
