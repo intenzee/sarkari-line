@@ -125307,6 +125307,224 @@
    ],
    "checkedOn": "2026-12-30",
    "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "id": "tiruchirappalli-occupational-therapist-2027",
+   "title": "Occupational Therapist",
+   "org": "District Health Society, Tiruchirappalli",
+   "level": "State",
+   "state": "TN",
+   "kind": "Contract (11 months)",
+   "closes": "2027-01-12",
+   "closesTime": "5:00 pm",
+   "closesNote": "Give the form by hand or send it by speed post to the Dean, Mahatma Gandhi Memorial Government Hospital and College, Trichy-17. It must reach by this time.",
+   "apply": "https://tiruchirappalli.nic.in/notice_category/announcements/",
+   "notice": "https://cdn.s3waas.gov.in/s3f73b76ce8949fe29bf2a537cfa420e8f/uploads/2026/12/17986084451094.pdf",
+   "age": {
+    "max": 40,
+    "on": "2027-01-12"
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "The pay is ₹23,000 a month.",
+    "No age relaxation is mentioned for any category.",
+    "The notice does not say on which date age is counted. We used the last date.",
+    "The notice says “within 40 years”. If you are close to 40, please ask."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "12.01.2027 செவ்வாய் கிழமை மாலை 5.00 மணிக்குள்.",
+     "en": "By 5:00 pm on Tuesday, 12.01.2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "40 வயதுக்குள்",
+     "en": "Within 40 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Bachelors / Masters Degree in Occupational Therapy from a recognized University."
+    }
+   },
+   "posts": [
+    {
+     "id": "ot",
+     "name": "Occupational Therapist",
+     "vacancies": 1,
+     "edu": {
+      "text": "Bachelor’s or Master’s degree in Occupational Therapy",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "other"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "other",
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "id": "cau-pasighat-medical-officer-2027",
+   "title": "Medical Officer (walk-in)",
+   "org": "College of Horticulture and Forestry, Central Agricultural University, Pasighat",
+   "level": "University",
+   "state": "AR",
+   "kind": "Contract (179 days)",
+   "posted": "2026-12-29",
+   "closes": "2027-01-18",
+   "closesNote": "Email the filled form and papers to chfdeanpsg@gmail.com by this date. The interview is on 20 January 2027 at 11:00 am in Pasighat.",
+   "apply": "https://cau.ac.in",
+   "notice": "https://cau.ac.in/wp-content/uploads/2026/12/CHF_4988.pdf",
+   "age": {
+    "max": 65,
+    "on": "2027-01-20"
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "Your degree is MBBS, and you are registered with the National Medical Commission or a State Medical Council."
+   ],
+   "checks": [
+    "Bring your original papers, registration and internship certificate to the interview."
+   ],
+   "notes": [
+    "The pay is ₹50,000 a month, plus up to ₹25,000 for travel.",
+    "You visit the college 5 days a week. 3 to 4 years of experience is preferred.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated Pasighat, the 29th December, 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "by 18th January, 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Age: Not exceeding 65 years."
+    },
+    "edu": {
+     "p": 1,
+     "t": "An MBBS degree from an institution recognized by the Medical Council of India (MCI)"
+    },
+    "extra": {
+     "p": 1,
+     "t": "with registration in the Indian Medical Register (IMR)/National Medical Register (NMR) maintained by the National Medical Commission (NMC), or the respective State Medical Council."
+    }
+   },
+   "posts": [
+    {
+     "id": "mo",
+     "name": "Medical Officer",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBBS degree",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "mbbs"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "id": "du-student-counsellor-dsw-2027",
+   "title": "Student Counsellor or Mental Health Professional (part-time)",
+   "org": "University of Delhi",
+   "level": "University",
+   "state": "DL",
+   "kind": "Part-time (1 year)",
+   "posted": "2026-12-22",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "closes": "2027-01-15",
+   "closesNote": "Fill the online form on the website of the Dean Students' Welfare office.",
+   "apply": "https://www.du.ac.in/",
+   "notice": "https://www.du.ac.in/uploads/new-web/22122026_Advertisement_DSW.pdf",
+   "age": {
+    "max": 45,
+    "on": "2027-01-15"
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "The notice does not say on which day age is counted. We used the last date.",
+    "The notice does not mention extra years for any category. If you are over the limit, ask the office before you apply."
+   ],
+   "notes": [
+    "The pay is ₹50,000 a month. Work is from 10 am to 4 pm, five days a week."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "22/12/2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "The last date for submission of online application is 15th January, 2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "Age Limit- Maximum 45 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "PG (M.A./ M.Sc.) in Clinical/ Counselling Psychology or Ph.D. in Psychology"
+    }
+   },
+   "posts": [
+    {
+     "id": "counsellor",
+     "name": "Student Counsellor or Mental Health Professional",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.A. or M.Sc. in Clinical or Counselling Psychology, or a Ph.D. in Psychology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other",
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1,
+   "checkedOn": "2026-12-30"
   }
  ]
 }
