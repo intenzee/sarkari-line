@@ -134347,6 +134347,3495 @@
     }
    ],
    "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "akashvani-lucknow-district-reporter-2027",
+   "title": "Part-time Correspondent (news reporter) in 7 districts",
+   "org": "Akashvani (All India Radio), Lucknow",
+   "level": "Central",
+   "state": "UP",
+   "kind": "Part-time contract",
+   "closes": "2027-01-04",
+   "closesNote": "The form, a photo and signed copies must reach the Head of Office, Akashvani, 18 Vidhan Sabha Marg, Lucknow 226001 by this date.",
+   "apply": "https://newsonair.gov.in",
+   "age": {
+    "min": 24,
+    "max": 50,
+    "on": "2027-01-04"
+   },
+   "needs": [
+    "You live at the headquarters of Gonda, Moradabad, Lakhimpur Kheri, Mau, Firozabad, Mainpuri or Auraiya district, or within 10 km of the town.",
+    "You know computers and word processing, and you have a device to collect news."
+   ],
+   "checks": [
+    "Experience of covering news for radio or TV is an advantage."
+   ],
+   "notes": [
+    "The notice gives the pay only in the PTC guidelines on the Akashvani website.",
+    "The notice does not say how many people are needed in each district.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "वे दिनांक 04.01.2027 तक केन्द्राध्यक्ष, आकाशवाणी, 18 विधानसभा मार्ग, लखनऊ-226001 को प्राप्त हो जायें",
+     "en": "They must reach the Head of Office, Akashvani, 18 Vidhan Sabha Marg, Lucknow 226001 by 04.01.2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "24 वर्ष से 50 वर्ष के मध्य",
+     "en": "Between 24 and 50 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "पत्रकारिता/मास मीडिया में स्नातकोत्तर डिप्लोमा/डिग्री अथवा स्नातक के साथ पत्रकारिता में कम से कम 2 (दो) वर्ष का अनुभव।",
+     "en": "Postgraduate diploma or degree in journalism or mass media, or graduation with at least 2 years of experience in journalism"
+    },
+    "extra": {
+     "p": 1,
+     "t": "आवेदक जिला मुख्यालय पर रह रहा हो अथवा सम्बन्धित जिला मुख्यालय/नगर पालिका की परिधि के 10 कि0मी0 घेरे के भीतर निवास कर रहा हो ।",
+     "en": "The applicant lives at the district headquarters or within 10 km of the district headquarters or municipal area"
+    }
+   },
+   "notice": "https://newsonair.gov.in/wp-content/uploads/2026/12/PTC-Adv-on-website.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Part-time Correspondent",
+     "edu": {
+      "text": "PG diploma or degree in Journalism or Mass Media, or a degree in any subject with 2 years of journalism",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "You have a PG diploma or degree in Journalism or Mass Media, or 2 years of experience in journalism."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "alliance-air-company-secretary-2027",
+   "title": "Company Secretary",
+   "org": "Alliance Air Aviation Limited (AAAL)",
+   "level": "PSU",
+   "state": "DL",
+   "kind": "Fixed term (5 years, can be extended)",
+   "closes": "2027-01-04",
+   "closesTime": "5:00 pm",
+   "closesNote": "The form and CV must reach the Personnel Department, Alliance Bhawan, Domestic Terminal 1, IGI Airport, New Delhi 110037 by post or courier by this time.",
+   "apply": "https://www.allianceair.in",
+   "age": {
+    "max": 50,
+    "on": "2026-12-14",
+    "altExtra": 12,
+    "doubt": "People working in, or retired from, a central or state government company can apply up to age 62."
+   },
+   "needs": [
+    "You are an Associate or Fellow member of the ICSI, and your membership is active.",
+    "You have 5 years of experience in the secretarial department of a company after qualifying."
+   ],
+   "checks": [
+    "You should know the work of a listed company well. Airline experience gets preference."
+   ],
+   "notes": [
+    "The gross pay is ₹80,000 a month.",
+    "The fee is a demand draft of ₹1,500. SC and ST do not pay.",
+    "The notice gives no extra years of age for any category."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "The last date of receipt of applications is 1700 hrs on 04.01.2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Maximum 50 years (as on 14th December 2026). However, the upper age limit is relaxable up to 62years for serving /retired employees of Central/State Public Sector Undertakings (PSUs)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Graduate from a recognised University and Associate /Fellow Member of the Institution of Company Secretaries of India (ICSI)"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Mandatory 5 years’ experience (Post Qualification) in Secretarial Department of a public/Private Limited Company."
+    }
+   },
+   "notice": "https://plone.allianceair.in/allianceair/en/assets/careers/company-secretary-advertisment-final.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Company Secretary",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree in any subject, with ICSI membership (Company Secretary)",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": "any"
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "mpkv-rahuri-microbiology-assistant-professor-2027",
+   "title": "Assistant Professor, Agricultural Microbiology",
+   "org": "Mahatma Phule Krishi Vidyapeeth, Rahuri",
+   "level": "University",
+   "state": "MH",
+   "kind": "Contract (11 months)",
+   "posted": "2026-12-21",
+   "closes": "2027-01-04",
+   "closesNote": "Send the form to the Head, Department of Plant Pathology and Microbiology, Post Graduate Institute, MPKV, Rahuri 413722 by this date.",
+   "apply": "https://mpkv.ac.in/",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "checks": [
+    "Retired professors from government colleges can also apply."
+   ],
+   "notes": [
+    "The notice prints two pay figures, ₹45,000 or ₹25,000 a month. Please ask which one is for you.",
+    "The fee is a demand draft of ₹500 in favour of the Pay and Account Officer, MPKV, Rahuri.",
+    "The job ends early if a regular person is appointed."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dt.21/12/2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before 04/01/2027 with all required documents."
+    },
+    "age": {
+     "p": 1,
+     "t": "Essential Qualification"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Ph.D or M.Sc. in Agriculture Microbiology along with NET conducted by the UGC/ICAR."
+    }
+   },
+   "notice": "https://mpkv.ac.in/Uploads/AKMU/20261221_152314_c32fd91e18e46f0bd9375f93c48ffb77.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Assistant Professor (Microbiology)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. or M.Sc. in Agricultural Microbiology, with NET",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-agri",
+         "msc-other"
+        ],
+        "needs": [
+         "Your M.Sc. or Ph.D. is in Agricultural Microbiology, and you have passed NET held by UGC or ICAR."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "nalsar-hoshiarpur-implementation-coordinator-2027",
+   "title": "Implementation Coordinator, chicken welfare project (Hoshiarpur)",
+   "org": "NALSAR University of Law, Hyderabad",
+   "level": "University",
+   "state": "PB",
+   "kind": "Contract (6 months)",
+   "posted": "2026-12-23",
+   "closes": "2027-01-04",
+   "closesTime": "11:59 pm",
+   "closesNote": "Fill the Google form linked in the notice. Applications are looked at as they come in.",
+   "apply": "https://nalsar.ac.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "You live in Hoshiarpur, or will move there for the project.",
+    "You know how government offices work, and you can write letters, agreements and proposals well."
+   ],
+   "checks": [
+    "Good Punjabi (speaking, reading and writing) is preferred.",
+    "You must send your CV, one writing sample and two short audio or video answers. One of them is in Punjabi or Hindi."
+   ],
+   "notes": [
+    "The pay is ₹70,000 to ₹80,000 a month.",
+    "The job starts on 1 February 2027.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: December 23, 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Rolling until 4 January 2027, 11:59 PM IST."
+    },
+    "age": {
+     "p": 2,
+     "t": "Qualifications and Skills Required"
+    },
+    "edu": {
+     "p": 2,
+     "t": "Post-graduate level education from any recognised college or university with strong passion in allied fields such as animal welfare, public policy, humanities or social sciences. Candidates with a bachelor's degree with exceptional and relevant work experience will also be considered."
+    },
+    "extra": {
+     "p": 2,
+     "t": "Must be based in Hoshiarpur (or willing to relocate for the duration of the project)."
+    }
+   },
+   "notice": "https://nalsar.ac.in/wp-content/uploads/2026/12/Advertisement-for-the-post-of-Implementation-Coordinator-for-the-ALPN-project-23-12-2026.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Implementation Coordinator",
+     "vacancies": 1,
+     "edu": {
+      "text": "Postgraduate degree in any subject, or a bachelor's degree with very good work experience in this field",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any"
+       },
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "You have very good work experience in this field. This is for people without a postgraduate degree."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": "2026-12-24",
+   "relax": {
+    "none": true
+   },
+   "id": "csu-jaipur-finance-consultant-2027",
+   "title": "Consultant (Finance)",
+   "org": "Central Sanskrit University, Jaipur Campus",
+   "level": "University",
+   "state": "RJ",
+   "kind": "Contract (11 months)",
+   "posted": "2026-12-24",
+   "closes": "2027-01-04",
+   "closesTime": "5:00 pm",
+   "closesNote": "Fill the Google form linked in the notice by this time. The interview is on 6 January 2027 at 11:00 am in Room 02, Administration Block, Triveni Nagar, Jaipur.",
+   "apply": "https://csu-jaipur.edu.in",
+   "age": {
+    "min": 35,
+    "on": "2027-01-04"
+   },
+   "needs": [
+    "Second class or above in this degree.",
+    "You have 5 years of experience in accounting work.",
+    "You can use Tally and teach staff to use it. You know accounting, TDS and bank work."
+   ],
+   "checks": [
+    "The notice does not say on which day age is counted. We used the last date.",
+    "Only shortlisted people are called, though the notice says walk-in. Reach one hour early.",
+    "An M.Com. and knowledge of GFR and GeM are preferred."
+   ],
+   "notes": [
+    "The pay is ₹50,000 a month.",
+    "You must be at least 35 years old. The notice gives no upper age limit."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 24.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "04.01.2027 सायं 05:00 बजे तक।",
+     "en": "04.01.2027, up to 5:00 in the evening"
+    },
+    "age": {
+     "p": 1,
+     "t": "Minimum 35 Years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Bachelor's Degree in Accounting with Second Division or above."
+    },
+    "extra": {
+     "p": 1,
+     "t": "Minimum Five years of experience in accounting job."
+    }
+   },
+   "notice": "https://csu-jaipur.edu.in/uploads/YEAR%202026/NOVEMBER_2026/24_12_2026_Consultant_Finance.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Consultant (Finance)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Bachelor's degree in Accounting",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "bcom",
+         "bba",
+         "other"
+        ],
+        "needs": [
+         "Your degree is in Accounting."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": "2026-12-24",
+   "relax": {
+    "none": true
+   },
+   "id": "csu-jaipur-vyakarana-teacher-2027",
+   "title": "Part-time Teacher, Vyakarana (Sanskrit grammar)",
+   "org": "Central Sanskrit University, Jaipur Campus",
+   "level": "University",
+   "state": "RJ",
+   "kind": "Part-time, temporary (one semester)",
+   "posted": "2026-12-23",
+   "closes": "2027-01-04",
+   "closesTime": "5:00 pm",
+   "closesNote": "Fill the Google form linked in the notice by this time. The interview is on 6 January 2027 at 2:30 pm in Room 02, Administration Block, Triveni Nagar, Jaipur. Reach one hour early.",
+   "dateDoubt": "The notice prints the last date of the form as 04.01.2026. The interview is on 6 January 2027, so the year must be a printing mistake.",
+   "apply": "https://csu-jaipur.edu.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "At least 55% marks in this degree.",
+    "You have passed NET in the subject, or have a Ph.D. under UGC rules.",
+    "You can teach in Sanskrit."
+   ],
+   "notes": [
+    "The pay is ₹1,000 a lecture, up to ₹40,000 a month.",
+    "You cannot take any other job during this time.",
+    "Bring the filled form, original papers and one set of signed copies."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 23.12.2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "6.01.2027 & 02:30 PM (onwards)"
+    },
+    "age": {
+     "p": 2,
+     "t": "Proof of Date of Birth"
+    },
+    "edu": {
+     "p": 3,
+     "t": "The candidate must possess an Acharya/M.A.(Sanskrit) or equivalent degree in the concerned/allied/relevant discipline, with atleast 55% marks"
+    },
+    "extra": {
+     "p": 4,
+     "t": "Ability to teach through Sanskrit medium."
+    }
+   },
+   "notice": "https://csu-jaipur.edu.in/uploads/YEAR%202026/NOVEMBER_2026/24_12_2026_Part_%20Time_Teacher_(Vyakarana).pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Part-time Teacher (Vyakarana)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Acharya or M.A. in Sanskrit, in Vyakarana or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other",
+         "other"
+        ],
+        "needs": [
+         "Your degree is an Acharya or M.A. in Sanskrit, in Vyakarana or a related subject."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "unclear": true
+   },
+   "id": "sgpgims-kidney-immune-atlas-scientist-2027",
+   "title": "Project Research Scientist II (Non-Medical), kidney injury study",
+   "org": "SGPGIMS, Lucknow",
+   "level": "State",
+   "state": "UP",
+   "apply": "https://sgpgims.org.in",
+   "kind": "Temporary (1 year, can be extended)",
+   "closes": "2027-01-04",
+   "closesNote": "Give your CV, cover letter and certificates to Dr. Narayan Prasad, Nephrology, C Block, SGPGIMS, or email them to npnephrolab@gmail.com.",
+   "age": {
+    "max": 40,
+    "on": "2027-01-04"
+   },
+   "checks": [
+    "The notice does not say on which day age is counted. We used the last date.",
+    "Experience with clinical multi-omics, patient samples and research papers is preferred."
+   ],
+   "notes": [
+    "The pay is ₹67,000 a month plus 20% HRA."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "npnephrolab@gmail.com, by 04/01/2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Age Limit: 40 Years"
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age relaxation will be as per ICMR guidelines"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Post Graduate degree in Life science/Pharmaceutical Chemistry, including the integrated Post Graduate degree in Life science/Pharmaceutical Chemistry, with three years post-qualification experience OR Ph.D. in Life Science/Applied Chemistry"
+    }
+   },
+   "notice": "https://sgpgims.org.in/Home/recruit/Project/2026/Proj_Nephro_DrNarayanP_181226.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Research Scientist II (Non-Medical)",
+     "vacancies": 1,
+     "edu": {
+      "text": "PG in Life Science or Pharmaceutical Chemistry with 3 years of experience, or a Ph.D. in Life Science or Applied Chemistry",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-marine",
+         "msc-other",
+         "msc-agri",
+         "other"
+        ],
+        "needs": [
+         "Your PG degree is in Life Science or Pharmaceutical Chemistry and you have 3 years of experience after it. Or you have a Ph.D. in Life Science or Applied Chemistry."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "gurugram-plv-2027",
+   "title": "Para Legal Volunteer",
+   "org": "District Legal Services Authority, Gurugram",
+   "level": "State",
+   "state": "HR",
+   "kind": "Volunteer work",
+   "closes": "2027-01-04",
+   "closesTime": "5:00 pm",
+   "closesNote": "The form must reach the District Legal Services Authority, Second Floor, Court No. 26, Tower of Justice, Gurugram by this time.",
+   "apply": "https://gurugram.dcourts.gov.in/",
+   "age": {
+    "unstated": "The notice gives no age limit. Please ask the office."
+   },
+   "checks": [
+    "You can read and write. People who passed 10th are preferred.",
+    "The work is in Gurugram, Sohna and Pataudi. The notice does not say how many people are needed."
+   ],
+   "notes": [
+    "This is not a government job. You get an honorarium as per the rules. The notice gives no figure.",
+    "Teachers, retired people, social work and law students, Anganwadi workers, doctors and NGO members can apply.",
+    "The notice says other suitable people can also be chosen."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "up till 04th January, 2027(Monday) at 5:00 PM."
+    },
+    "age": {
+     "p": 3,
+     "t": "Date of Birth"
+    },
+    "edu": {
+     "p": 1,
+     "t": "should preferably be matriculates, with the ability to read, write and comprehend effectively."
+    }
+   },
+   "notice": "https://cdnbbsr.s3waas.gov.in/s3ec02326fb04c3abf030fe3f4e341f39b/uploads/2026/12/2026122349.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Para Legal Volunteer",
+     "edu": {
+      "text": "No fixed class; 10th pass is preferred",
+      "anyOf": [
+       {
+        "need": "none"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "kv-hinjilicut-odia-teacher-2027",
+   "title": "Regional Language Teacher (Odia)",
+   "org": "Kendriya Vidyalaya, Hinjilicut (Ganjam)",
+   "level": "Central",
+   "state": "OD",
+   "kind": "The notice does not say if it is permanent",
+   "posted": "2026-12-22",
+   "closes": "2027-01-04",
+   "closesTime": "11:59 pm",
+   "closesNote": "Apply online on the Samvida Sathi portal by this time. The interview is on 6 January 2027, 9:00 to 10:00 am.",
+   "apply": "https://samvida-sathi.kvs.gov.in",
+   "age": {
+    "unstated": "The notice prints no age limit. It sends you to the Samvida Sathi portal for details."
+   },
+   "checks": [
+    "If no Odia honours graduates come, people who had Odia as a subject in their degree may be considered.",
+    "People who passed CTET get preference."
+   ],
+   "notes": [
+    "The notice does not give the number of posts or the pay.",
+    "Bring original certificates, one set of signed copies, photos and a photo ID."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 22.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last Date and time for Submission of Online Application: 04.01.2027, 11:59 PM"
+    },
+    "age": {
+     "p": 1,
+     "t": "detailed information regarding the recruitment process, reporting time, venue, eligibility, and other instructions."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Graduate with Honours in Odia with a minimum of 50% marks and B.Ed. from a recognized university."
+    }
+   },
+   "notice": "https://cdnbbsr.s3waas.gov.in/s3kv061f5aaae5fa79d4d16ac46aaf3482/uploads/2026/12/2026122382.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Regional Language Teacher (Odia)",
+     "edu": {
+      "text": "Honours degree in Odia, and B.Ed.",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "ba",
+         "education"
+        ],
+        "needs": [
+         "Your honours degree is in Odia, with at least 50% marks, and you have a B.Ed."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "sgpgims-iga-nephropathy-scientist-2027",
+   "title": "Project Research Scientist II (Non-Medical), IgA kidney disease study",
+   "org": "SGPGIMS, Lucknow",
+   "level": "State",
+   "state": "UP",
+   "apply": "https://sgpgims.org.in",
+   "kind": "Temporary (3 years, can be extended by 1 year)",
+   "closes": "2027-01-05",
+   "closesNote": "Give your 2-page CV and certificates to Dr. Atul, Department of Nephrology, SGPGIMS, or email them to atulsgpgims@gmail.com.",
+   "age": {
+    "max": 40,
+    "on": "2027-01-05"
+   },
+   "checks": [
+    "The notice does not say on which day age is counted. We used the last date.",
+    "Work experience in kidney disease is preferred.",
+    "The last date was moved from 30 November 2026 by hand on the notice."
+   ],
+   "notes": [
+    "The pay is ₹80,400 a month, with house rent.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "5th Jan, 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "40 Years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "PhD in Biotechnology/Life sciences."
+    }
+   },
+   "notice": "https://sgpgims.org.in/Home/recruit/Project/2026/Proj_Nephro_PRS_DrAtul_291226.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Research Scientist II (Non-Medical)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. in Biotechnology or Life Sciences",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-marine",
+         "msc-other",
+         "msc-agri",
+         "mtech",
+         "other"
+        ],
+        "needs": [
+         "You have a Ph.D. in Biotechnology or Life Sciences."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "unclear": true
+   },
+   "id": "kgmu-leukemia-junior-research-assistant-2027",
+   "title": "Junior Research Assistant (blood cancer project)",
+   "org": "King George’s Medical University, Lucknow",
+   "level": "University",
+   "state": "UP",
+   "kind": "Temporary (1 year, can be extended)",
+   "posted": "2026-12-17",
+   "closes": "2027-01-05",
+   "closesNote": "Give the form and signed copies to Dr. Nitu Nigam, Centre for Advanced Research, KGMU, and email your CV to nitunigam@kgmcindia.edu. The interview is on 9 January 2027 at 11:00 am.",
+   "apply": "https://www.kgmu.org",
+   "age": {
+    "max": 28,
+    "on": "2026-04-01",
+    "altOn": [
+     "2027-04-01"
+    ],
+    "doubt": "Age is counted on 1 April of the year in which you apply. The notice does not say if that is 2026 or 2027."
+   },
+   "domicile": {
+    "states": [
+     "UP"
+    ],
+    "mode": "required",
+    "text": "Only people who live in Uttar Pradesh can apply."
+   },
+   "needs": [
+    "First class in both your degree and your postgraduate degree."
+   ],
+   "notes": [
+    "The pay is ₹25,000 a month for the first 2 years, then ₹28,000.",
+    "No call letter is sent. Go straight to the interview at the Cytogenetics Laboratory, CFAR, KGMU."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 17/12/2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "on or before 5 January 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "The upper age limit for a Junior Research Asstt. shall be 28 years as on 1st of April of the year in which the application is made."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Any relaxation in any of the qualification /eligibility will be permitted as per CSTUP guidelines"
+    },
+    "domicile": {
+     "p": 1,
+     "t": "Only Indian citizens who are resident of Uttar Pradesh are eligible"
+    },
+    "edu": {
+     "p": 1,
+     "t": "holders of M. Sc. (Ag.). M. Sc., M Pharm., M.V.Sc., Bachelor of Engg./Technology (B.E./B. Tech.) or equivalent degree."
+    },
+    "extra": {
+     "p": 1,
+     "t": "JRA must have first division in Graduation and Post-Graduation."
+    }
+   },
+   "notice": "https://www.kgmu.org/upload_file/user_download/13c6353fe06981578ebcff6a7b87a76e.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Junior Research Assistant",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.Sc., M.Sc. Agriculture, M.Pharm., M.V.Sc., or B.E./B.Tech",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-agri",
+         "msc-geology",
+         "msc-marine",
+         "msc-other"
+        ],
+        "maybe": [
+         "maths",
+         "stats",
+         "econ",
+         "mca",
+         "other"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "iit-roorkee-hydropower-admin-assistant-2027",
+   "title": "Project Assistant (Admin), small hydropower project",
+   "org": "IIT Roorkee",
+   "level": "Central",
+   "state": "UK",
+   "kind": "Contract (3 months)",
+   "posted": "2026-12-24",
+   "closes": "2027-01-05",
+   "closesTime": "5:00 pm",
+   "closesNote": "Email your application on plain paper, CV, degree and experience certificates to m.singhal@hre.iitr.ac.in.",
+   "apply": "https://www.iitr.ac.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "You have more than 7 years of experience in data work or report preparation for hydropower projects."
+   ],
+   "notes": [
+    "The pay is ₹26,000 to ₹57,000 a month plus HRA.",
+    "If two people are equal, SC and ST candidates get preference.",
+    "The work is typing, letters, presentations and project reports."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 24/12/2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "The last date for application to be submitted to office of Principal Investigator is 05/01/2027 by 05:00 PM."
+    },
+    "age": {
+     "p": 1,
+     "t": "Qualifications (Eligibility)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Graduation (B.A. B. Com or B.Sc. (Maths) ) with 7 years above experience for assistance in data processing/Report preparation of hydropower projects."
+    }
+   },
+   "notice": "https://iitr.ac.in/Careers/static/Project_Jobs/HRE/2026/adv291220264.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Assistant (Admin)",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.A., B.Com. or B.Sc. (Maths)",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "ba",
+         "ba-econ",
+         "ba-social",
+         "bcom",
+         "bsc-maths",
+         "bsc-pcm"
+        ],
+        "maybe": [
+         "bsc-stats",
+         "bsc-physics"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "none": true
+   },
+   "id": "kufos-kochi-aquarium-curator-2027",
+   "title": "Curator, Museum and Public Aquarium (walk-in)",
+   "org": "Kerala University of Fisheries and Ocean Studies (KUFOS), Kochi",
+   "level": "University",
+   "state": "KL",
+   "kind": "Contract (1 year, can be extended with the project)",
+   "posted": "2026-12-14",
+   "closes": "2027-01-05",
+   "closesTime": "9:30 am",
+   "closesNote": "Go to KUFOS Headquarters, Panangad P.O., Madavana, Ernakulam by this time.",
+   "apply": "https://kufos.ac.in/",
+   "age": {
+    "max": 50,
+    "on": "2026-12-14"
+   },
+   "needs": [
+    "You have 5 years of experience in looking after a public aquarium or museum."
+   ],
+   "notes": [
+    "The pay is ₹29,510 a month.",
+    "The notice gives no extra years of age for any category.",
+    "Bring the filled form, bio-data, original certificates and one set of signed copies."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "14/12/2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "is scheduled on 05.01.2027 at 9.30 am"
+    },
+    "age": {
+     "p": 1,
+     "t": "Not more than 50 years as on this notification date"
+    },
+    "edu": {
+     "p": 1,
+     "t": "A degree in any branch of Fisheries science or Zoology."
+    },
+    "extra": {
+     "p": 1,
+     "t": "A minimum of 5 years of experience in the maintenance of a public Aquarium/Museum."
+    }
+   },
+   "notice": "https://kufos.ac.in/wp-content/uploads/2026/12/Notification-with-Application-form-13.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Curator (Museum and Public Aquarium)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree in Fisheries Science or Zoology",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bfsc"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "bsc-bio"
+        ],
+        "needs": [
+         "Your degree is in Zoology."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": "2026-12-17",
+   "relax": {
+    "PwBD": 10,
+    "pwbd": "add",
+    "cap": 45,
+    "esm": {
+     "type": "service",
+     "plus": 3,
+     "cap": 45
+    }
+   },
+   "id": "csl-andaman-storekeeper-2027",
+   "title": "Storekeeper (Andaman ship repair unit)",
+   "org": "Cochin Shipyard Limited, Andaman and Nicobar Ship Repair Unit",
+   "level": "PSU",
+   "state": "AN",
+   "kind": "The notice does not say if it is permanent",
+   "posted": "2026-12-17",
+   "closes": "2027-01-05",
+   "closesNote": "Apply online only, from the career page of the website (CANSRU, Andaman). Help with the portal stops at 4:00 pm on the last day.",
+   "apply": "https://cochinshipyard.in",
+   "age": {
+    "max": 35,
+    "on": "2027-01-05",
+    "bornFrom": "1991-01-06"
+   },
+   "pwbdNote": "Only these disabilities are accepted: low vision, deaf or hard of hearing, leprosy cured, dwarfism, acid attack and specific learning disability, of 40% or more.",
+   "needs": [
+    "You have 4 years of store keeping work after this qualification, in a shipyard, an engineering company or a government engineering unit."
+   ],
+   "checks": [
+    "A higher degree such as B.Tech, M.Sc. or MCA does not count in place of the qualification asked.",
+    "ERP experience and good Hindi, Tamil or Bengali are preferred."
+   ],
+   "notes": [
+    "The pay scale is ₹23,500 to ₹77,000. That is about ₹46,838 a month now.",
+    "The fee is ₹400. SC, ST and disabled people do not pay.",
+    "There is an objective test and a written test. You work in the Andaman Islands and can be moved to other units.",
+    "The only seat is unreserved. SC, ST and OBC get no extra years of age."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "DATED 17th December 2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "Last Date of Online Application : 05th January 2027"
+    },
+    "age": {
+     "p": 3,
+     "t": "The upper age limit prescribed for the post shall not exceed 35 years as on 05th January 2027, i.e., applicants should be born on or after 06th January 1991."
+    },
+    "relax": {
+     "p": 3,
+     "t": "in no case, age limit after applying all age relaxations shall exceed 45 years for UR candidates"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Graduate with Post Graduate Diploma in Materials Management or Diploma in Engineering (Mechanical/ Electrical)."
+    },
+    "extra": {
+     "p": 1,
+     "t": "Four years’ experience in store keeping"
+    }
+   },
+   "notice": "https://cochinshipyard.in/uploads/career/911a0a4b95c7b1bfbd147e95247fd748.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Storekeeper",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree with a PG Diploma in Materials Management, or a Diploma in Mechanical or Electrical Engineering",
+      "anyOf": [
+       {
+        "need": "diploma",
+        "fields": [
+         "mech",
+         "elec"
+        ],
+        "maybe": [
+         "eee"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "You also have a Post Graduate Diploma in Materials Management."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "warangal-plv-2027",
+   "title": "Para Legal Volunteer",
+   "org": "District Legal Services Authority, Warangal",
+   "level": "State",
+   "state": "TG",
+   "kind": "Volunteer work",
+   "closes": "2027-01-05",
+   "closesTime": "5:00 pm",
+   "closesNote": "Give the form in person at the District Legal Services Authority, Warangal by this time.",
+   "apply": "https://warangal.dcourts.gov.in/",
+   "age": {
+    "min": 18,
+    "on": "2027-01-05"
+   },
+   "domicile": {
+    "states": [
+     "TG"
+    ],
+    "mode": "required",
+    "text": "Only people of Warangal district can apply."
+   },
+   "needs": [
+    "You are from Warangal district.",
+    "You are over 18 years old."
+   ],
+   "checks": [
+    "People who passed Intermediate (12th) are preferred."
+   ],
+   "notes": [
+    "This is not a government job. You get an honorarium as per the rules. The notice gives no figure.",
+    "There is an oral interview. The date will be put on the court website only."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Applications received after 05:00 P.M on 05.01.2027 will be summarily rejected."
+    },
+    "age": {
+     "p": 1,
+     "t": "Above 18 years,"
+    },
+    "domicile": {
+     "p": 1,
+     "t": "Applications are invited from the eligible candidates of Warangal district"
+    },
+    "edu": {
+     "p": 1,
+     "t": "The applicant shall preferably have a minimum educational qualification Minimum Intermediate pass."
+    }
+   },
+   "notice": "https://cdnbbsr.s3waas.gov.in/s3ec0451e6d6e679953c6311757004d8cb/uploads/2026/12/2026121825.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Para Legal Volunteer",
+     "edu": {
+      "text": "No fixed class; 12th (Intermediate) pass is preferred",
+      "anyOf": [
+       {
+        "need": "none"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "indiaai-gm-coordination-2027",
+   "title": "General Manager, Coordination (CEO Office)",
+   "org": "IndiaAI (Digital India Corporation), New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract",
+   "posted": "2026-12-21",
+   "closes": "2027-01-05",
+   "closesNote": "Apply online on the Digital India Corporation portal.",
+   "apply": "https://ora.digitalindiacorporation.in/",
+   "age": {
+    "unstated": "The notice says there is a maximum age, counted on the last date, but prints no figure. Please ask."
+   },
+   "needs": [
+    "You have 15 years or more of experience in programme management, government advisory work or a similar field.",
+    "Your bachelor's degree is in Engineering, Technology, Management, Economics, Public Policy, Finance or a related subject."
+   ],
+   "checks": [
+    "Experience with government departments or large public programmes is an advantage.",
+    "If you work for the government or a PSU, you need a No Objection Certificate."
+   ],
+   "notes": [
+    "The notice does not print the pay. You work in Delhi NCR and can be moved.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "21.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last date for submission of application: 05.01.2027"
+    },
+    "age": {
+     "p": 5,
+     "t": "The maximum age shall be as on the last date of receipt of the applications."
+    },
+    "edu": {
+     "p": 3,
+     "t": "A postgraduate qualification in Management, Public Policy, Public Administration, Technology Management or a related field from a recognised University/Institution."
+    },
+    "extra": {
+     "p": 3,
+     "t": "15+ years of relevant professional experience in programme/project management"
+    }
+   },
+   "notice": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/12/JD_GM-Coordination-in-CEO-Office.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "General Manager (Coordination in CEO Office)",
+     "vacancies": 1,
+     "edu": {
+      "text": "A bachelor's degree, and a PG in Management, Public Policy, Public Administration, Technology Management or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mba-hr",
+         "mba-fin",
+         "mba-mktg",
+         "mba-other"
+        ],
+        "maybe": [
+         "ma-other",
+         "ma-sociology",
+         "econ",
+         "mtech",
+         "mcom",
+         "other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": "2026-12-24",
+   "relax": {
+    "none": true
+   },
+   "id": "grse-cost-trainee-2026-06",
+   "title": "Cost Trainee (ICMAI students)",
+   "org": "Garden Reach Shipbuilders and Engineers (GRSE), Kolkata",
+   "level": "PSU",
+   "state": "WB",
+   "kind": "Training (3 years)",
+   "closes": "2027-01-05",
+   "closesNote": "Fill the Google form linked in the notice. No other way of applying is accepted.",
+   "apply": "https://grse.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "You are a student registered with the Institute of Cost Accountants of India (ICMAI), and you have your registration number."
+   ],
+   "checks": [
+    "The notice does not say which ICMAI level you must have passed. Please ask."
+   ],
+   "notes": [
+    "The stipend is ₹10,000 a month in the first year, ₹12,500 in the second and ₹15,000 in the third.",
+    "You sign an agreement to stay for 3 years.",
+    "The place is Kolkata, Ranchi or any other unit of the company.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "dates": {
+     "p": 3,
+     "t": "Closing Date for submission of application 05 Jan 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Qualitative Requirements:"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Students registered with The Institute of Cost Accountants of India (ICMAI)."
+    }
+   },
+   "notice": "https://grse.in/career/PDFs/Engagement%20of%20Cost%20Trainees.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Cost Trainee",
+     "vacancies": 2,
+     "edu": {
+      "text": "Student registered with ICMAI (Cost Accountancy)",
+      "anyOf": [
+       {
+        "need": "none"
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 2
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "iit-guwahati-water-monitoring-engineer-172-2026",
+   "title": "Assistant Project Engineer, river water monitoring project",
+   "org": "IIT Guwahati",
+   "level": "Central",
+   "state": "AS",
+   "kind": "Contract (6 months)",
+   "closes": "2027-01-05",
+   "closesTime": "5:00 pm",
+   "closesNote": "Apply online on the IIT Guwahati project recruitment portal. The interview is on 8 January 2027 at 10:30 am in the EEE Conference Room.",
+   "apply": "https://iitg.ac.in/rndproj/recruitment",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "You have experience in engineering design or R&D."
+   ],
+   "notes": [
+    "The pay is ₹43,730 a month, with no HRA.",
+    "Shortlisted people get an email by 6 January 2027, 5:00 pm.",
+    "There is no room on campus for the selected person."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "on or before 05th January 2027 (5:00 PM)"
+    },
+    "age": {
+     "p": 1,
+     "t": "Qualifications"
+    },
+    "edu": {
+     "p": 1,
+     "t": "B.Tech./M.Sc. in Electronics (or a closely related branch such as instrumentation, various combinations such as ECE,EE, etc.) or Mechanical Engineering, with experience in engineering design/R&D."
+    }
+   },
+   "notice": "https://www.iitg.ac.in/pdf/7e713c678ed40f959916651672343480.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Assistant Project Engineer",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.Tech or M.Sc. in Electronics or a closely related branch, or B.Tech in Mechanical Engineering",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-ece",
+         "eng-instr",
+         "eng-eee",
+         "eng-elec",
+         "eng-mech"
+        ],
+        "maybe": [
+         "eng-other"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ],
+        "needs": [
+         "Your M.Sc. is in Electronics or a closely related subject."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "iit-bhubaneswar-accounts-executive-2027",
+   "title": "Accounts Executive (MTSO)",
+   "org": "IIT Bhubaneswar",
+   "level": "Central",
+   "state": "OD",
+   "kind": "Outsourced (1 year, can be extended by 1 year)",
+   "posted": "2026-12-22",
+   "closes": "2027-01-05",
+   "closesNote": "Apply online and attach your degree and experience certificates. Do not send a paper copy.",
+   "apply": "https://www.iitbbs.ac.in",
+   "age": {
+    "max": 40,
+    "on": "2027-01-05",
+    "notCompleted": true
+   },
+   "needs": [
+    "You can use Tally.",
+    "You have 2 years of relevant experience, with certificates."
+   ],
+   "checks": [
+    "The notice does not say on which day age is counted. We used the last date.",
+    "CA or CMA Intermediate is preferred."
+   ],
+   "notes": [
+    "The pay is ₹25,000 to ₹45,000 a month.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 22/12/2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "The closing date for submission of online applications is 05.01.2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "Age: Below 40 years."
+    },
+    "edu": {
+     "p": 1,
+     "t": "B.Com / M.Com and conversant with Tally software."
+    },
+    "extra": {
+     "p": 1,
+     "t": "At least 2 years of relevant experience."
+    }
+   },
+   "notice": "https://www.iitbbs.ac.in/wp-content/uploads/2026/12/Rectt.-Outsource_CEP-02_Non-Teaching_2026.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "MTSO (Accounts Executive)",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.Com. or M.Com.",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bcom"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "mcom"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "agriculture-college-pune-computer-teacher-2027",
+   "title": "Assistant Professor, Computer (Pune)",
+   "org": "College of Agriculture, Pune (MPKV)",
+   "level": "University",
+   "state": "MH",
+   "kind": "Contract (6 months)",
+   "posted": "2026-12-22",
+   "closes": "2027-01-06",
+   "closesNote": "The form and fee receipt must reach the Dean, Government Agriculture College, Shivajinagar, Pune 411005 by this date.",
+   "apply": "https://mpkv.ac.in/",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "You have 2 years of experience in research, teaching or extension.",
+    "You have at least 2 published papers in journals with an ISSN number. Short notes do not count."
+   ],
+   "checks": [
+    "If you have no Ph.D. or NET, you are considered only if nobody with them is found."
+   ],
+   "notes": [
+    "The pay is ₹45,000 a month with a Ph.D., or ₹25,000 with an M.Sc. and no NET.",
+    "The fee is ₹500, paid online to the account in the notice.",
+    "The job ends early if a regular person is appointed."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 22/12/2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "on or before 06.01.2027 with all required documents"
+    },
+    "age": {
+     "p": 1,
+     "t": "Essential Qualification"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Ph. D. or Master’s degree in relevant field / subject or equivalent NET prescribed by the UGC / ICAR will be preferred."
+    },
+    "extra": {
+     "p": 1,
+     "t": "Two year experience in Research /Teaching/ Extnesion"
+    }
+   },
+   "notice": "https://mpkv.ac.in/Uploads/AKMU/20261223_150828_88d7d0c8f12197f1c68cf096a12b2d84.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Assistant Professor (Computer)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. or master's degree in Computer Science or a related subject; NET is preferred",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mca"
+        ],
+        "maybe": [
+         "mtech",
+         "msc-other",
+         "other"
+        ],
+        "needs": [
+         "Your degree is in Computer Science or a related subject."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "iit-roorkee-smart-buffalo-scientist-2027",
+   "title": "Project Scientist, smart buffalo farming project",
+   "org": "IIT Roorkee",
+   "level": "Central",
+   "state": "UK",
+   "kind": "Contract (up to 31 July 2027)",
+   "posted": "2026-12-22",
+   "closes": "2027-01-06",
+   "closesTime": "5:00 pm",
+   "closesNote": "Send your CV, degrees and experience certificates through the Google form linked in the notice. The interview is on 14 January 2027 at 10:00 am.",
+   "apply": "https://www.iitr.ac.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "notes": [
+    "The pay is ₹75,000 a month plus 10% HRA.",
+    "If two people are equal, SC and ST candidates get preference.",
+    "The work is on sensors, circuits and sending farm data to a server."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 22/12/2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "is 06 January 2027 (5:00 PM)."
+    },
+    "age": {
+     "p": 1,
+     "t": "Qualifications:"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Ph.D in Electronics and Communication/Communication Systems/Signal Processing and Communication Engineering or equivalent."
+    }
+   },
+   "notice": "https://iitr.ac.in/Careers/static/Project_Jobs/ECE/2026/adv261220262.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Scientist",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. in Electronics and Communication, Communication Systems or Signal Processing",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "msc-other",
+         "other"
+        ],
+        "needs": [
+         "You have a Ph.D. in Electronics and Communication, Communication Systems or Signal Processing."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "none": true
+   },
+   "id": "iiser-mohali-electrosynthesis-jrf-2027",
+   "title": "Junior Research Fellow, carbon dioxide to chemicals project (walk-in)",
+   "org": "IISER Mohali",
+   "level": "Central",
+   "state": "PB",
+   "kind": "Temporary (1 year, project work)",
+   "posted": "2026-12-22",
+   "closes": "2027-01-06",
+   "closesTime": "10:00 am",
+   "closesNote": "Report at Room 4F10, Academic Block 2, IISER Mohali, SAS Nagar by this time.",
+   "apply": "https://web.iisermohali.ac.in/",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "You have passed a national exam such as NET or GATE."
+   ],
+   "checks": [
+    "Lab work with bioelectrochemical systems or anaerobic microbes is an advantage."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month plus HRA.",
+    "Bring your CV, original degrees, experience certificates and a copy of your M.Sc. thesis."
+   ],
+   "src": {
+    "posted": {
+     "p": 2,
+     "t": "22 Dec,2026"
+    },
+    "dates": {
+     "p": 5,
+     "t": "scheduled for January 6 (Wednesday), 2027"
+    },
+    "age": {
+     "p": 3,
+     "t": "Essential Qualifications"
+    },
+    "edu": {
+     "p": 4,
+     "t": "Candidates with a Graduate or Postgraduate degree in Bioscience & Bioengineering OR Chemical Engineering will also be considered."
+    },
+    "extra": {
+     "p": 4,
+     "t": "National-level tests like NET, GATE, etc., are mandatory."
+    }
+   },
+   "notice": "https://web.iisermohali.ac.in/noticeportal/iiserm-project-openings/walk-in-interview-for-a-jrf-position-in-a-dst-funded-project-2",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Junior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "PG in Biotechnology or Microbiology, or a degree or PG in Bioscience and Bioengineering or Chemical Engineering",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other",
+         "mtech",
+         "msc-marine",
+         "msc-agri"
+        ],
+        "needs": [
+         "Your PG degree is in Biotechnology, Microbiology, Bioscience and Bioengineering, or Chemical Engineering."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "eng-chem"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "eng-other",
+         "bsc-biotech"
+        ],
+        "needs": [
+         "Your degree is in Bioscience and Bioengineering."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "none": true
+   },
+   "id": "ignca-tirupati-accounts-assistant-2027",
+   "title": "Project Assistant, Accounts (walk-in, Tirupati)",
+   "org": "Indira Gandhi National Centre for the Arts (IGNCA)",
+   "level": "Central",
+   "state": "AP",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-24",
+   "closes": "2027-01-06",
+   "closesTime": "9:30 am",
+   "closesNote": "Report at the IGNCA Regional Centre, 8-136, Padmavathi Ammavari Sannidhi Veedhi, Tiruchanoor, Tirupati 517503 by this time.",
+   "apply": "https://ignca.gov.in",
+   "age": {
+    "max": 45,
+    "on": "2026-12-31",
+    "altExtra": 10,
+    "doubt": "The limit can be relaxed if you have more than 10 years of finance or accounts work in the government, a PSU or an autonomous body. The notice gives no figure."
+   },
+   "needs": [
+    "You can use Tally."
+   ],
+   "checks": [
+    "3 years of finance, accounts or audit work is preferred, best in the government."
+   ],
+   "notes": [
+    "The pay is ₹30,000 a month.",
+    "Bring the filled form, resume, signed copies of your papers and a photo ID.",
+    "The notice gives no extra years of age for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date:- 24.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Date of Interview: 06th January 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Not exceeding 45 years as on 31st December - 2026 (can be relaxed in the case of above 10 years of experience in finance/accounts/ budgeting/auditing matters in Govt./ PSU/Autonomous organizations)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Bachelor’s Degree in Commerce/Finance with 50% marks or CA Intermediate/ MBA"
+    }
+   },
+   "notice": "https://ignca.gov.in/vaccancy/24122026-Adv-Project%20Assistant-tirupati.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Assistant (Accounts)",
+     "vacancies": 1,
+     "edu": {
+      "text": "Bachelor's degree in Commerce or Finance with 50%, or CA Intermediate, or MBA Finance",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bcom"
+        ],
+        "maybe": [
+         "bba"
+        ],
+        "needs": [
+         "At least 50% marks in your Commerce or Finance degree."
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "mba-fin",
+         "ca-cma"
+        ]
+       },
+       {
+        "need": "12",
+        "fields": "any",
+        "needs": [
+         "You have passed CA Intermediate."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "none": true
+   },
+   "id": "cau-sikkim-horticulture-medical-officer-2027",
+   "title": "Medical Officer (walk-in, Bermiok)",
+   "org": "College of Horticulture, Bermiok, Sikkim (Central Agricultural University)",
+   "level": "University",
+   "state": "SK",
+   "kind": "Contract (179 days)",
+   "posted": "2026-12-16",
+   "closes": "2027-01-06",
+   "closesTime": "11:00 am",
+   "closesNote": "Go to the Dean Conference Room, College of Horticulture, Bermiok, Sikkim 737134 by this time.",
+   "apply": "https://cau.ac.in",
+   "age": {
+    "max": 65,
+    "on": "2027-01-06"
+   },
+   "needs": [
+    "You are registered with the National Medical Commission or a State Medical Council.",
+    "You have finished the compulsory internship."
+   ],
+   "notes": [
+    "The pay is ₹50,000 a month, plus travel costs up to ₹25,000.",
+    "You visit the college 5 days a week in office hours, and in emergencies.",
+    "Bring the form, bio-data, original certificates and signed copies.",
+    "The notice gives no extra years of age for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated Bermiok, Sikkim, the 16th December, 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "is hereby fixed at 11:00 a.m. on 06.01.2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Age: Not exceeding 65 years."
+    },
+    "edu": {
+     "p": 1,
+     "t": "An MBBS degree from an institution recognized by the Medical Council of India (MCI)"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Satisfactory completion of compulsory internship."
+    }
+   },
+   "notice": "https://cau.ac.in/wp-content/uploads/2026/12/cohb_mo.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Medical Officer",
+     "vacancies": 1,
+     "edu": {
+      "text": "MBBS",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "mbbs"
+        ],
+        "needs": [
+         "Your degree is MBBS."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "none": true
+   },
+   "id": "pondicherry-university-catalysis-associate-2027",
+   "title": "Project Associate-I, Chemistry (walk-in)",
+   "org": "Pondicherry University",
+   "level": "University",
+   "state": "PY",
+   "kind": "Contract (1 year)",
+   "posted": "2026-12-19",
+   "closes": "2027-01-06",
+   "closesTime": "10:00 am",
+   "closesNote": "Go to the office of Prof. Sivasankar, Department of Chemistry, Pondicherry University by this time.",
+   "apply": "https://www.pondiuni.edu.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "At least 60% marks in this degree."
+   ],
+   "checks": [
+    "Hands-on work in catalysis and lab skills get preference."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month plus 20% HRA. There is no HRA if you stay in the hostel.",
+    "You may travel to partner institutes for work.",
+    "Bring a cover letter and your certificates."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date of Notification: Dec. 19, 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Walk-in-Interview on 6th January, 2027 @10 am"
+    },
+    "age": {
+     "p": 1,
+     "t": "Qualification as per ANRF"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Post graduate degree in General Chemistry/ Inorganic/Organic/Physical Chemistry/any branch of Chemical sciences from a recognized University / Institution with 60% marks or equivalent CGPA"
+    }
+   },
+   "notice": "https://www.pondiuni.edu.in/wp-content/uploads/2026/12/Walkinterview-ANRFPAIR20122026.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Associate-I",
+     "vacancies": 1,
+     "edu": {
+      "text": "PG degree in any branch of Chemistry",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ],
+        "needs": [
+         "Your PG degree is in Chemistry."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "iit-kanpur-quantum-sensor-associate-257-2026",
+   "title": "Project Associate, quantum sensor project (Physics)",
+   "org": "IIT Kanpur",
+   "level": "Central",
+   "state": "UP",
+   "apply": "https://www.iitk.ac.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "closes": "2027-01-06",
+   "closesTime": "11:59 pm",
+   "kind": "Contract (3 years, can be extended)",
+   "closesNote": "Email your CV, certificates and a note of up to 500 words on your technical work to nqm.iitk.staff@gmail.com.",
+   "checks": [
+    "A B.Tech in Electrical or Electronics and skill in circuits, PCB or 3D design are preferred."
+   ],
+   "notes": [
+    "The pay is ₹21,600 to ₹54,000 a month plus HRA."
+   ],
+   "src": {
+    "dates": {
+     "p": 7,
+     "t": "Last date to apply: On or before 06 January 2027 (11:59 PM IST)"
+    },
+    "age": {
+     "p": 3,
+     "t": "Minimum Qualification"
+    },
+    "edu": {
+     "p": 3,
+     "t": "Minimum Qualification: B.Tech, or postgraduate, or graduate + 3 years of relevant experience"
+    }
+   },
+   "notice": "https://www.iitk.ac.in/dord/project/phy-pa-24-12-26.html",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Associate",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.Tech, or a postgraduate degree, or any degree with 3 years of relevant experience",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": "any"
+       },
+       {
+        "need": "degree",
+        "fields": "any",
+        "needs": [
+         "You have 3 years of relevant experience. This is for people without a B.Tech or a postgraduate degree."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "iit-kanpur-quantum-sensor-manager-256-2026",
+   "title": "Senior Project Manager, quantum sensor project (Physics)",
+   "org": "IIT Kanpur",
+   "level": "Central",
+   "state": "UP",
+   "apply": "https://www.iitk.ac.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "closes": "2027-01-06",
+   "closesTime": "11:59 pm",
+   "kind": "Contract (3 years, can be extended)",
+   "closesNote": "Email your CV, certificates and a note of up to 500 words on your work to nqm.iitk.staff@gmail.com.",
+   "needs": [
+    "You have 12 years of relevant experience."
+   ],
+   "checks": [
+    "A 3-year diploma in Instrumentation and Control, and skill in PCB and lab electronics, are preferred."
+   ],
+   "notes": [
+    "The pay is ₹36,000 to ₹90,000 a month plus HRA."
+   ],
+   "src": {
+    "dates": {
+     "p": 7,
+     "t": "Last date to apply: On or before 06 January 2027 (11:59 PM IST)"
+    },
+    "age": {
+     "p": 3,
+     "t": "Minimum Qualification"
+    },
+    "edu": {
+     "p": 3,
+     "t": "Minimum Qualification: Postgraduate degree + 12 years of relevant experience"
+    }
+   },
+   "notice": "https://www.iitk.ac.in/dord/project/phy-spm-24-12-26.html",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Senior Project Manager",
+     "vacancies": 1,
+     "edu": {
+      "text": "Postgraduate degree in any subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any"
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "iiit-sri-city-humanities-visiting-faculty-2027",
+   "title": "Visiting Faculty, Humanities",
+   "org": "IIIT Sri City, Chittoor",
+   "level": "Central",
+   "state": "AP",
+   "kind": "Contract (visiting faculty)",
+   "posted": "2026-12-23",
+   "closes": "2027-01-06",
+   "closesNote": "Email your CV, three references, a photo and papers to careers.faculty@iiits.in. The first round looks at applications received by this date.",
+   "apply": "https://www.iiits.ac.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "checks": [
+    "A Ph.D. and UGC-NET in one of these subjects get preference."
+   ],
+   "notes": [
+    "You teach two courses: Ethics in Everyday Life, and AI and Visual Culture.",
+    "The pay is as per the institute's rules. The notice gives no figure.",
+    "The notice does not say how many people are needed."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 23 December 2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "applications received on or before 06 January 2027 will be considered in the first round of selection."
+    },
+    "age": {
+     "p": 2,
+     "t": "Essential Qualification Criteria"
+    },
+    "edu": {
+     "p": 2,
+     "t": "Candidates should hold a Master's degree in any of the following disciplines: English and World Literature/Comparative Literature, Cultural Studies, Philosophy, Theology, Sociology, or Media Studies."
+    }
+   },
+   "notice": "https://iiits.ac.in/iiits-content/uploads/2026/12/Visiting-Faculty-Recruitment-Notification.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Visiting Faculty (Humanities)",
+     "edu": {
+      "text": "Master's degree in English or Comparative Literature, Cultural Studies, Philosophy, Theology, Sociology or Media Studies",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-english",
+         "ma-sociology"
+        ],
+        "maybe": [
+         "ma-other",
+         "other"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "unclear": true
+   },
+   "id": "ibsd-imphal-centella-field-assistant-2027",
+   "title": "Field Assistant, medicinal plant project (walk-in)",
+   "org": "BRIC-Institute of Bioresources and Sustainable Development (IBSD), Imphal",
+   "level": "Central",
+   "state": "MN",
+   "kind": "Temporary (3 years, project work)",
+   "posted": "2026-12-29",
+   "closes": "2027-01-06",
+   "closesTime": "10:00 am",
+   "closesNote": "Go to BRIC-IBSD, Takyelpat, Imphal 795001 by this time.",
+   "apply": "https://ibsd.gov.in/",
+   "age": {
+    "max": 35,
+    "on": "2027-01-06"
+   },
+   "checks": [
+    "The notice does not say on which day age is counted. We used the interview day."
+   ],
+   "notes": [
+    "The pay is ₹20,000 a month plus 10% HRA.",
+    "You collect plant samples in Manipur and help in the lab.",
+    "Bring the filled form, original mark sheets, certificates and category certificate."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Imphal, the 29th December, 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "A walk-in-interview will be held on 6th January, 2027 at 10:00 a.m."
+    },
+    "age": {
+     "p": 1,
+     "t": "Upper age limit: Age 35"
+    },
+    "relax": {
+     "p": 1,
+     "t": "The upper age limit is relaxable for reserved categories as per GoI norms."
+    },
+    "edu": {
+     "p": 1,
+     "t": "B.Sc./3 years Diploma in Engineering & Technology"
+    }
+   },
+   "notice": "https://ibsd.gov.in/uploads/documents/2026/12/29122026-287-adv.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Field Assistant",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.Sc., or a 3-year Diploma in Engineering and Technology",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-pcm",
+         "bsc-physics",
+         "bsc-chemistry",
+         "bsc-maths",
+         "bsc-stats",
+         "bsc-bio",
+         "bsc-biotech",
+         "bsc-env",
+         "bsc-geology",
+         "bsc-agri"
+        ],
+        "maybe": [
+         "bsc-home",
+         "bca",
+         "nursing",
+         "radiography",
+         "ba-econ"
+        ]
+       },
+       {
+        "need": "diploma",
+        "fields": [
+         "civil",
+         "mech",
+         "elec",
+         "eee",
+         "ece",
+         "instr",
+         "chem",
+         "agri",
+         "textile",
+         "cs",
+         "auto",
+         "mining"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "pngrb-delhi-consultant-level-4-2027",
+   "title": "Individual Consultant, Level IV (oil and gas)",
+   "org": "Petroleum and Natural Gas Regulatory Board (PNGRB), New Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (1 year, up to 3 years)",
+   "posted": "2026-12-22",
+   "closes": "2027-01-06",
+   "closesNote": "Send the form by speed post, courier or by hand to the Director (Coordination), PNGRB, 4th Floor, Tower E, World Trade Center, Nauroji Nagar, New Delhi 110029.",
+   "apply": "https://pngrb.gov.in/",
+   "age": {
+    "max": 62,
+    "on": "2026-12-22",
+    "notCompleted": true,
+    "altExtra": 5,
+    "doubt": "The Board can relax the age limit if it wishes. The notice gives no figure."
+   },
+   "needs": [
+    "You have more than 10 years of experience in oil and gas projects, rules, city gas networks, pipelines or safety codes."
+   ],
+   "checks": [
+    "Age is counted on the day the notice was put online. We used 22 December 2026, the date on the notice.",
+    "An MBA is preferred."
+   ],
+   "notes": [
+    "The pay is ₹1,40,000 a month and grows by 10% each year.",
+    "The first 6 months are probation.",
+    "The notice does not say how many people are needed."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "22nd December, 2026"
+    },
+    "dates": {
+     "p": 3,
+     "t": "on or before 06th January, 2027 through Speed Post/Courier/by hand"
+    },
+    "age": {
+     "p": 2,
+     "t": "as on the date of webhosting of Public Notice for the position shall be below the age of 62 years."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Graduate Degree in Engineering, Master degree in Science/ Economics/Operations Research or equivalent from a recognized university or institution."
+    },
+    "extra": {
+     "p": 1,
+     "t": "He must have an experience of more than 10 years in the following:"
+    }
+   },
+   "notice": "https://pngrb.gov.in/pdf/public-notice/20261222_PN_IV.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Individual Consultant (Level IV)",
+     "edu": {
+      "text": "Degree in Engineering, or a master's degree in Science, Economics or Operations Research",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "econ",
+         "msc-geology",
+         "msc-marine",
+         "msc-other",
+         "msc-agri",
+         "maths",
+         "stats"
+        ],
+        "maybe": [
+         "mca",
+         "mtech",
+         "other"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "iit-guwahati-ai-infrastructure-engineer-2027",
+   "title": "Assistant Project Engineer, AI for buildings and bridges project",
+   "org": "IIT Guwahati",
+   "level": "Central",
+   "state": "AS",
+   "kind": "Temporary (8 months, project work)",
+   "closes": "2027-01-07",
+   "closesNote": "Apply online on the IIT Guwahati project recruitment portal. The online interview is on 8 January 2027.",
+   "apply": "https://iitg.ac.in/rndproj/recruitment/",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "You know construction software such as Revit and MS Project.",
+    "You can work with programming, machine learning and image processing."
+   ],
+   "notes": [
+    "The pay is ₹42,550 a month, with house rent and medical money.",
+    "Only shortlisted people get an email and the meeting link.",
+    "There is no room on campus for the selected person."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "The last date of application is January 7, 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Qualifications"
+    },
+    "edu": {
+     "p": 1,
+     "t": "BE/B. Tech or ME/M. Tech or equivalent in Civil Engineering / Design / Computer Science / Electronics / Data Science or related disciplines."
+    },
+    "extra": {
+     "p": 1,
+     "t": "Sound understanding of construction-related software, such as Revit and MS Project. Working knowledge of computer programming, machine learning, and image processing."
+    }
+   },
+   "notice": "https://www.iitg.ac.in/pdf/c225791e0159b4c9fa29fae9921c02ef.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Assistant Project Engineer",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.E./B.Tech or M.E./M.Tech in Civil, Design, Computer Science, Electronics, Data Science or a related branch",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-cs",
+         "eng-ece"
+        ],
+        "maybe": [
+         "eng-other",
+         "eng-eee",
+         "eng-elec",
+         "eng-instr",
+         "eng-mech"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech"
+        ],
+        "needs": [
+         "Your M.E./M.Tech is in Civil, Design, Computer Science, Electronics, Data Science or a related branch."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "iit-kanpur-computer-analyst-252-2026",
+   "title": "Computer Analyst (full-stack developer)",
+   "org": "IIT Kanpur",
+   "level": "Central",
+   "state": "UP",
+   "kind": "Contract (11 months)",
+   "closes": "2027-01-07",
+   "closesTime": "11:59 pm",
+   "closesNote": "Fill the Google form linked in the notice by this time. Paper copies are not accepted.",
+   "apply": "https://www.iitk.ac.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "You have 3 years of relevant experience after or with this degree.",
+    "You can build full web applications, use AI coding tools, and work with OCR, databases, cloud servers and data security."
+   ],
+   "checks": [
+    "The notice prints only “M.SC /MCA” and no subject for the M.Sc. Please ask if yours is not in computers."
+   ],
+   "notes": [
+    "The pay is ₹31,600 to ₹78,400 a month.",
+    "You build a portal for the Dean of Resources and Alumni office."
+   ],
+   "src": {
+    "dates": {
+     "p": 9,
+     "t": "The google form must be filled by 11:59 PM IST on 7-1-2027."
+    },
+    "age": {
+     "p": 3,
+     "t": "Qualifications and Experience"
+    },
+    "edu": {
+     "p": 3,
+     "t": "M.SC /MCA + 3 years relevant experience"
+    }
+   },
+   "notice": "https://www.iitk.ac.in/dord/project/dora-ca-29-12-26.html",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Computer Analyst",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.Sc. or MCA",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mca"
+        ],
+        "maybe": [
+         "msc-other",
+         "maths",
+         "stats",
+         "msc-geology",
+         "msc-marine",
+         "msc-agri",
+         "econ"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "none": true
+   },
+   "id": "sainik-school-chittorgarh-matron-2027",
+   "title": "PTI cum Matron, women only (walk-in)",
+   "org": "Sainik School, Chittorgarh",
+   "level": "Central",
+   "state": "RJ",
+   "kind": "Contract (1 year, up to 3 years)",
+   "posted": "2026-12-12",
+   "closes": "2027-01-07",
+   "closesTime": "7:30 am",
+   "closesNote": "Report at Sainik School, Bhilwara Road, Chittorgarh 312021 by this time. The tests may go on for two days.",
+   "apply": "https://sschittorgarh.edu.in",
+   "age": {
+    "min": 18,
+    "max": 50,
+    "on": "2026-12-31"
+   },
+   "needs": [
+    "You can talk in English and Hindi."
+   ],
+   "checks": [
+    "Hostel warden work, sports and a B.P.Ed. are preferred."
+   ],
+   "notes": [
+    "The pay is ₹36,000 a month, with a room and food in the mess. The notice says it is not a government job.",
+    "The fee is a demand draft of ₹500, or ₹250 for SC and ST.",
+    "There is a written test, a run and a games test.",
+    "The seat is unreserved. The notice gives no extra years of age for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "12 Dec 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "07 Jan 2027 0730 h"
+    },
+    "age": {
+     "p": 1,
+     "t": "Between 18-50 years as on 31 Dec 2026"
+    },
+    "gender": {
+     "p": 1,
+     "t": "PEM/PTI Cum Matron (Female) (Unreserved)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Matriculation Pass or equivalent examination and should be able to converse in English and Hindi."
+    }
+   },
+   "posts": [
+    {
+     "id": "matron",
+     "name": "PTI cum Matron (women only)",
+     "vacancies": 1,
+     "gender": [
+      "F"
+     ],
+     "edu": {
+      "text": "10th pass",
+      "anyOf": [
+       {
+        "need": "10"
+       }
+      ]
+     }
+    }
+   ],
+   "notice": "https://sschittorgarh.edu.in/SSC_ADM/images/202038ADVERTISEMENT%20FOR%20SCHOOL%20WEBSITE%20-%20WALK-IN-RECRUITMENT-MATRON-10.12.26.pdf",
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "PwBD": 5,
+    "pwbd": "unclear"
+   },
+   "id": "hau-bawal-carbon-credit-assistant-2027",
+   "title": "Research Assistant, carbon credits in farming (Bawal)",
+   "org": "CCS Haryana Agricultural University, College of Agriculture, Bawal",
+   "level": "University",
+   "state": "HR",
+   "kind": "Contract (up to 31 March 2027, can be extended)",
+   "closes": "2027-01-07",
+   "closesTime": "4:30 pm",
+   "closesNote": "The filled form must reach the Principal, College of Agriculture, Bawal by this time. The interview is on 12 January 2027 at 10:00 am in Hisar.",
+   "apply": "https://hau.ac.in",
+   "age": {
+    "max": 35,
+    "on": "2027-01-07",
+    "altExtra": 10,
+    "doubt": "People already working in agricultural universities can apply up to the age of 45."
+   },
+   "needs": [
+    "At least 55% marks in this degree.",
+    "You have NET, an M.Phil. or a Ph.D."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month, fixed.",
+    "The interview is in the office of the Director of Research, CCS HAU, Hisar. No separate letter is sent.",
+    "The job lasts 2 years at most, or until the project ends."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "should be received in the office of the undersigned latest by 07.01.2027 at 4.30 P.M."
+    },
+    "age": {
+     "p": 1,
+     "t": "The maximum age will be 35 years on the last date of submission of application for selection."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Upper age limit will be relaxed by 5 years in case of SC/ST & PH category"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Post graduate in any social science discipline with minimum 55% marks with NET /M.Phil. / Ph.D."
+    }
+   },
+   "notice": "https://ccshau.blob.core.windows.net/ccshaucontainer/news/d50a911c-d016-4e20-aaa4-b1b6ef4ee8d2/RA_Recruitment_notification_COAB.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Research Assistant",
+     "vacancies": 1,
+     "edu": {
+      "text": "Postgraduate degree in any social science subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-sociology",
+         "econ"
+        ],
+        "maybe": [
+         "ma-other",
+         "msw",
+         "msc-agri",
+         "other"
+        ],
+        "needs": [
+         "Your PG degree is in a social science subject."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "icmr-nirwoh-mumbai-it-consultant-2027",
+   "title": "Consultant, Information Technology (3 levels)",
+   "org": "ICMR – National Institute for Research on Women’s Health (NIRWoH), Mumbai",
+   "level": "Central",
+   "state": "MH",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-17",
+   "closes": "2027-01-07",
+   "vacancies": 1,
+   "closesNote": "Email the filled form and signed scans of your certificates to admin@nirrch.res.in.",
+   "apply": "https://www.icmr.gov.in",
+   "checks": [
+    "The notice also takes retired government staff of Level 10 or above with 10 years of IT experience.",
+    "The age is asked on the closing date in the form.",
+    "Experience of running networks, servers and data centres is preferred."
+   ],
+   "notes": [
+    "There is 1 post in all. It is filled at one of the three levels.",
+    "The pay is ₹60,000 to ₹90,000 a month for Junior Consultant, ₹80,000 to ₹1,20,000 for Consultant and ₹1,00,000 to ₹1,50,000 for Senior Consultant.",
+    "The seat is unreserved. The notice gives no extra years of age for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date: 17.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "on or before 07.01.2027"
+    },
+    "age": {
+     "p": 2,
+     "t": "i) Junior Consultant: 40 to 50 years ii) Consultant: 40 to 60 years iii) Senior Consultant: 40 to 70 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "should possess minimum M.Sc (Information Technology/Computer Science) / B.Tech (Information Technology/Computer Science)/ BE (Information Technology/Computer Science) / MCA or equivalent qualifications in only relevant subject."
+    },
+    "extra": {
+     "p": 1,
+     "t": "6 years for Junior Consultant / 8 years for Consultant & 12 years for Senior Consultant of post-qualification experience"
+    }
+   },
+   "posts": [
+    {
+     "id": "junior",
+     "name": "Junior Consultant (IT)",
+     "age": {
+      "min": 40,
+      "max": 50,
+      "on": "2027-01-07"
+     },
+     "needs": [
+      "You have 6 years of experience in IT after this degree."
+     ],
+     "edu": {
+      "text": "M.Sc., B.E. or B.Tech in IT or Computer Science, or MCA",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "mca"
+        ],
+        "maybe": [
+         "msc-other",
+         "mtech"
+        ],
+        "needs": [
+         "Your degree is in IT or Computer Science."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "consultant",
+     "name": "Consultant (IT)",
+     "age": {
+      "min": 40,
+      "max": 60,
+      "on": "2027-01-07"
+     },
+     "needs": [
+      "You have 8 years of experience in IT after this degree."
+     ],
+     "edu": {
+      "text": "M.Sc., B.E. or B.Tech in IT or Computer Science, or MCA",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "mca"
+        ],
+        "maybe": [
+         "msc-other",
+         "mtech"
+        ],
+        "needs": [
+         "Your degree is in IT or Computer Science."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "senior",
+     "name": "Senior Consultant (IT)",
+     "age": {
+      "min": 40,
+      "max": 70,
+      "on": "2027-01-07"
+     },
+     "needs": [
+      "You have 12 years of experience in IT after this degree."
+     ],
+     "edu": {
+      "text": "M.Sc., B.E. or B.Tech in IT or Computer Science, or MCA",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs"
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [
+         "mca"
+        ],
+        "maybe": [
+         "msc-other",
+         "mtech"
+        ],
+        "needs": [
+         "Your degree is in IT or Computer Science."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "notice": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797572486_revisedadvsrconsit1.pdf"
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "women": 5,
+    "womenMax": true
+   },
+   "id": "csb-mysore-silkworm-egg-jrf-2027",
+   "title": "Junior Research Fellow, silkworm egg project (walk-in)",
+   "org": "Central Silk Board, Silkworm Egg Preservation Centre, Mysuru",
+   "level": "Central",
+   "state": "KA",
+   "kind": "Temporary (project work, up to July 2029)",
+   "closes": "2027-01-07",
+   "closesTime": "9:30 am",
+   "closesNote": "Go to the Silkworm Egg Preservation Centre, JLB Road, Vidyaranyapuram, Mysuru 570008 by this time. Forms by post or email are not accepted.",
+   "apply": "https://csb.gov.in",
+   "age": {
+    "max": 35,
+    "on": "2027-01-07"
+   },
+   "needs": [
+    "At least 60% marks in this degree, or 55% for SC and ST."
+   ],
+   "checks": [
+    "Age is counted on the date of the notice, but the notice prints no date. We used the interview day."
+   ],
+   "notes": [
+    "The pay is ₹31,000 a month plus HRA with NET or GATE, and ₹21,000 plus HRA without it. It is ₹4,000 more in the third year.",
+    "Bring original papers and mark sheets of every semester, one set of copies and a photo.",
+    "If you have a job, bring a no objection certificate from your employer."
+   ],
+   "src": {
+    "dates": {
+     "p": 2,
+     "t": "Walk-in interview starts at 9.30 AM on 07th January 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "35 years as on notific ation"
+    },
+    "relax": {
+     "p": 1,
+     "t": "relaxa tion of 5 years for SC/ST & women candid ates"
+    },
+    "edu": {
+     "p": 1,
+     "t": "M.Sc. in Life Sciences (Sericultu re/Bioch emistry/ biotechno logy/zool ogy etc.) with minimum of 60% marks (55% for SC/ST candidate s)."
+    }
+   },
+   "notice": "https://csb.gov.in/sites/default/files/2026-12/CSB%20NSSO_%20SSPC%20Mys_%20JRF.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Junior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.Sc. in Life Sciences, such as Sericulture, Biochemistry, Biotechnology or Zoology",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-marine"
+        ],
+        "maybe": [
+         "msc-other",
+         "msc-agri"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "iim-indore-safety-manager-2027",
+   "title": "Safety Manager",
+   "org": "IIM Indore",
+   "level": "Central",
+   "state": "MP",
+   "kind": "Contract through a manpower agency",
+   "closes": "2027-01-07",
+   "closesNote": "Fill the Google form linked on the notice page and add your certificates as PDF files. No other way of applying is accepted.",
+   "apply": "https://iimidr.ac.in/careers/manpower-agency-vacancies/advertisement-for-the-post-of-safety-manager/",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "needs": [
+    "You have 5 years of experience in fire and safety, emergency management or similar work."
+   ],
+   "checks": [
+    "Work in a large institute, industry or campus gets preference."
+   ],
+   "notes": [
+    "You work at IIM Indore, but the manpower agency is your employer.",
+    "The notice gives no pay figure.",
+    "You must be ready to come in emergencies, day or night."
+   ],
+   "src": {
+    "dates": {
+     "p": 7,
+     "t": "Last date of Application January 07, 2027."
+    },
+    "age": {
+     "p": 5,
+     "t": "Qualification & Experience"
+    },
+    "edu": {
+     "p": 5,
+     "t": "Degree/Diploma in Fire Engineering / Fire & Safety Engineering / Safety Engineering from a recognized institution."
+    },
+    "extra": {
+     "p": 5,
+     "t": "Minimum 5 years of relevant professional experience in Fire & Safety, Emergency Management or an equivalent safety-management function."
+    }
+   },
+   "notice": "https://iimidr.ac.in/careers/manpower-agency-vacancies/advertisement-for-the-post-of-safety-manager/",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Safety Manager",
+     "vacancies": 1,
+     "edu": {
+      "text": "Degree or diploma in Fire, Fire and Safety, or Safety Engineering",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "eng-other",
+         "other"
+        ],
+        "needs": [
+         "Your degree is in Fire, Fire and Safety, or Safety Engineering."
+        ]
+       },
+       {
+        "need": "diploma",
+        "fields": [],
+        "maybe": [
+         "other"
+        ],
+        "needs": [
+         "Your diploma is in Fire, Fire and Safety, or Safety Engineering."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "unclear": true
+   },
+   "id": "drdo-debel-jrf-physics-2-2026",
+   "title": "Junior Research Fellow, Physics or Material Science",
+   "org": "DRDO – Defence Bioengineering and Electromedical Laboratory (DEBEL), Bengaluru",
+   "level": "Central",
+   "state": "KA",
+   "kind": "Fellowship (2 years, up to 4 years)",
+   "closes": "2027-01-07",
+   "closesNote": "Email the signed form and certificates as one PDF to hrd.debel.debel@gov.in before this date.",
+   "apply": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
+   "age": {
+    "max": 28,
+    "on": "2027-01-07"
+   },
+   "checks": [
+    "Name the PDF file with the subject code, your name and the date of the email.",
+    "If you work for the government, apply through your office. You need a No Objection Certificate at the interview."
+   ],
+   "notes": [
+    "The notice gives no figure for the stipend.",
+    "There may be a written test before the interview.",
+    "The interview is at ADE, Bengaluru. Phones and laptops are not allowed inside."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "THE CLOSING DATE OF RECEIPT OF APPLICATIONS is 07Jan 2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "The upper age limit for JRF is maximum 28 years as on the closing date of receipt of applications."
+    },
+    "relax": {
+     "p": 1,
+     "t": "The upper age limit shall be relaxable for the candidates belonging to SC/ST and OBC as per Govt. of India rules."
+    },
+    "edu": {
+     "p": 1,
+     "t": "M.Sc or Equivalent in Physics / BE or B.Tech in Material Science & Engineering with 1st Division with valid NET/GATE qualification OR ME/ M Tech in Material Science 1st Division both at Graduate & Postgraduate level"
+    }
+   },
+   "notice": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtDEBEL17122026.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Junior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.Sc. Physics or B.E./B.Tech in Material Science with NET or GATE, or M.E./M.Tech in Material Science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ],
+        "needs": [
+         "Your M.Sc. is in Physics with first class, and you have a valid NET or GATE."
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [],
+        "maybe": [
+         "eng-other"
+        ],
+        "needs": [
+         "Your B.E./B.Tech is in Material Science and Engineering with first class, and you have a valid NET or GATE."
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech"
+        ],
+        "needs": [
+         "Your M.E./M.Tech is in Material Science, with first class in both the degree and the postgraduate degree."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "SC": 5,
+    "ST": 5,
+    "OBC": 3
+   },
+   "id": "digital-university-kerala-technical-assistant-626-2027",
+   "title": "Technical Assistant, School of Informatics",
+   "org": "Digital University Kerala, Thiruvananthapuram",
+   "level": "University",
+   "state": "KL",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-16",
+   "closes": "2027-01-07",
+   "closesNote": "Apply online on the university's recruitment portal and upload your papers.",
+   "apply": "https://duk.ac.in/careers/",
+   "age": {
+    "max": 40,
+    "on": "2027-01-07"
+   },
+   "needs": [
+    "At least 60% marks in this degree."
+   ],
+   "checks": [
+    "R or Python for ecology, two indexed research papers and NET are preferred."
+   ],
+   "notes": [
+    "The pay is ₹30,000 a month.",
+    "There is a test, an interview or both, in Thiruvananthapuram.",
+    "You help with teaching and research."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 16.12.2026"
+    },
+    "dates": {
+     "p": 3,
+     "t": "Applications shall be submitted online on or before 07.01.2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "Should not exceed 40 years as on the last date for submission of Application."
+    },
+    "relax": {
+     "p": 2,
+     "t": "5 years for candidates belonging to SC/ ST and 3 years for OBC candidates."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Master's Degree in Life Science or Natural Science with a minimum of 60% marks from a recognised University."
+    }
+   },
+   "notice": "https://duk.ac.in/data/2026/12/Notification-KUDSIT-626-AD_AIII-2026.pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Technical Assistant",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master's degree in Life Science or Natural Science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-marine"
+        ],
+        "maybe": [
+         "msc-other",
+         "msc-geology",
+         "msc-agri",
+         "other"
+        ],
+        "needs": [
+         "Your degree is in a Life Science or Natural Science subject."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "pau-chowkidar-renewable-energy-2027",
+   "title": "Chowkidar (as Junior Field/Lab Helper)",
+   "org": "Punjab Agricultural University (PAU), Ludhiana",
+   "level": "University",
+   "state": "PB",
+   "kind": "Contract (6 months at first)",
+   "posted": "2026-12-22",
+   "closes": "2027-01-05",
+   "closesNote": "Your plain paper application, papers and demand draft must reach the Department of Renewable Energy Engineering, PAU by this day. Then go to the selection committee on 18 January 2027 at 11:30 am with your original papers.",
+   "apply": "https://pau.edu/index.php?_act=manageVacancy&DO=viewVacancyDetail&intID=7733",
+   "age": {
+    "min": 18,
+    "max": 63,
+    "on": "2027-01-05"
+   },
+   "language": {
+    "name": "Punjabi",
+    "states": [
+     "PB"
+    ],
+    "text": "You studied Punjabi up to class 8 (middle)."
+   },
+   "checks": [
+    "People who worked at PAU as daily paid labour (DPL) in this field for 10 years are preferred."
+   ],
+   "notes": [
+    "The pay is ₹14,286 a month.",
+    "The fee is a demand draft of ₹100 in favour of the Comptroller, PAU, Ludhiana.",
+    "The notice does not say on which date age is counted. We used the last date.",
+    "No age relaxation is mentioned for any category."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 22.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "The candidates should send their applications complete in all respect to this office on or before 05.01.2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Age limit between 18 to 63 years"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Middle with Punjabi"
+    },
+    "language": {
+     "p": 1,
+     "t": "Middle with Punjabi"
+    }
+   },
+   "notice": "https://pau.edu/index.php?_act=manageVacancy&DO=viewVacancyDetail&intID=7733",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Chowkidar",
+     "vacancies": 1,
+     "edu": {
+      "text": "8th class (middle) pass, with Punjabi",
+      "anyOf": [
+       {
+        "need": "8"
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "unclear": true
+   },
+   "id": "iitkgp-geology-ra-2027",
+   "title": "Research Associate, earthquake signals project (Geology)",
+   "org": "IIT Kharagpur",
+   "level": "Central",
+   "state": "WB",
+   "kind": "Contract (2 months or up to the end of the project)",
+   "posted": "2026-12-22",
+   "closes": "2027-01-05",
+   "closesNote": "Apply online on the IIT Kharagpur temporary jobs page.",
+   "apply": "https://erp.iitkgp.ac.in/SricWeb/temporaryJobs.htm",
+   "age": {
+    "max": 35,
+    "on": "2027-01-05"
+   },
+   "checks": [
+    "A Ph.D. in electromagnetics or magnetotellurics is preferred.",
+    "Age rules may be relaxed under the sponsor's rules, but the notice gives no figure."
+   ],
+   "notes": [
+    "The pay is up to ₹67,000 a month, by qualification and experience."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "DATED 2026-12-22"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last date of application : January 05, 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Age Limit : 35 years.…Age as on last date of advertisement."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age rules may be relaxed upon fulfilling sponsor agency rules if any."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Ph.D./MD/MS/MDS or equivalent degree or having 3 years of research, teaching and design and development experience after MVSc/M.Pharm/ME/M.Tech with at least one research paper in Science Citation Indexed (SCI) journal."
+    }
+   },
+   "notice": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/POB/2026/101",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Research Associate",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D., MD, MS or MDS; or M.E., M.Tech, M.Pharm. or M.V.Sc. with 3 years of experience and a paper in an SCI journal",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "mtech",
+         "other"
+        ],
+        "needs": [
+         "You have a Ph.D., MD, MS or MDS. Or you have 3 years of research, teaching or design work after your M.E., M.Tech, M.Pharm. or M.V.Sc., and 1 paper in an SCI journal."
+        ]
+       },
+       {
+        "need": "pg",
+        "fields": "any",
+        "needs": [
+         "You have a Ph.D. or an equal degree. A master’s degree alone is not enough."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "id": "du-south-campus-livestock-amr-ps2-2027",
+   "title": "Project Scientist II, livestock infections project",
+   "org": "Department of Biochemistry, University of Delhi South Campus",
+   "level": "University",
+   "state": "DL",
+   "kind": "Contract (1 year, can be extended with the project)",
+   "posted": "2026-12-16",
+   "closes": "2027-01-06",
+   "closesNote": "Send your application, CV, papers and research experience letter to Prof. Urmi Bajpai, Department of Biochemistry, South Campus, New Delhi 110021.",
+   "apply": "https://www.du.ac.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "checks": [
+    "The notice gives no email address. Ask the department how to send your application.",
+    "The work is project management and office work, with computer and e-file use."
+   ],
+   "notes": [
+    "The pay is ₹67,000 a month plus house rent allowance."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "December 16, 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last date for submission of applications: January 6, 2027."
+    },
+    "age": {
+     "p": 1,
+     "t": "Essential Qualifications:"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Ph.D in Biotechnology or Biosciences or related field."
+    }
+   },
+   "notice": "https://www.du.ac.in/uploads/new-web/18122026-boichem-Project%20Scientist-II%20(Notification).pdf",
+   "posts": [
+    {
+     "id": "post",
+     "name": "Project Scientist II",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. in Biotechnology, Biosciences or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-marine",
+         "msc-other",
+         "msc-agri",
+         "mtech",
+         "other"
+        ],
+        "needs": [
+         "You have a Ph.D. in Biotechnology, Biosciences or a related subject. A master’s degree alone is not enough."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
   }
  ]
 }
