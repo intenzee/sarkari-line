@@ -125525,6 +125525,329 @@
    ],
    "vacancies": 1,
    "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "iips-mumbai-research-officer-sra-2027",
+   "title": "Research Officer, slum housing project (walk-in)",
+   "org": "International Institute for Population Sciences (IIPS), Mumbai",
+   "level": "Central",
+   "state": "MH",
+   "kind": "Contract (project work)",
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "closes": "2027-01-04",
+   "closesTime": "11:00 am",
+   "closesNote": "The interview is at IIPS, Govandi Station Road, Deonar, Mumbai 400088.",
+   "apply": "https://www.iipsindia.ac.in/",
+   "notice": "https://www.iipsindia.ac.in/sites/default/files/job-listing/RO_Advertisement_SRA_Project.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You can speak, read and write Marathi."
+   ],
+   "checks": [
+    "Experience of field work, primary data and development research is preferred."
+   ],
+   "notes": [
+    "The pay is ₹50,000 a month.",
+    "Bring an application on plain paper, your CV, original papers and self-attested copies.",
+    "The committee may relax the education rule for a very suitable person."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "on 4th January 2027 at 11:00 AM"
+    },
+    "age": {
+     "p": 1,
+     "t": "A Walk-In-Interview is arranged on 4th January 2027 for one post of Research Officer"
+    },
+    "edu": {
+     "p": 1,
+     "t": "Masters/MPhil in Demography/Population Studies/Any other Social Sciences"
+    },
+    "extra": {
+     "p": 1,
+     "t": "Knowledge of Marathi language speaking, reading and writing"
+    }
+   },
+   "posts": [
+    {
+     "id": "ro",
+     "name": "Research Officer",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master’s degree or M.Phil. in Demography, Population Studies or another social science",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-sociology"
+        ],
+        "maybe": [
+         "econ",
+         "ma-other",
+         "msw",
+         "stats",
+         "other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "vacancies": 1
+  },
+  {
+   "id": "inst-mohali-biomass-jrf-2027",
+   "title": "Junior Research Fellow, hydrogen from biomass project",
+   "org": "Institute of Nano Science and Technology (INST), Mohali",
+   "level": "Central",
+   "state": "PB",
+   "kind": "Contract (1 year, up to 3 years)",
+   "posted": "2026-12-03",
+   "closes": "2027-01-04",
+   "closesNote": "Email the form or CV with your papers as one PDF to kamal@inst.ac.in.",
+   "apply": "https://www.inst.ac.in/careers",
+   "notice": "https://inst.ac.in/userpics/1714_1796276864.pdf",
+   "age": {
+    "max": 28,
+    "on": "2027-01-04"
+   },
+   "relax": {
+    "unclear": true
+   },
+   "needs": [
+    "At least 55% marks in M.Sc. Chemistry.",
+    "You have a valid CSIR or UGC NET (Lectureship or Ph.D. category only) or GATE score."
+   ],
+   "checks": [
+    "Research experience in making and testing materials and in catalysis is preferred."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month plus HRA.",
+    "If you live within 500 km, the interview is in person. For others it is online."
+   ],
+   "src": {
+    "posted": {
+     "p": 3,
+     "t": "Date: 03/12/2026"
+    },
+    "dates": {
+     "p": 3,
+     "t": "Last date of receipt of application: 04/01/2027"
+    },
+    "age": {
+     "p": 3,
+     "t": "Must not be over 28 years as on 04th January 2027"
+    },
+    "relax": {
+     "p": 3,
+     "t": "which is relaxable for certain reserved categories as per rules of Government of India."
+    },
+    "edu": {
+     "p": 3,
+     "t": "M. Sc. Chemistry with a minimum of 55% marks"
+    },
+    "extra": {
+     "p": 3,
+     "t": "must have a valid CSIR/ UGC NET (LS/ PhD category only) or GATE qualification"
+    }
+   },
+   "posts": [
+    {
+     "id": "jrf",
+     "name": "Junior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.Sc. in Chemistry",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "id": "iitd-ird-344-2026",
+   "title": "Research Associate, energy storage from textile waste project (walk-in)",
+   "org": "IIT Delhi",
+   "level": "Central",
+   "state": "DL",
+   "kind": "Contract (yearly, project up to 1 November 2027)",
+   "posted": "2026-12-10",
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "closes": "2027-01-04",
+   "closesTime": "10:00 am",
+   "closesNote": "The interview is in the Resource Center, 99B, Department of Textile and Fibre Engineering, IIT Delhi, Hauz Khas.",
+   "apply": "https://ird.iitd.ac.in/rec",
+   "notice": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797228182296_vrjpu3x-dab97941.pdf",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have a Ph.D. in one of these subjects. A master’s degree alone is not enough.",
+    "First class marks from Class 10 onwards. SC and ST candidates may get 5% relaxation in marks.",
+    "You have research experience in making supercapacitors and testing them, and papers on this in SCI journals."
+   ],
+   "notes": [
+    "The pay is ₹58,000 a month plus 30% HRA.",
+    "Bring the filled form IRD/REC-4, a photo and original papers."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated:10/12/2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Walk In Test / Date of Interview … 04/01/2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Candidates of Indian nationality are invited to appear for the Walk-in test / interview for project appointments under the following project."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Ph.D. in Physics, Materials Science/Engineering, Chemical Engineering, or a relevant discipline, with demonstrated research experience in supercapacitor fabrication and electrochemical characterization."
+    },
+    "extra": {
+     "p": 1,
+     "t": "First-class academic record from Class X onwards, with research publications in SCI-indexed journals on supercapacitor fabrication."
+    }
+   },
+   "posts": [
+    {
+     "id": "ra",
+     "name": "Research Associate",
+     "vacancies": 1,
+     "edu": {
+      "text": "Ph.D. in Physics, Material Science, Chemical Engineering or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "msc-other",
+         "other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "vacancies": 1
+  },
+  {
+   "id": "isi-kolkata-zebrafish-project-assistant-2027",
+   "title": "Project Assistant, zebrafish study (walk-in)",
+   "org": "Indian Statistical Institute, Kolkata",
+   "level": "Central",
+   "state": "WB",
+   "kind": "Temporary (2 months, project work)",
+   "posted": "2026-12-15",
+   "opensNote": "This is a walk-in interview. Go on the day given.",
+   "closes": "2027-01-04",
+   "closesTime": "11:00 am",
+   "closesNote": "The interview is for the Centre for Soft Computing Research, ISI, 203 B.T. Road, Kolkata.",
+   "apply": "https://www.isical.ac.in/jobs",
+   "notice": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261216_184252_95dee1_Advertisement%20CSCR%20%282%29.pdf",
+   "age": {
+    "max": 35,
+    "on": "2026-12-01"
+   },
+   "relax": {
+    "unclear": true,
+    "unclearWomen": true
+   },
+   "checks": [
+    "The notice asks for a good academic record but gives no minimum marks.",
+    "People with 1 year of experience in cognitive science research get preference."
+   ],
+   "notes": [
+    "The pay is ₹25,400 a month.",
+    "Bring a signed resume with the details listed in the notice, original papers and self-attested copies.",
+    "The age limit may also be relaxed for outstanding people or people with relevant experience."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "15 December 2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "A Walk-in-interview will be conducted on 04.01.2027 at 11:00 am"
+    },
+    "age": {
+     "p": 1,
+     "t": "The age limit is 35 years as on 01.12.2026"
+    },
+    "relax": {
+     "p": 1,
+     "t": "with relaxation for SC/ST/OBC and differently abled and Women candidates. Age relaxation may be given to outstanding candidates or candidates with relevant experience."
+    },
+    "edu": {
+     "p": 1,
+     "t": "B.Sc in Physiology/Zoology/Botany / Micro Biology/ Environmental Science/ Biophysics/Neuroscience/Cognitive Science/ Physics/ Mathematics/Statistics or B. Tech in Biotechnology /Biomedical engineering/ Computer Science / Electronics / Electrical Engineering or any other relevant subject with good academic record."
+    }
+   },
+   "posts": [
+    {
+     "id": "pa",
+     "name": "Project Linked Person (Project Assistant)",
+     "vacancies": 1,
+     "edu": {
+      "text": "B.Sc. in a life science, Environmental Science, Physics, Maths or Statistics, or B.Tech in Biotechnology, Biomedical, Computer Science, Electronics or Electrical, or another related subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "bsc-bio",
+         "bsc-physics",
+         "bsc-env",
+         "eng-cs",
+         "eng-ece",
+         "eng-elec"
+        ],
+        "maybe": [
+         "bsc-pcm",
+         "bsc-maths",
+         "bsc-stats",
+         "bsc-biotech",
+         "bsc-chemistry",
+         "bca",
+         "eng-eee",
+         "eng-instr"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "vacancies": 1
   }
  ]
 }
