@@ -8,7 +8,7 @@ import { inPage, textsIn } from "./texts.mjs";
 import { background } from "./bundle.mjs";
 import { crumbs, jobPosting, ldTag } from "./schema.mjs";
 import { WORK, mainWork, workOf } from "../src/work.js";
-import { GOOGLE_VERIFY, MADE_BY, PORTFOLIO_URL, SITE_NAME, SITE_URL } from "../src/site.js";
+import { GOOGLE_FILE, GOOGLE_VERIFY, MADE_BY, PORTFOLIO_URL, SITE_NAME, SITE_URL } from "../src/site.js";
 import { QUALS, SECTIONS, ageText, count, esc, isPage, jobItem, langAttr, noticeItem, qualsOf, relaxText, safeUrl, seatText, statesOf } from "../src/render.js";
 
 const at = (p) => new URL(`../${p}`, import.meta.url);
@@ -297,6 +297,7 @@ await Promise.all([
   ...["i18n", "engine", "options", "site", "render", "search", "tools-core", "common", "jobs", "board", "job", "check", "tools", "saved", "find", "db", "alerts-core", "watch"].map((f) => cp(at(`src/${f}.js`), at(`dist/src/${f}.js`))),
   cp(at("src/style.css"), at("dist/src/style.css")), cp(at("src/icon.svg"), at("dist/icon.svg")), cp(at("src/preview.png"), at("dist/preview.png")), ...[192, 512].map((n) => cp(at(`src/icon-${n}.png`), at(`dist/icon-${n}.png`))),
   writeFile(at("dist/sw.js"), await background()),
+  ...(GOOGLE_FILE ? [writeFile(at(`dist/${GOOGLE_FILE}`), `google-site-verification: ${GOOGLE_FILE}`)] : []),
   writeFile(at("dist/robots.txt"), `User-agent: *\nAllow: /\n${SITE_URL ? `Sitemap: ${SITE_URL}/sitemap.xml\n` : ""}`),
   ...(SITE_URL ? [writeFile(at("dist/sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => `<url><loc>${esc(`${SITE_URL}/${p.replace(/index\.html$/, "")}`)}</loc>${changed[p] ? `<lastmod>${changed[p]}</lastmod>` : ""}</url>`).join("\n")}\n</urlset>\n`)] : []),
 ]);

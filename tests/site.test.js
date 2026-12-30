@@ -12,11 +12,12 @@ import { filterNotices, parseQuery, score, searchList } from "../src/search.js";
 import { STATES } from "../src/options.js";
 import { missing, setTable } from "../src/i18n.js";
 import { textsIn } from "../scripts/texts.mjs";
+import { GOOGLE_FILE } from "../src/site.js";
 import { ageBetween, bestQuality, calendarFile, examScore, fromCgpa, percent, typingResult } from "../src/tools-core.js";
 
 const root = fileURLToPath(new URL("..", import.meta.url)), dist = join(root, "dist");
 const read = async (p) => JSON.parse(await readFile(join(root, p), "utf8"));
-const files = (await readdir(dist, { recursive: true })).filter((f) => f.endsWith(".html"));
+const files = (await readdir(dist, { recursive: true })).filter((f) => f.endsWith(".html") && f !== GOOGLE_FILE);
 const pages = await Promise.all(files.map(async (f) => [f, await readFile(join(dist, f), "utf8")]));
 
 test("every link between pages leads to a page and a section that exist", () => {
@@ -161,4 +162,9 @@ test("the home page carries Google's ownership code, and only the home page", ()
   const having = pages.filter(([, h]) => h.includes('name="google-site-verification"'));
   assert.deepEqual(having.map(([f]) => f), ["index.html"]);
   assert.match(having[0][1].split("</head>")[0], /<meta name="google-site-verification" content="[\w-]{43}">/);
+});
+test("Google's ownership file is in place and stays out of the sitemap", async () => {
+  assert.match(GOOGLE_FILE, /^google[0-9a-f]+\.html$/);
+  assert.equal(await readFile(join(dist, GOOGLE_FILE), "utf8"), `google-site-verification: ${GOOGLE_FILE}`);
+  assert.ok(!(await readFile(join(dist, "sitemap.xml"), "utf8")).includes(GOOGLE_FILE));
 });
