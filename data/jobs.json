@@ -124844,6 +124844,469 @@
    ],
    "vacancies": 1,
    "checkedOn": "2026-12-30"
+  },
+  {
+   "id": "gudm-mis-support-2027",
+   "title": "MIS Support Team Member (individual consultant)",
+   "org": "Gujarat Urban Development Mission (GUDM), Gandhinagar",
+   "level": "State",
+   "state": "GJ",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-28",
+   "closes": "2027-01-08",
+   "closesTime": "6:10 pm",
+   "closesNote": "Your papers must reach the office by this time, by registered or speed post. Use the CV format on the GUDM website.",
+   "apply": "https://gudm.gujarat.gov.in",
+   "age": {
+    "unstated": "The notice says the age should preferably be up to 62. This is a wish, not a fixed limit, so please ask."
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "If you are shortlisted, you are asked for a talk and a price offer. The notice prints no monthly pay.",
+    "The work is under the Gujarat Resilient Cities Program, which the World Bank funds.",
+    "Send the CV, certificates, proof of experience and a short note about your skills."
+   ],
+   "notice": "https://gudm.gujarat.gov.in/writereaddata/Portal/images/pdf/EoI_Appointment_of_MIS_Support_Team_Member.pdf",
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Published Date 28/12/2026"
+    },
+    "dates": {
+     "p": 3,
+     "t": "(RPAD/ Speed Post) by 08/01/2027 by 6:10 PM."
+    },
+    "age": {
+     "p": 3,
+     "t": "Desirable age criteria for applying to the post is maximum 62 Years"
+    },
+    "edu": {
+     "p": 2,
+     "t": "Bachelor’s degree in fields such as Urban Planning/ Engineering/ Computer Science/ Information Technology/ Commerce or relevant."
+    },
+    "extra": {
+     "p": 2,
+     "t": "Minimum 5 years of experience of working in urban domain on projects/ stakeholder engagement and similar."
+    }
+   },
+   "posts": [
+    {
+     "id": "mis",
+     "name": "MIS Support Team Member",
+     "vacancies": 1,
+     "needs": [
+      "You have at least 5 years of experience in city (urban) projects or similar work.",
+      "You know MS Office and English."
+     ],
+     "checks": [
+      "People who can write reports in Gujarati are preferred."
+     ],
+     "edu": {
+      "text": "Degree in Urban Planning, Engineering, Computer Science, IT, Commerce or a related subject",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil",
+         "eng-mech",
+         "eng-elec",
+         "eng-eee",
+         "eng-ece",
+         "eng-instr",
+         "eng-cs",
+         "eng-chem",
+         "eng-agri",
+         "eng-food",
+         "eng-ship",
+         "eng-textile",
+         "eng-other",
+         "bca",
+         "bcom"
+        ],
+        "maybe": [
+         "barch",
+         "bba",
+         "ba-econ",
+         "bsc-maths",
+         "bsc-stats",
+         "bsc-pcm",
+         "other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "id": "gudm-water-sewerage-expert-2027",
+   "title": "Water Supply and Sewerage Expert (individual consultant)",
+   "org": "Gujarat Urban Development Mission (GUDM), Gandhinagar",
+   "level": "State",
+   "state": "GJ",
+   "kind": "Contract (1 year, can be extended)",
+   "posted": "2026-12-28",
+   "closes": "2027-01-08",
+   "closesTime": "6:10 pm",
+   "closesNote": "Your papers must reach the office by this time, by registered or speed post. Use the CV format on the GUDM website.",
+   "apply": "https://gudm.gujarat.gov.in",
+   "age": {
+    "unstated": "The notice says the age should preferably be up to 62. This is a wish, not a fixed limit, so please ask."
+   },
+   "relax": {
+    "none": true
+   },
+   "notes": [
+    "If you are shortlisted, you are asked for a talk and a price offer. The notice prints no monthly pay.",
+    "The work is under the Gujarat Resilient Cities Program, which the World Bank funds.",
+    "Send the CV, certificates, proof of experience and a short note about your skills."
+   ],
+   "notice": "https://gudm.gujarat.gov.in/writereaddata/Portal/images/pdf/EoI_Appointment_of_Water_Supply_and_Sewerage_Expert_Final.pdf",
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Published Date 28/12/2026"
+    },
+    "dates": {
+     "p": 5,
+     "t": "(RPAD/ Speed Post) by 08/01/2027 by 6:10 PM."
+    },
+    "age": {
+     "p": 5,
+     "t": "Desirable age criteria for applying to the post is maximum 62 Years"
+    },
+    "edu": {
+     "p": 3,
+     "t": "Bachelor's degree in Civil Engineering, Environmental Engineering, Public Health Engineering, Water Resources Engineering or any other relevant engineering discipline"
+    },
+    "extra": {
+     "p": 3,
+     "t": "Minimum 10 years of relevant hands-on experience in planning, design, implementation, construction supervision, monitoring or operation and maintenance"
+    }
+   },
+   "posts": [
+    {
+     "id": "wse",
+     "name": "Water Supply and Sewerage Expert",
+     "vacancies": 1,
+     "needs": [
+      "You have at least 10 years of hands-on experience in water supply or sewerage projects."
+     ],
+     "checks": [
+      "A PG degree or diploma in water supply, environment or city works is preferred. Knowing Gujarati is also preferred."
+     ],
+     "edu": {
+      "text": "Degree in Civil, Environmental, Public Health or Water Resources Engineering, or another related engineering branch",
+      "anyOf": [
+       {
+        "need": "degree",
+        "fields": [
+         "eng-civil"
+        ],
+        "maybe": [
+         "eng-mech",
+         "eng-chem",
+         "eng-agri",
+         "eng-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "id": "iit-roorkee-cryptography-jrf-2027",
+   "title": "Junior Research Fellow (cryptography project, Computer Science)",
+   "org": "IIT Roorkee",
+   "level": "Central",
+   "state": "UK",
+   "kind": "Project position (1 year)",
+   "posted": "2026-12-24",
+   "closes": "2027-01-10",
+   "closesTime": "11:59 pm",
+   "closesNote": "Email your CV, degree and experience certificates and GATE or NET score card to raghvendra.rohit@cs.iitr.ac.in.",
+   "notice": "https://iitr.ac.in/Careers/static/Project_Jobs/CSE/2026/adv261220261.pdf",
+   "apply": "https://iitr.ac.in/Careers/Project%20Jobs.html",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "Your CGPA is above 7.5, or you have at least 75% marks.",
+    "You have passed a national exam such as GATE or NET."
+   ],
+   "checks": [
+    "Experience in cryptography, cyber security and programming is preferred."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month plus house rent.",
+    "SC and ST get preference when two people are equal.",
+    "The person selected may get a chance to join the Ph.D. course."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 24/12/2026"
+    },
+    "dates": {
+     "p": 2,
+     "t": "office of Principal Investigator is 10/01/2027 by 11:59 PM."
+    },
+    "age": {
+     "p": 1,
+     "t": "Qualifications (Eligibility)"
+    },
+    "edu": {
+     "p": 1,
+     "t": "M.E./ MTech. in Information Tech./Computer Science"
+    },
+    "extra": {
+     "p": 1,
+     "t": "CGPA above 7.5 (or at least 75% marks)"
+    }
+   },
+   "posts": [
+    {
+     "id": "jrf",
+     "name": "Junior Research Fellow",
+     "vacancies": 1,
+     "edu": {
+      "text": "M.E./M.Tech in IT or Computer Science; or B.E./B.Tech in Computer Science, IT, or Mathematics and Computing; or 5-year BS-MS in Mathematics and Computing",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "maths"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "eng-cs"
+        ],
+        "maybe": [
+         "eng-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "id": "durg-university-vc-secretary-20-2026",
+   "title": "Secretary to the Vice-Chancellor",
+   "org": "Hemchand Yadav Vishwavidyalaya, Durg",
+   "level": "University",
+   "state": "CG",
+   "kind": "Temporary",
+   "posted": "2026-12-23",
+   "closes": "2027-01-11",
+   "closesNote": "Your form must reach the Registrar, Hemchand Yadav Vishwavidyalaya, Raipur Naka, Durg 491001 by speed post by this day.",
+   "notice": "https://d16rxdsdysn1nu.cloudfront.net/ums/hyu-durg/2026/notices/1798188953_secretary.pdf",
+   "apply": "https://www.durguniversity.ac.in",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "relax": {
+    "none": true
+   },
+   "needs": [
+    "You have at least 2 years of experience in a university, an academic institution or an administrative office.",
+    "You know MS Office and official drafting, and write and speak English and Hindi very well."
+   ],
+   "checks": [
+    "People with a Ph.D. or experience in academic administration are preferred."
+   ],
+   "notes": [
+    "The pay is ₹50,000 a month."
+   ],
+   "src": {
+    "posted": {
+     "p": 2,
+     "t": "Durg, Date: 23/12/2026"
+    },
+    "dates": {
+     "p": 3,
+     "t": "The last date for submission of applications is - 11/01/2027"
+    },
+    "age": {
+     "p": 2,
+     "t": "2. Eligibility Criteria"
+    },
+    "edu": {
+     "p": 2,
+     "t": "Postgraduate degree from a recognized university."
+    },
+    "extra": {
+     "p": 2,
+     "t": "Minimum two years of experience in a university, academic institution, or administrative"
+    }
+   },
+   "posts": [
+    {
+     "id": "s",
+     "name": "Secretary to the Vice-Chancellor",
+     "vacancies": 1,
+     "edu": {
+      "text": "Postgraduate degree in any subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": "any"
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "vacancies": 1
+  },
+  {
+   "id": "cip-ranchi-project-technical-assistant-2027",
+   "title": "Project Technical Assistant, de-addiction programme (walk-in)",
+   "org": "Central Institute of Psychiatry (CIP), Ranchi",
+   "level": "Central",
+   "state": "JH",
+   "posted": "2026-12-23",
+   "opens": "2027-01-12",
+   "closes": "2027-01-12",
+   "closesTime": "9:30 am",
+   "closesNote": "This is a walk-in interview at CIP, Kanke, Ranchi. Come at 9:30 am with the filled form, a photo, original papers and copies. Interviews start at 11:00 am.",
+   "apply": "https://www.cipranchi.nic.in",
+   "relax": {
+    "unclear": true
+   },
+   "kind": "Contract (2 years)",
+   "notice": "https://www.cipranchi.nic.in/sites/default/files/Vacancy%20Attachment/Advertisement%20for%20the%20post%20of%20Project%20Technical%20Assistant%20Under%20CBTP%20DDAP.pdf",
+   "age": {
+    "max": 35,
+    "on": "2027-01-12"
+   },
+   "checks": [
+    "Experience in data or records work, or in office support at a hospital, research or training programme, is preferred. So is knowing MS Office."
+   ],
+   "notes": [
+    "The pay is ₹36,400 a month.",
+    "The seat is unreserved. Extra age is by central government orders. The notice gives no figure."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated: 23/12/26"
+    },
+    "dates": {
+     "p": 1,
+     "t": "on 12.01.2027 at 9:30 A.M. at this Institute."
+    },
+    "age": {
+     "p": 1,
+     "t": "Age Limit: Maximum age 35 years."
+    },
+    "relax": {
+     "p": 1,
+     "t": "Age is relaxable in accordance with the instructions or orders issued by the Government of India time to time."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Bachelor's Degree (minimum three-year regular Graduate Degree) in Science, Arts/Social Science (Psychology/Sociology/Public Administration), Computer Applications (BCA), Business Administration (BBA), or Life Sciences/Allied Health Sciences from a UGC-recognised University, with three years of work experience"
+    }
+   },
+   "posts": [
+    {
+     "id": "pta",
+     "name": "Project Technical Assistant",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "Degree in Science, Psychology, Sociology, Public Administration, BCA, BBA, Life Sciences or Allied Health with 3 years of work experience, or a master's degree in one of these",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "ma-sociology",
+         "mca",
+         "msc-geology",
+         "msc-marine",
+         "msc-other",
+         "mba-hr",
+         "mba-fin",
+         "mba-mktg",
+         "mba-other"
+        ],
+        "maybe": [
+         "ma-other",
+         "econ",
+         "maths",
+         "stats",
+         "msw",
+         "msc-agri"
+        ]
+       },
+       {
+        "need": "degree",
+        "fields": [
+         "ba-social",
+         "bca",
+         "bba",
+         "bsc-pcm",
+         "bsc-physics",
+         "bsc-chemistry",
+         "bsc-bio",
+         "bsc-biotech",
+         "bsc-env",
+         "bsc-geology"
+        ],
+        "maybe": [
+         "ba",
+         "ba-econ",
+         "bsw",
+         "bsc-maths",
+         "bsc-stats",
+         "bsc-agri",
+         "bsc-home",
+         "bfsc",
+         "bvsc",
+         "nursing",
+         "pharmacy",
+         "physio",
+         "radiography",
+         "mbbs"
+        ],
+        "needs": [
+         "You have 3 years of work experience. This is not needed if you have a master's degree in these subjects.",
+         "Your degree was a regular course of at least 3 years."
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "checkedOn": "2026-12-30",
+   "vacancies": 1
   }
  ]
 }
