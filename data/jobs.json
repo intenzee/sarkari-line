@@ -113655,6 +113655,509 @@
    ],
    "opens": null,
    "opensNote": "The notice gives only the last date."
+  },
+  {
+   "id": "sdau-jagudan-senior-research-fellow-2027",
+   "title": "Senior Research Fellow (walk-in)",
+   "org": "Sardarkrushinagar Dantiwada Agricultural University (SDAU), Jagudan",
+   "level": "University",
+   "state": "GJ",
+   "kind": "Contract (11 months)",
+   "opensNote": "The notice gives only the interview day.",
+   "closes": "2027-01-19",
+   "closesTime": "10:00 am",
+   "closesNote": "This is the walk-in interview, at the Seed Spices Research Station, Jagudan, Mehsana. Come 30 minutes early with the filled form, original papers and a photo.",
+   "apply": "https://www.sdau.edu.in",
+   "vacancies": 1,
+   "age": {
+    "max": 35,
+    "F": {
+     "max": 40
+    },
+    "on": "2027-01-19"
+   },
+   "relax": {
+    "none": true
+   },
+   "checks": [
+    "If you already work in a project or office, bring a no-objection certificate."
+   ],
+   "notes": [
+    "The pay is ₹37,000 a month plus house rent.",
+    "The age limit is 35 for men and 40 for women. The notice gives no extra years for any category."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Date and Time of Interview :19/01/2027 at 10:00 AM"
+    },
+    "age": {
+     "p": 1,
+     "t": "Age limit should be up to 35 years for male and 40 years for female candidate as on the date of interview."
+    },
+    "edu": {
+     "p": 1,
+     "t": "Master's degree in Agriculture (According ICAR rules)"
+    }
+   },
+   "posts": [
+    {
+     "id": "srf",
+     "name": "Senior Research Fellow",
+     "vacancies": 1,
+     "needs": [
+      "Your degree meets ICAR's rules for a Senior Research Fellow. The notice does not print them, so please ask.",
+      "You can use a computer."
+     ],
+     "checks": [
+      "Published research papers are preferred.",
+      "The form asks if you passed 10th or 12th with Gujarati."
+     ],
+     "edu": {
+      "text": "Master's degree in Agriculture, as per ICAR rules",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "msc-agri"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "notice": "https://dcs.sdau.edu.in/Uploads/news/SRF,%20Jagudan%20Dec%2028,%202026.pdf",
+   "checkedOn": "2026-12-30",
+   "opens": null
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": "2026-12-18",
+   "relax": {
+    "none": true
+   },
+   "org": "Doon University, Dehradun",
+   "level": "University",
+   "state": "UK",
+   "kind": "Regular job",
+   "posted": "2026-12-17",
+   "closes": "2027-01-18",
+   "closesNote": "Then post the printed form so that it arrives by 25 January 2027, 5:00 pm.",
+   "apply": "https://doonuniversityrec.samarth.edu.in/",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "id": "doon-university-professor-741-2026",
+   "title": "Professor (Hindu Studies)",
+   "notice": "https://www.doonuniversity.ac.in/files/upload/docs/professors-hindu-studies-20261229062235-fspw.pdf",
+   "domicile": {
+    "states": [
+     "UK"
+    ],
+    "mode": "required",
+    "text": "The only seat is for OBC, and only OBC people of Uttarakhand can get it."
+   },
+   "needs": [
+    "You have a Ph.D. in this or a related subject.",
+    "You have 10 years of teaching or research, 10 research papers, a research score of 120 and have guided a Ph.D. student; or you are an outstanding professional with 10 years of experience."
+   ],
+   "notes": [
+    "The pay is Level 14 (₹1,44,200 to ₹2,18,200).",
+    "The fee is ₹2,000, or ₹1,000 for SC and ST. It is not returned.",
+    "A Ph.D. from a foreign university needs an equivalence certificate from the Association of Indian Universities.",
+    "If you applied under notice 993 of 12 March 2026, you need not apply again."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated 17.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last date of final submission of Online Application form 18-01-2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Online Applications are invited from eligible Indian citizens and overseas citizens of India for the post of Professors"
+    },
+    "domicile": {
+     "p": 2,
+     "t": "Only the domiciles of Uttarakhand State are eligible under SC/ ST/ OBC"
+    },
+    "edu": {
+     "p": 2,
+     "t": "An eminent scholar having a Ph.D. degree in the concerned/allied/relevant discipline"
+    },
+    "extra": {
+     "p": 2,
+     "t": "A minimum of 10 years of teaching experience in university/college"
+    },
+    "seats": {
+     "p": 2,
+     "t": "No. of Posts and category"
+    }
+   },
+   "posts": [
+    {
+     "id": "hindu-studies",
+     "name": "Professor, Hindu Studies",
+     "vacancies": 1,
+     "seats": {
+      "OBC": 1
+     },
+     "edu": {
+      "text": "Ph.D. in Hindu Studies or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "ma-other",
+         "other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": "2026-12-18",
+   "relax": {
+    "none": true
+   },
+   "org": "Doon University, Dehradun",
+   "level": "University",
+   "state": "UK",
+   "kind": "Regular job",
+   "posted": "2026-12-17",
+   "closes": "2027-01-18",
+   "closesNote": "Then post the printed form so that it arrives by 25 January 2027, 5:00 pm.",
+   "apply": "https://doonuniversityrec.samarth.edu.in/",
+   "age": {
+    "unstated": "The notice prints no age limit, so please ask before you apply."
+   },
+   "id": "doon-university-professor-738-2026",
+   "title": "Professor (Urban Development Management)",
+   "notice": "https://www.doonuniversity.ac.in/files/upload/docs/advertisement-for-urban-development-management-20261228170427-HxiN.pdf",
+   "needs": [
+    "You have a Ph.D. and 10 years of professional work, teaching or research; or a master's degree and 15 years."
+   ],
+   "checks": [
+    "On the master's degree route, 10 years of teaching is preferred."
+   ],
+   "notes": [
+    "The pay is Level 14 (₹1,44,200 to ₹2,18,200).",
+    "The fee is ₹2,000, or ₹1,000 for SC and ST. It is not returned.",
+    "A Ph.D. from a foreign university needs an equivalence certificate from the Association of Indian Universities."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Dated 17.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last date of final submission of Online Application form 18-01-2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Online Applications are invited from eligible Indian citizens and overseas citizens of India for the post of Professor (Urban Development Management)"
+    },
+    "edu": {
+     "p": 2,
+     "t": "A Master’s Degree in relevant discipline & 15 years of total experience"
+    },
+    "extra": {
+     "p": 2,
+     "t": "A doctoral degree in a relevant discipline & 10 years of total experience in professional practice, teaching, research, or a combination thereof"
+    },
+    "seats": {
+     "p": 2,
+     "t": "Professor (Urban Development Management)"
+    }
+   },
+   "posts": [
+    {
+     "id": "udm",
+     "name": "Professor, Urban Development Management",
+     "vacancies": 1,
+     "seats": {
+      "UR": 1
+     },
+     "edu": {
+      "text": "Ph.D. or master's degree in a subject related to urban development management",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [],
+        "maybe": [
+         "mtech",
+         "mba-other",
+         "ma-other",
+         "ma-sociology",
+         "econ",
+         "msw",
+         "msc-other",
+         "other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "org": "Chanakya National Law University, Patna",
+   "level": "University",
+   "state": "BR",
+   "kind": "Contract (3 years, renewed every year)",
+   "posted": "2026-12-21",
+   "closes": "2027-01-20",
+   "closesTime": "11:59 pm",
+   "closesNote": "Fill the Google form named in the notice, with your CV and a statement of purpose of up to 700 words. Do not write it with AI.",
+   "apply": "https://www.cnlu.ac.in/recruitment-notice/",
+   "age": {
+    "unstated": "The notice prefers people under 35 on the day they apply. It does not say older people are refused, so please ask."
+   },
+   "id": "cnlu-programme-coordinator-53-2027",
+   "title": "Programme Coordinator (Lawyers’ Fellowship)",
+   "notice": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Advt.-No.-53-Program-Coordinator-Fellowship.pdf",
+   "needs": [
+    "You know both English and Hindi well."
+   ],
+   "checks": [
+    "1 year of work on criminal justice, social justice or legal aid programmes is preferred."
+   ],
+   "notes": [
+    "The pay is ₹75,000 a month.",
+    "You must live in Patna city. The job is paid from a grant and is not a regular government job.",
+    "You will travel often to 5 districts: Patna, Rohtas, Bhojpur, Buxar and Nalanda.",
+    "The university may relax the qualification in exceptional cases."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date : 21.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last date for receipt of application: 20th January 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Under 35 years as on the date of application for the post."
+    },
+    "edu": {
+     "p": 2,
+     "t": "Postgraduate with an LL.M. degree or a postgraduate degree in subjects related to the Programme (such as MA in Social Science, MA in Public Policy, etc.) and Graduate with an LL.B. degree"
+    },
+    "extra": {
+     "p": 2,
+     "t": "Proficiency in English and Hindi is mandatory."
+    }
+   },
+   "posts": [
+    {
+     "id": "fellowship",
+     "name": "Programme Coordinator",
+     "vacancies": 1,
+     "edu": {
+      "text": "LL.B. (3-year or 5-year), and also an LL.M. or a related postgraduate degree such as M.A. in Social Science or Public Policy",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "llm"
+        ],
+        "maybe": [
+         "ma-sociology",
+         "econ",
+         "ma-other",
+         "msw"
+        ],
+        "degreeFields": [
+         "law"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "opens": null,
+   "opensNote": "The notice gives only the last date.",
+   "relax": {
+    "none": true
+   },
+   "org": "Chanakya National Law University, Patna",
+   "level": "University",
+   "state": "BR",
+   "kind": "Contract (3 years, renewed every year)",
+   "posted": "2026-12-21",
+   "closes": "2027-01-20",
+   "closesTime": "11:59 pm",
+   "closesNote": "Fill the Google form named in the notice, with your CV and a statement of purpose of up to 700 words. Do not write it with AI.",
+   "apply": "https://www.cnlu.ac.in/recruitment-notice/",
+   "age": {
+    "unstated": "The notice prefers people under 35 on the day they apply. It does not say older people are refused, so please ask."
+   },
+   "id": "cnlu-research-associate-55-2027",
+   "title": "Research Associate (Documentation and Research)",
+   "notice": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Advt.-No.-55-Research-Associate_Advertisement.pdf",
+   "needs": [
+    "You write English very well, and know research methods, MIS tools and how to write case studies and reports.",
+    "You have worked on coordination and reports for donor-funded projects."
+   ],
+   "checks": [
+    "2 years of experience in research, documentation, data analysis or MIS is preferred."
+   ],
+   "notes": [
+    "The pay is ₹50,000 a month.",
+    "You must live in Patna city and may have to visit the project areas."
+   ],
+   "src": {
+    "posted": {
+     "p": 1,
+     "t": "Date : 21.12.2026"
+    },
+    "dates": {
+     "p": 1,
+     "t": "Last date for receipt of application: 20th January 2027"
+    },
+    "age": {
+     "p": 1,
+     "t": "Under 35 years as on the date of application for the post."
+    },
+    "edu": {
+     "p": 2,
+     "t": "Master’s degree in law/ public policy/ sociology/social sciences/data analytics, or a related field."
+    },
+    "extra": {
+     "p": 2,
+     "t": "Experience in coordinating and reporting frameworks for donor-funded initiatives."
+    }
+   },
+   "posts": [
+    {
+     "id": "ra",
+     "name": "Research Associate",
+     "vacancies": 1,
+     "edu": {
+      "text": "Master's degree in Law, Public Policy, Sociology, Social Sciences, Data Analytics or a related subject",
+      "anyOf": [
+       {
+        "need": "pg",
+        "fields": [
+         "llm",
+         "ma-sociology"
+        ],
+        "maybe": [
+         "ma-other",
+         "msw",
+         "econ",
+         "stats",
+         "mca",
+         "msc-other"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
+  },
+  {
+   "checkedOn": "2026-12-30",
+   "id": "sifl-fitter-kpesrb-047-2027",
+   "title": "Skilled Worker, Fitter (only for Latin Catholic and Anglo-Indian candidates)",
+   "org": "Steel and Industrial Forgings Limited (SIFL), Kerala",
+   "level": "State",
+   "state": "KL",
+   "opens": "2026-12-22",
+   "closes": "2027-01-22",
+   "apply": "https://kpesrb.kerala.gov.in/",
+   "kind": "Trainee, then regular",
+   "notice": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/047-2026-Skilled-Worker-Fitter-FIRST-NCA-Notification-for-LC-AI-Steel-and-Industrial-Forgings-Limited.pdf",
+   "age": {
+    "max": 39,
+    "on": "2026-12-22"
+   },
+   "relax": {
+    "OBC": 0
+   },
+   "needs": [
+    "You belong to the Latin Catholic or Anglo-Indian community. The only seat is for them.",
+    "You have finished apprenticeship training in the Fitter trade and hold the National Apprenticeship Certificate (NAC)."
+   ],
+   "checks": [
+    "The notice counts age on the date of the notification. We used the opening date.",
+    "Upload your qualification and apprenticeship certificates with the form. Without them the form is rejected."
+   ],
+   "notes": [
+    "The limit of 39 years already includes the age relaxation.",
+    "Training is for 1 year at ₹9,000 a month. The pay scale after that is ₹18,750 to ₹24,825.",
+    "The fee is ₹300.",
+    "People with disabilities are not considered, because the work is heavy."
+   ],
+   "src": {
+    "dates": {
+     "p": 1,
+     "t": "Opening Date: 22-12-2026 Closing Date: 22-01-2027"
+    },
+    "age": {
+     "p": 2,
+     "t": "Maximum age of 39 years ( including age relaxation) as on the date of Notification"
+    },
+    "relax": {
+     "p": 3,
+     "t": "Relaxation in upper age limit is applicable to eligible candidates as per rules."
+    },
+    "edu": {
+     "p": 2,
+     "t": "SSLC Passed, National Trade Certificate in Fitter (ITI) recognised by NCVT"
+    },
+    "extra": {
+     "p": 3,
+     "t": "Hence candidates belonging to LC/AI community are only eligible to apply."
+    },
+    "pwbd": {
+     "p": 2,
+     "t": "Differently abled candidates will not be considered as the job requires physical labour involved in heavy industry."
+    }
+   },
+   "posts": [
+    {
+     "id": "fitter",
+     "name": "Skilled Worker (Fitter)",
+     "vacancies": 1,
+     "noPwBD": true,
+     "edu": {
+      "text": "10th pass (SSLC) with an NCVT ITI certificate in Fitter",
+      "anyOf": [
+       {
+        "need": "iti",
+        "fields": [
+         "fitter"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "vacancies": 1
   }
  ]
 }
